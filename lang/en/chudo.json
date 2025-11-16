@@ -1,0 +1,642 @@
+{
+    "area01_02": {
+        "area": "<span>Choose experience activities</span><img src=\"img/area02_title02.png\" width=\"\" height=\"\" alt=\"\" class=\"\">",
+        "tab": {
+            "tab_fukei": "Beautiful scenery",
+            "tab_gurume": "Local delicacies",
+            "tab_shisetsu": "Interesting facilities",
+            "tab_taiken": "Fun Experience"
+        },
+        "general": {
+            "recommand": "Recommended Seasons",
+            "detail": "PLEASE CLICK HERE FOR DETAILS",
+            "btn_pop": "img/jue01.jpg?1"
+        },
+        "fukei": {
+            "section": "section-fukei",
+            "title": "Walk into precious countryside in Japan and experience seasonal shifts in colors as seasons change. <br class=\"pc\">Rent a car and go on a road trip is the only way to flexibly enjoy the wonderlands hidden between mountains and river.",
+            "img": "img/en/hukei.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "img/n_hukei_01.png",
+                        "text01": "Eihoji Temple",
+                        "text02": "Founded in the 12 Century the Kamakura period. Eihoji Temple’s buildings of Kannon and Kaizan Halls are both designated National Treasures…",
+                        "id": "jue01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Eihoji Temple",
+                            "add": "1-40, Kokeizancho, Tajimi City, Gifu, 507-0014, Japan",
+                            "tel": "",
+                            "content": [
+                                " Founded in the 12 Century the Kamakura period. Eihoji Temple's buildings of Kannon and Kaizan Halls are both designated National Treasures of Japan, besides, its strolling pond garden with Japanese style is also designated as a place of National Scenic beauty. Here, you can experience and enjoy the unique beauty of all four seasons."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn ",
+                            "Winter"
+                        ],
+                        "site": "http://www.kokei.or.jp/",
+                        "img": "img/jue01.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_hukei_02.png",
+                        "text01": "Iwamura Castle Ruins・Iwamura Castle Town",
+                        "text02": "Iwamura Castle Ruins was developed as Iwamura Castle Town before, and the ruins have been…",
+                        "id": "jue02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Iwamura Castle Ruins・Iwamura Castle Town",
+                            "add": "",
+                            "tel": "",
+                            "content": [
+                                "Iwamura Castle Ruins was developed as Iwamura Castle Town before, and the ruins have been well-preserved with the Edo period historical buildings and the old streets. It has even gone viral since it once was a shooting spot of a famous Japanese drama. The scene of people crowded, taking strolls eating Gohei-moch makes visitors feel what a living atmosphere would have been like during the Edo period."
+                            ]
+                        },
+                        "season": [
+                            "All year round"
+                        ],
+                        "site": "https://iwamura.jp/",
+                        "img": "img/jue02.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_hukei_03.png",
+                        "text01": "Sakaori Tanada",
+                        "text02": "Constructed in the Edo period, Sakaori Tanada, also known as the Sakaori terraced rice fields, has been well-preserved until now...",
+                        "id": "jue03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Sakaori Tanada",
+                            "add": "Aza Sakaori 782-1, Nakanohocho, Ena City, Gifu, 509-8231, Japan",
+                            "tel": "",
+                            "content": [
+                                "Constructed in the Edo period, Sakaori Tanada, also known as the Sakaori terraced rice fields, has been well-preserved until now. The scenic terraced rice fields are absolutely the symbol of traditional landscapes in Japan. With people’s dedicated efforts, such traditional scenery has been handed down through successive generations. Local guesthouses and farmhouses nearby are good choices for traveling accommodation as well. It’s undoubtedly a must-visit spot for those who want to explore countryside vibes deeper in Japan."
+                            ]
+                        },
+                        "season": [
+                            "All year round"
+                        ],
+                        "site": "https://sakaori-tanada.com/english/",
+                        "img": "img/jue03.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_hukei_04.png",
+                        "text01": "Magome-juku",
+                        "text02": "Magome-juku is the only post-town where travelers on the Nakasendo Route could rest at night....",
+                        "id": "jue04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Magome-juku",
+                            "add": "Magome, Nakatsugawa City, Gifu, 508-0502, Japan",
+                            "tel": "",
+                            "content": [
+                                "Magome-juku is a post-town where travelers on the Nakasendo Route could rest at night. It‘s built along a 600-meter long steep slope, which is considered as a really rare thing in Japan. Since it’s surrounded by mountains, you can see the very diverse scenery brought to Magome-juku with seasonal changes. Ambling along Pottinger Street, looking down on the natural landscape while eating various local cuisine such as Gohei-moch are sure to be precious opportunities. So don't miss it!"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Autumn "
+                        ],
+                        "site": "https://kiso-magome.com/",
+                        "img": "img/jue04.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_hukei_05.png",
+                        "text01": "Tsukechi Gorge",
+                        "text02": "A breathtaking attraction interweaved with the emerald-green river and the turning of four seasons-Tsukechi Gorge...",
+                        "id": "jue05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Tsukechi Gorge",
+                            "add": "6-39, Tsukechicho, Nakatsugawa City, Gifu, 508-0351, Japan",
+                            "tel": "",
+                            "content": [
+                                " A breathtaking attraction interweaved with the emerald-green river and the turning of four seasons-Tsukechi Gorge. Three powerful waterfalls along with a crystal-clear river in Fudo Park picture the stunning landscape. Other than that, a well-organized trail is designed in the park as well, making visitors easily accessible to get close to the beauty of nature."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn "
+                            
+                        ],
+                        "site": "http://www.tsukechi.jp/",
+                        "img": "img/jue05.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_hukei_06.png",
+                        "text01": "Yumori Park",
+                        "text02": "Sit on 700-meter high above sea level, Yumori Park is surrounded by the Kawakami river and a sea of fresh green in summer...",
+                        "id": "jue06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Yumori Park",
+                            "add": "1057-4, Kawaue, Nakatsugawa City, Gifu, 509-9201, Japan",
+                            "tel": "",
+                            "content": [
+                                " Sit on 700-meter high above sea level, Yumori Park is surrounded by the Kawakami river and a sea of fresh green in summer. Not only can you enjoy camping and water sports, fishing and BBQ are also available here. Boasting five waterfalls inside the park, one of which is called “Ryujin Falls” as a power spot associating with the legend of White Dragon is the most famous one among others."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn ",
+                            "Winter"
+                        ],
+                        "site": "http://www.kawaue.jp/~yumori/",
+                        "img": "img/jue06.jpg?1"
+                    }
+                }
+            ]
+        },
+        "gurume": {
+            "section": "section-gurume",
+            "title": "No matter innovative snacks or traditional cuisine,<br class=\"pc\">you shouldn’t miss out on the gourmet feast if you want to explore local culture deeper.",
+            "img": "img/en/gurume.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "img/n_gurume_01.png",
+                        "text01": "cafe WANI",
+                        "text02": "cafe WANI lies in Tajimi Nagase Shopping Street, the street lined with shops with a mix of retro and innovative looks...",
+                        "id": "mei01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>cafe WANI",
+                            "add": "3-25, Hommachi, Tajimi City, Gifu, 507-0033, Japan",
+                            "tel": "",
+                            "content": [
+                                " cafe WANI lies in Tajimi Nagase Shopping Street, the street lined with shops with a mix of retro and innovative looks. Decorated with Mosaic tiles, the cafe shop turns itself into a distinct space in a complex facility. visitors can read books from the adjoining bookstore meanwhile enjoy decent drinks and snacks here."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn ",
+                            "Winter"
+                        ],
+                        "site": "https://hiraku-bldg.com/wani/",
+                        "img": "img/mei01.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_gurume_02.png",
+                        "text01": "Uoseki",
+                        "text02": "Uoseki, sit in Tajimi, the town evaluated with its delicious eel dishes served by eel restaurant —unagiya...",
+                        "id": "mei02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Uoseki",
+                            "add": "4-32-1,Hommachi, Tajimi City, Gifu, 507-0033, Japan",
+                            "tel": "",
+                            "content": [
+                                " Uoseki, sit in Tajimi, the town evaluated with its delicious eel dishes served by eel restaurant —unagiya. It has been operating Since 1897(Meiji 30 th) leaving a pleasant aftertaste in everyone's mouth. Besides local cuisine, with serving Mino-yaki ceramic as tablewares, Uoseki does provide a delightful atmosphere, allowing customers to not merely taste cuisine but also experience the charm of Japanese culture here."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn ",
+                            "Winter"
+                        ],
+                        "site": "http://www.uoseki.co.jp/",
+                        "img": "img/mei02.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_gurume_03.png",
+                        "text01": "Ishikawa Strawberry Farm",
+                        "text02": "Ishikawa Strawberry farm, a sightseeing farm grows strawberry and tomato with plenty of water...",
+                        "id": "mei03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Ishikawa Strawberry Farm",
+                            "add": "361, Kamiyahagicho Shimo, Ena City, Gifu, 509-7512, Japan",
+                            "tel": "",
+                            "content": [
+                                " Ishikawa Strawberry farm, a sightseeing farm grows strawberry and tomato with plenty of water. It’s surrounded by the Japanese rural landscape and sits between tranquil mountains. Go on a road trip with rental cars is the only possible way to having fresh vegetables and fruit meanwhile enjoy the quiet and beautiful nature."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Autumn ",
+                            "Spring",
+                            "Winter"
+                        ],
+                        "site": "https://www.ishikawafarm.com/",
+                        "img": "img/mei03.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_gurume_04.png?1.0",
+                        "text01": "Nigiwai Tokusankan",
+                        "text02": "Located a one-minute walk away from JR Nakatsugawa Station. It offers more than eight hundred varieties of local specialty...",
+                        "id": "mei04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Nigiwai Tokusankan",
+                            "add": "1-6-1 Sakaemachi, Nakatsugawa, Gifu 508-0032Japan NIGIWAI PLAZA",
+                            "tel": "",
+                            "content": [
+                                "Located a one-minute walk away from JR Nakatsugawa Station. It offers more than eight hundred varieties of local specialty, especially known for its chestnut sweet product. In Spring, \"Kuri Kinton Meguri Set with Furyu and Sasayuri flavor” product is launched, consists of various Kuri Kinton of famous shops. Besides, a tourist information center is available to visitors as well. Don’t miss out on this attraction when you visit Nakatsugawa!"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn ",
+                            "Winter"
+                        ],
+                        "site": "https://nakatsugawa.town/tokusankan/",
+                        "img": "img/mei04.jpg?1.0"
+                    }
+                }
+            ]
+        },
+        "shisetsu": {
+            "section": "section-shisetsu",
+            "title": "Besides landscapes and cuisine, you can say that encountering warm hospitality during every visit does make people realize how treasurable the journey is.",
+            "img": "img/en/shisetsu.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "img/n_shisetsu_01.png",
+                        "text01": "MOSAIC TILE MUSEUM Tajimi",
+                        "text02": "Tajimi city, where MOSAIC TILE MUSEUM Tajimi is located, boasts the country's highest volume of mosaic tiles production...",
+                        "id": "she01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>MOSAIC TILE MUSEUM Tajimi",
+                            "add": "2082-5, Kasaharacho, Tajimi City, Gifu Ken, 507-0901, Japan",
+                            "tel": "",
+                            "content": [
+                                " Tajimi city, where MOSAIC TILE MUSEUM Tajimi is located, boasts the country's highest volume of mosaic tiles production. The design of the museum was led by Terunobu Fujimori, a Japanese architect with peculiar and impressive designs. Visit Tajimi city and explore the history of tiles meanwhile experience making your very own tile handicraft as your travel souvenir!"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn ",
+                            "Winter"
+                        ],
+                        "site": "https://www.mosaictile-museum.jp/",
+                        "img": "img/she01.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_shisetsu_02.png",
+                        "text01": "Galerie Momogusa",
+                        "text02": "Galerie Momogusa is a well-known gallery organized by Japanese ceramic artist Masanobu Ando...",
+                        "id": "she02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Galerie Momogusa",
+                            "add": "2-8-16, Toeicho, Tajimi City, Gifu, 507-0013, Japan",
+                            "tel": "",
+                            "content": [
+                                "Galerie Momogusa is a well-known gallery organized by Japanese ceramic artist Masanobu Ando. In this 120-year-old traditional Japanese house, visitors can experience the art and craftwork made from clothing, food, and housing, the materials of our daily lives. Especially, its cafe allows visitors to spend the whole afternoon enjoying their leisure time!"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn ",
+                            "Winter"
+                        ],
+                        "site": "https://www.momogusa.jp/en/index.html",
+                        "img": "img/she02.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_shisetsu_03.png",
+                        "text01": "Iwamura Sake",
+                        "text02": "Iwamura Sake is the brewery that produces the sake brand called \"Onna Joshu\". The place perfectly preserves...",
+                        "id": "she03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Iwamura Sake",
+                            "add": "342, Iwamuracho, Ena City, Gifu, 509-7403, Japan",
+                            "tel": "",
+                            "content": [
+                                " Iwamura Sake is the brewery that produces the sake brand called “Onna Joshu”. The place perfectly preserves the truck road used for transporting rice and sake. Visitors can see the whole brewing processes represented at the inner brewery once walk along the truck road. It’s available to try a sip or buy the distinct and elegant sake it produces here. Visitors who would like to taste the local Japanese sake should not miss the chance. By the way, if going on a road trip, soft drink such as citrus flavored soda is also highly recommended!"
+                            ]
+                        },
+                        "season": [
+                            "All year round"
+                    
+                        ],
+                        "site": "http://www.torokko.co.jp/en/",
+                        "img": "img/she03.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_shisetsu_04.png",
+                        "text01": "Hotel Ichikawa",
+                        "text02": "Ichikawa is a historical hotel situated at Nakasendo Oijuku. There are quite a lot of foreigners...",
+                        "id": "she04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Hotel Ichikawa",
+                            "add": "95-1, Oicho, Ena City, Gifu, 509-7201, Japan",
+                            "tel": "",
+                            "content": [
+                                "Ichikawa is a historical hotel situated at Nakasendo Oijuku. There are quite a lot of foreigners picking up the hotel as their accommodation since it is much closer to the hiking trails(mainly the Tsumago and Magome area). Besides soaking yourself in the unique atmosphere of the Japanese-style historical hotel, Oijuku Museum and Erotic Art Museum nearby are available for visitors as well."
+                            ]
+                        },
+                        "season": [
+                            "All year round"
+       
+                        ],
+                        "site": "https://ichikawaryokan.jp/english/",
+                        "img": "img/she04.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/n_shisetsu_05.png",
+                        "text01": "Naegi Castle Ruins",
+                        "text02": "Skillfully utilize Iwayama's landscape, Naegi Castle Ruins is a castle constructed by using natural stones...",
+                        "id": "she05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Naegi Castle Ruins",
+                            "add": "Naegi, Nakatsugawa,Gifu,508-0101,Japan",
+                            "tel": "",
+                            "content": [
+                                " Skillfully utilize Iwayama's landscape, Naegi Castle Ruins is a castle constructed by using natural stones and artificial stone walls. Among others, now an observatory was set up on the castle tower built out of two giant rocks, allowing visitors to overlook the stunning Mount Ena and the Kiso River. Additionally, Naegi Toyama Historical Museum beneath Naegi Castle Ruins is opened for visits."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn ",
+                            "Winter"
+                        ],
+                        "site": "http://www.city.nakatsugawa.gifu.jp/kankou/spot/2018/03/100-432m-360-93017001630122715-320.html",
+                        "img": "img/she05.jpg?1"
+                    }
+                }
+            ]
+        },
+        "taiken": {
+            "section": "section-taiken",
+            "title": "During journey, try to experience various activities and art crafts,<br class=\"pc\">and to feel the cultural splendor unique to Japan will surely enrich your trip.",
+            "img": "img/en/taiken.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "img/quweitiyan_1.png",
+                        "text01": "Kobeigama",
+                        "text02": "Kobeigama, as one of pottery studios of Mino ceramics with Art Museum and Archires of old ceramics lying in...",
+                        "id": "ti01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Kobeigama",
+                            "add": "4-124, Ichinokura-cho, Tajimi City, Gifu, 507-0814, Japan",
+                            "tel": "",
+                            "content": [
+                                " Kobeigama, as one of pottery studios of Mino ceramics with Art Museum and Archires of old ceramics lying in, was awarded two stars by the Michelin Green Guide. Founded in 1804 with its long-standing history of creating ceramics, it's also known as the pottery owned by Takuo Kato, a famed ceramic artist who was named Living National Treasure. This spot is needlessly worth a visit."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn ",
+                            "Winter"
+                        ],
+                        "site": "http://www.koubei-gama.co.jp/",
+                        "img": "img/ti01.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/quweitiyan_2.png",
+                        "text01": "Hotel Enasanso",
+                        "text02": "Enasanso, a hotel situated at the Nenoue Highlands, visitors can experience the water activities at Lake Hokonoko...",
+                        "id": "ti02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Hotel Enasanso",
+                            "add": "2390-165, Higashino, Ena City, Gifu, 509-7202, Japan",
+                            "tel": "",
+                            "content": [
+                                " Enasanso, a hotel situated at the Nenoue Highlands, visitors can experience the water activities at Lake Hokonoko as well as overlook stars shining bright over endless sky beside bonfire. Campsite is also equipped and served. Don’t want to embrace nature with people overwhelming? Rent a car and go on a road trip! In this way, you can take your time and enjoy your travel at a slow pace."
+                            ]
+                        },
+                        "season": [
+                            "All year round"
+        
+                        ],
+                        "site": "https://enasansou.net/english.html",
+                        "img": "img/ti02.jpg?1"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "img/quweitiyan_3.png",
+                        "text01": "Kashimo Meijiza(Jikabuki)",
+                        "text02": "Jikabuki",
+                        "id": "ti03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Higashimino(Tajimi・Ena・Nakatsugawa)</span>Kashimo Meijiza(Jikabuki)",
+                            "add": "4793-2, Kashimo, Nakatsugawa City, Gifu, 508-0421, Japan",
+                            "tel": "",
+                            "content": [
+                                "Jikabuki"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn ",
+                            "Winter"
+                        ],
+                        "site": "http://meijiza.jp/",
+                        "img": "img/ti03.jpg?1"
+                    }
+                }
+            ]
+        }
+    },
+    "head": {
+        "title": "Higashimino(Tajimi・Ena・Nakatsugawa)",
+        "description": "Higashimino(Tajimi・Ena・Nakatsugawa)"
+    },
+    "area01_01": {
+        "title": "Enjoy your Chubu road trip in a brand new way.",
+        "area": "Drive along Chuo Expressway from<br>Chubu Centrair International Airport.<br> Experience Mino ceramic with over 1000 thousand years of history.<br> Ramble in the old town and the prosperous castle town,<br> Hidden gems inside mountains are just waiting for you!<br> From cherry blossoms to Maple, as well as from nature to humanity,<br>Every single corner brings you distinct wonders and inspiration."
+    },
+    "area01_03": {
+        "title": "Recommended driving itinerary",
+        "small_title": "DRIVE COURSE",
+        "tab": {
+            "title": "Depart from Central Japan International Airport（Higashimino）",
+            "map": "img/en/s_map.png",
+            "see_more": "Take a look what attractions are here…",
+            "ic": "Distance from IC",
+            "schedule_item": {
+                "centrair": {
+                    "title": "Centrair higashi IC",
+                    "item": "Centrair Line"
+                },
+                "hannda": {
+                    "title": "Handa Chuo JCT",
+                    "item": "Chita Hanto Road"
+                },
+                "oobu": {
+                    "title": "Obu West IC",
+                    "item": "National Route 302"
+                },
+                "toumei": {
+                    "title": "Tomei Expressway",
+                    "item": ""
+                },
+                "tajimi": {
+                    "title": "Chūō Expressway",
+                    "ic": "Tajimi IC",
+                    "item": [
+                        {
+                            "time": "10min",
+                            "title": "Eihoji Temple",
+                            "img": "img/3-2_03.png"
+                        },
+                        {
+                            "time": "10min",
+                            "title": "cafe WANI",
+                            "img": "img/3-2_02.png"
+                        },
+                        {
+                            "time": "15min",
+                            "title": "Galerie Momogusa",
+                            "img": "img/4-3_04.png"
+                        },
+                        {
+                            "time": "15min",
+                            "title": "Uoseki",
+                            "img": "img/2-1f_02.png"
+                        },
+                        {
+                            "time": "25min",
+                            "title": "Kobeigama（Mino Ceramics Experience）",
+                            "img": "img/s02.jpg"
+                        },
+                        {
+                            "time": "25min",
+                            "title": "MOSAIC TILE MUSEUM Tajimi",
+                            "img": "img/s_01.jpg"
+                        }
+                    ]
+                },
+                "ena": {
+                    "title": "Chūō Expressway",
+                    "ic": "Ena IC",
+                    "item": [
+                        {
+                            "time": "10min",
+                            "title": "Hotel Ichikawa",
+                            "img": "img/3-2_06.png"
+                        },
+                        {
+                            "time": "20min",
+                            "title": "Sakaori Tanada",
+                            "img": "img/2-1s_04.png"
+                        },
+                        {
+                            "time": "20min",
+                            "title": "Hotel Enasanso",
+                            "img": "img/2-1f_04.png"
+                        },
+                        {
+                            "time": "30min",
+                            "title": "Iwamura Castle Ruins・Iwamura Castle Town",
+                            "img": "img/2-1f_03.png"
+                        },
+                        {
+                            "time": "30min",
+                            "title": "Iwamura Sake",
+                            "img": "img/4-3_08.png"
+                        },
+                        {
+                            "time": "30min",
+                            "title": "Ishikawa Strawberry Farm",
+                            "img": "img/jdcm.jpg"
+                        }
+                    ]
+                },
+                "nakatsugawa": {
+                    "title": "Chūō Expressway",
+                    "ic": "Nakatsugawa IC",
+                    "item": [
+                        {
+                            "time": "10min",
+                            "title": "Nigiwai Tokusankan",
+                            "img": "img/3-2_09.png"
+                        },
+                        {
+                            "time": "20min",
+                            "title": "Magome-juku",
+                            "img": "img/3-2_07.png"
+                        },
+                        {
+                            "time": "20min",
+                            "title": "Naegi Castle Ruins",
+                            "img": "img/3-2_08.png"
+                        },
+                        {
+                            "time": "40min",
+                            "title": "Kashimo Meijiza(Jikabuki)",
+                            "img": "img/2-1f_06.png"
+                        },
+                        {
+                            "time": "40min",
+                            "title": "Yumori Park",
+                            "img": "img/2-1s_06.png"
+                        },
+                        {
+                            "time": "50min",
+                            "title": "Tsukechi Gorge",
+                            "img": "img/2-1s_05.png"
+                        }
+                    ]
+                }
+            }
+        }
+    }
+}

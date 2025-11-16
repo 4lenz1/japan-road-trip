@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta charset="utf-8">
+	<title name="title"></title>
+	<meta name="description" id="description" content="">
+	<meta name="keywords" content="">
+	<meta name="viewport"
+		content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+	<link rel="icon" type="image/vnd.microsoft.icon" href="favicon.ico">
+
+	<link rel="apple-touch-icon" href="apple-touch-icon.png">
+	<link rel="stylesheet" type="text/css" href="../common/css/slick.css" media="screen" />
+	<link rel="stylesheet" href="../common/css/base.css" type="text/css">
+	<link rel="stylesheet" href="../common/css/tb.css" type="text/css">
+	<link rel="stylesheet" href="../common/css/sp.css" type="text/css">
+	<link rel="stylesheet" href="css/tw.css?1.0" type="text/css">
+	<link rel="stylesheet" href="../common/css/swiper.min.css" type="text/css">
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.4/jquery.min.js"></script>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lity/1.6.6/lity.css" />
+	<script src="../../common/js/lity.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/lity/1.6.6/lity.js"></script>
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+	<script type="text/javascript" src="../common/js/slick.min.js"></script>
+	<script type="text/javascript" src="../common/js/main.js"></script>
+	<script type="text/javascript" src="../common/js/index.js"></script>
+	<script type="text/javascript" src="../common/js/swiper.min.js"></script>
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-143696629-3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'UA-143696629-3');
+</script>
+
+
+
+	<script>
+		(function (d) {
+			var config = {
+					kitId: 'frr6nop',
+					scriptTimeout: 3000,
+					async: true
+				},
+				h = d.documentElement,
+				t = setTimeout(function () {
+					h.className = h.className.replace(/\bwf-loading\b/g, "") + " wf-inactive";
+				}, config.scriptTimeout),
+				tk = d.createElement("script"),
+				f = false,
+				s = d.getElementsByTagName("script")[0],
+				a;
+			h.className += " wf-loading";
+			tk.src = 'https://use.typekit.net/' + config.kitId + '.js';
+			tk.async = true;
+			tk.onload = tk.onreadystatechange = function () {
+				a = this.readyState;
+				if (f || a && a != "complete" && a != "loaded") return;
+				f = true;
+				clearTimeout(t);
+				try {
+					Typekit.load(config)
+				} catch (e) {}
+			};
+			s.parentNode.insertBefore(tk, s)
+		})(document);
+	</script>
+	<style>
+		.lity {
+			z-index: 9999;
+		}
+	</style>
+</head>
+
+<body id="top">
+
+	<header>
+		<div class="hamburger">
+			<span></span>
+			<span></span>
+			<span></span>
+		</div>
+		<nav class="navigation cusm">
+			<div class="navigation_inner">
+				<div class="navigation_menu">
+					<ul>
+						<li><a onclick="setLanguage('en')" >ENGLISH</a></li>
+						<li ><a onclick="setLanguage('tw')">中文</a></li>
+						<li ><a onclick="setLanguage('kr')" >한국</a></li>
+						<li ><a onclick="setLanguage('th')" >ภาษาไทย</a></li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+		<div class="hamburger2">
+			<div class="bg">
+				<span></span>
+				<span></span>
+				<span></span>
+			</div>
+		</div>
+		<nav id="navigation2">
+			<div class="navigation_inner">
+				<div class="navigation_menu">
+					<ul>
+						<li>TOP</li>
+						<li name="tokai"><a  href="toukai/index.html"></a></li>
+						<li name="chudo"><a  href="chuodo/index.html"></a></li>
+						<li name="sanen"><a  href="sanen/index.html"></a></li>
+						<li name="nanshinn"><a  href="nanshinn/index.html"></a></li>
+						<li name="lentalcars"><a  href="lentalcars/index.html"></a></li>
+						<li name="activities"><a  href="campaign/index.html"></a></li>
+					</ul>
+				</div>
+			</div>
+		</nav>
+
+	</header>
+
+	<div id="mv" class="mv">
+		<div class="slick-slider">
+			<div><img src="../common/img/mv07.png" /></div>
+			<div><img src="../common/img/mv06.png" /></div>
+			<div><img src="../common/img/mv01.png" /></div>
+			<div><img src="../common/img/mv03.jpg" /></div>
+			<div><img src="../common/img/mv04.jpg" /></div>
+
+
+
+		</div>
+		<div class="slick-slider_sp">
+			<div><img src="../common/img/mv07_sp.png" /></div>
+			<div><img src="../common/img/mv06_sp.png" /></div>
+			<div><img src="../common/img/mv01_sp.png" /></div>
+			<div><img src="../common/img/mv03_sp.jpg" /></div>
+			<div><img src="../common/img/mv04_sp.jpg" /></div>
+		</div>
+
+		<div name="main-silder" class="text_box">
+			<div class="image"><img src="../common/img/mv_text.png" width="" height="" alt="" class="pc" /><img
+					src="../common/img/mv_text_sp.png" width="" height="" alt="" class="sp" /></div>
+			<p name="content"></p>
+		</div>
+		<div class="text_box_image"><img src="../common/img/mv_map2.png?1" width="" height="" alt="" class="pc" /><img
+				src="../common/img/mv_map2.png?1" width="" height="" alt="" class="sp" /></div>
+		<div id="apDots"></div>
+		<div id="apDots_sp"></div>
+	</div>
+
+	<div id="contents">
+
+		<section id="section01" class="section01">
+			<div class="left">
+				<h2 name="title"></h2>
+				<p name="content"></p>
+			</div>
+			<div class="right">
+				<div class="image"><img src="../common/img/bg_rbfm.png" width="" height="" alt="" /></div>
+			</div>
+		</section>
+
+		<section id="section8" class="animate">
+			<div class="d-flex tourismitems tourismadd">
+				<div class="item d-flex flex-column">
+					<a class="item_top box dhb" href="toukai/index.html">
+						<div class="additionbox d-flex flex-column">
+							<div name="item_title" class="item_title"></div>
+							<div name="item_tag" class="item_tag"></div>
+							<div name="item_p" class="item_p"> </div>
+							<div name="item_btn" class="item_btn"></div>
+						</div>
+					</a>
+					<div class="item_middle">
+					</div>
+
+				</div>
+				<div class="item p-l shot-item">
+					<div class="movie">
+						<a class="" href="https://youtu.be/ajkSfIVTBPU" data-lity="data-lity"><img
+								src="img/itemimg04.jpg" width="" height="" alt="" class="objectfit" /></a>
+					</div>
+				</div>
+			</div>
+
+		</section>
+		<section id="section7" class="animate">
+			<div class="d-flex tourismitems tourismadd">
+				<div class="item d-flex flex-column order-0">
+					<a class="item_top box zyd" href="chuodo/index.html">
+						<div class="additionbox d-flex flex-column">
+							<div name="item_title" class="item_title"></div>
+							<div name="item_tag" class="item_tag"></div>
+							<div name="item_p" class="item_p"> </div>
+							<div name="item_btn" class="item_btn"></div>
+						</div>
+					</a>
+					<div class="item_middle">
+					</div>
+
+				</div>
+				<div class="item p-l shot-item">
+					<div class="movie">
+						<a class="" href="https://youtu.be/dpI-FQ42FyY" data-lity="data-lity"><img
+								src="img/itemimg01.jpg" width="" height="" alt="" class="objectfit" /></a>
+					</div>
+				</div>
+			</div>
+
+		</section>
+
+
+
+		<section id="section9" class="animate">
+			<div class="d-flex former items">
+				<!-- Swiper -->
+				<div class="swiper-container">
+					<div class="swiper-wrapper">
+						<div name="silde1" class="swiper-slide">
+							<div class="item d-flex">
+								<div class="former_movie"><a class="shot-item" href="https://youtu.be/aNkXxfd0peU"
+										data-lity="data-lity"><img src="../common/img/samnail_nanshin_short.jpg"
+											width="" height="" alt="" class="objectfit"></a></div>
+								<a href="nanshinn/index.html" class="box">
+									<div class="former_bg cyng">
+										<div name="former_title" class="former_title"></div>
+										<div name="item_title" class="item_title"></div>
+										<div name="item_p" class="item_p"></div>
+									</div>
+									<div name="item_btn" class="item_btn"></div>
+								</a>
+							</div>
+						</div>
+						<div name="silde2" class="swiper-slide">
+							<div class="item d-flex">
+								<div class="former_movie"><a class="shot-item"
+										href="https://www.youtube.com/watch?v=qFOJxIN0Rmo" data-lity="data-lity">
+										<img src="../common/img/samnail_sanen_short.jpg" width="" height="" alt=""
+											class="objectfit"></a></div>
+								<a href="sanen/index.html" class="box">
+									<div class="former_bg shbs">
+										<div name="former_title" class="former_title"></div>
+										<div name="item_title" class="item_title"></div>
+										<div name="item_p" class="item_p"></div>
+									</div>
+									<div name="item_btn" class="item_btn"></div>
+								</a>
+							</div>
+						</div>
+					</div>
+				</div>
+
+
+			</div>
+
+		</section>
+
+		<section id="lets-travel"></section>
+
+
+		<section id="section06" class="animate">
+			<div class="snsPanel">
+				<div class="wrapper">
+					<h3 name="title"><img src="../common/img/icon-f.png" alt=""></h3>
+					<p name="lead" class="_lead">
+						<p name="txt01" class="_txt01"></p>
+						<p name="note" class="_note"></p>
+						<div class="_buttons">
+							<a href="https://www.instagram.com/japantravel.nagoya/" target="_blank" rel="noopener"
+								class="ig">Instagram</a>
+							<a href="https://www.facebook.com/japantravel.nagoya/" target="_blank" rel="noopener"
+								class="fb">Facebook</a>
+						</div>
+						<div name="block01" class="block block01">
+							<div class="txt">
+								<p name="txt02" class="_txt02"></p>
+								<p name="note02" class="_note"></p>
+							</div>
+							<!-- <div class="txt">
+						<p class="_txt02">想在家體驗美濃燒食具的魅力就趁現在!<span class="super"></span></p>
+						<p class="_note">&nbsp;<br>※(圖片僅為參考，樣式隨機發送，獲獎者不可指定)</p>
+					</div> -->
+							<div class="img"><img src="../common/img/prize.png" alt="セントレア フレンズ"></div>
+						</div>
+						<div class="_buttonso">
+							<a name="stepin" href="campaign/index.html" target="_blank" rel="noopener"></a>
+						</div>
+						<div name="block02" class="block block02">
+							<h4></h4>
+							<dl>
+								<dt>①</dt>
+								<dd name="answer-question"></dd>
+								<dt>②</dt>
+								<dd name="share"></dd>
+							</dl>
+							<h5 name="condition"></h5>
+							<ul name="condition-content">
+
+							</ul>
+							<h5 name="rule"></h5>
+							<ul name="rule-content">
+							</ul>
+						</div>
+				</div>
+			</div>
+	</div>
+	</section>
+
+	</div><!-- //#contents -->
+	<!-- [footer] -->
+	<footer>
+		<div name="title" class="title"></div>
+		<ul class="__ul">
+			<li><a href="#">Coming soon</a></li>
+            <li><a href="#">Coming soon</a></li>
+			<li><a href="#">Coming soon</a></li>
+			<li><a href="#">Coming soon</a></li>
+            <li><a href="#">Coming soon</a></li>
+            <li><a href="#">Coming soon</a></li>
+			<!-- <li><a href="https://www.china-airlines.com/tw/zh" target="_blank"><img src="../common/img/link_chinaairlines.png" alt="チャイナエアライン"/></a></li>
+			<li><a href="https://www.cathaypacific.com/cx/zh_TW.html" target="_blank"><img src="../common/img/link_cathaypacific.png" alt="キャセイパシフィック航空"/></a></li>
+			<li><a href="https://www.evaair.com/zh-tw/index.html" target="_blank"><img src="../common/img/link_evaair.png" alt="エバー航空"/></a></li>
+			<li><a href="https://www.tw.jal.co.jp/twl/zhtw/" target="_blank"><img src="../common/img/link_japanairlines.png" alt="JAL"/></a></li>
+			<li><a href="https://www.starflyer.jp/int_tw/" target="_blank"><img src="../common/img/link_starflyer.png" alt="スターフライヤー"/></a></li>
+			<li><a href="https://www.tigerairtw.com/zh-tw/" target="_blank"><img src="../common/img/link_tiaerair.png" alt="タイガーエア台湾 "/></a></li> -->
+		</ul>
+		<div name="related-site" class="title"></div>
+		<ul name="relate-site" class="__ul">
+			<!-- <li class="footer-link"><a href="
+				"><img src=""></a></li>
+
+			<li class="footer-link"><a href="
+				"><img src=""></a></li> -->
+
+			<!-- <li class=" "><a href="#">Coming soon</a></li> -->
+
+		</ul>
+		<p class="cr">All Rights Reserved, Copyright (C) Chubu District Transport Bureau</p>
+	</footer>
+	<!-- [footer] -->
+	<script src="../common/js/scrollreveal.min.js"></script>
+	<script>
+		window.sr = ScrollReveal();
+		sr.reveal('.mv', {
+			easing: 'ease',
+			duration: 3000,
+			distance: '0px',
+			opacity: 0,
+			scale: 1,
+			delay: 500
+		});
+		sr.reveal('.section01', {
+			easing: 'ease',
+			duration: 2000,
+			distance: '0px',
+			opacity: 0,
+			scale: 1
+		});
+		sr.reveal('.animate', {
+			easing: 'ease',
+			duration: 2000,
+			distance: '0px',
+			opacity: 0,
+			scale: 1,
+			delay: 500
+		});
+	</script>
+	<script type="text/javascript" src="app.js"></script>
+<script src="/common/js/template/ticket.js"></script>
+<script src="/common//js/template/lang.js"></script>
+<script src="/common//js//template/lets_travel.js"></script>
+<script type="text/javascript" src="/common/js/template/menu.js"></script>
+<script src="/common//js//template/relate_site.js"></script>
+
+</body>
+
+</html>
+
+<style>
+	@media (max-width: 768px){
+		.footer-link{
+			width: 100% !important; 
+		}
+	}
+</style>

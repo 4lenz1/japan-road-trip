@@ -1,0 +1,16 @@
+{
+    "data": [
+        {
+            "link": "https://www.samurai-ninja-airport.jp/cn/",
+            "img": "../common/img/banner/ninja/tw.png"
+        },
+        {
+            "link": "https://www.centraljp-parent.com/tw/",
+            "img": "../common/img/banner/koya/tw.jpg"
+        },
+        {
+            "link": "https://snowtravel-japan.com",
+            "img": "../common/img/banner/snow.png"
+        }
+    ]
+}

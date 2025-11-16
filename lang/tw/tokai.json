@@ -1,0 +1,1069 @@
+{
+    "area01_02": {
+        "area": "<span>選擇體驗活動</span><img src=\"img/area02_title02.png\" width=\"\" height=\"\" alt=\"\" class=\"\">",
+        "tab": {
+            "tab_fukei": "絕美風景",
+            "tab_gurume": "在地美食",
+            "tab_shisetsu": "各式設施",
+            "tab_taiken": "趣味體驗"
+        },
+        "general": {
+            "recommand": "推薦前往季節",
+            "detail": "詳情請點閱這裡",
+            "btn_pop": "../../tw/toukai/img/jue01.jpg"
+        },
+        "fukei": {
+            "section": "section-fukei",
+            "title": "畫一般的風景在眼前展開。隱藏在深山溪谷間的四季更迭<br class=\"pc\">親自去感受大自然的魅力吧!",
+            "img": "../../tw/toukai/img/tw/hukei.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_01.png",
+                        "text01": "苗代櫻",
+                        "text02": "有著400年樹齡的苗代櫻為被選定為「岐阜縣指定天然紀念物」。櫻花盛開時的點燈活動讓櫻花樹...",
+                        "id": "jue01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>苗代櫻",
+                            "add": "〒509-2133　岐阜県下呂市和佐",
+                            "tel": "",
+                            "content": "苗代櫻為被選定為「岐阜縣指定天然紀念物」。櫻花盛開時的點燈活動讓櫻花樹前廣闊的水田水面上倒映著櫻花搖曳的身姿，可以說是在日本才能觀賞的絕美景致。"
+                        },
+                        "season": [
+                            "春"
+                        ],
+                        "course": [],
+                        "site": "http://www.city.gero.lg.jp.e.zq.hp.transer.com/kankou/node_7779/node_7787/node_37076",
+                        "img": "../../tw/toukai/img/jue01.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_02.png",
+                        "text01": "郡上八幡城下町・宗祇水",
+                        "text02": "郡上八幡位於長良川的上流，以「宗祇水」為代表的清冽冷泉與夏季限定的郡上舞為名。想要…",
+                        "id": "jue02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>郡上八幡城下町・宗祇水",
+                            "add": "",
+                            "tel": "",
+                            "content": "郡上八幡位於長良川的上流，以「宗祇水」為代表的清冽冷泉與夏季限定的郡上舞為名。想要體驗江戶時代的生活嗎?到郡上八幡來趟時空之旅吧!"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "http://www.gujohachiman.com/kanko/",
+                        "img": "../../tw/toukai/img/jue02.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_03.png",
+                        "text01": "TAKASU TERRACE",
+                        "text02": "乘坐貢多拉船來趟雪山咖啡廳之旅吧。除了溫暖身心的熱巧克力、還有廣闊的雪山美景都能拍出相...",
+                        "id": "jue03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>TAKASU TERRACE",
+                            "add": "〒501-5305 岐阜県郡上市高鷲町西洞3086-1",
+                            "tel": "",
+                            "content": "乘坐貢多拉船來趟雪山咖啡廳之旅吧。除了溫暖身心的熱巧克力、還可以在雪山拍出打卡美照！運氣好的話說不定還可以看到超壯觀的雲海。"
+                        },
+                        "season": [
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://www.takasu.gr.jp/terrace/",
+                        "img": "../../tw/toukai/img/jue03.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_04.png?1.0",
+                        "text01": "無名池（莫內之池）",
+                        "text02": "這裡位於關市板取根道神社內，水質的透明度非常高。因水池中鯉魚與睡蓮共舞的畫面與法國畫家莫內的作品「睡蓮」極其神似，而有了「莫內之池」的稱呼。如果想要親眼看到大自然製造的藝術品千萬不能錯過這裡!",
+                        "id": "jue04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>無名池（莫內之池）",
+                            "add": "〒501-2901　岐阜県關市板取白谷",
+                            "tel": "",
+                            "content": "這裡位於關市板取根道神社內，水質的透明度非常高。因水池中鯉魚與睡蓮共舞的畫面與法國畫家莫內的作品「睡蓮」極其神似，而有了「莫內之池」的稱呼。如果想要親眼看到大自然製造的藝術品千萬不能錯過這裡!"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "http://www.itadori-flower.com/home/Monet",
+                        "img": "../../tw/toukai/img/jue04.jpg?1.0"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_05.png?1.0",
+                        "text01": "川浦溪谷",
+                        "text02": "全長約七公里的斷崖溪谷，是當地的賞楓名所。因樹木的鮮豔色彩與溪谷的荒野呈現衝突的對比而被選入「飛驒美濃楓葉三十三選」之一。想感受日本四季變化的獨特魅力嗎?安排一趟40分鐘的散步行程絕對不會讓你失望!",
+                        "id": "jue05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>川浦溪谷",
+                            "add": "〒501-2901 岐阜県關市板取杉原",
+                            "tel": "",
+                            "content": "全長約七公里的斷崖溪谷，是當地的賞楓名所。因樹木的鮮豔色彩與溪谷的荒野呈現衝突的對比而被選入「飛驒美濃楓葉三十三選」之一。想感受日本四季變化的獨特魅力嗎?安排一趟40分鐘的散步行程絕對不會讓你失望!"
+                        },
+                        "season": [
+                            "春",
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "https://sekikanko.jp/modules/content/index.php?lid=187&cid=13",
+                        "img": "../../tw/toukai/img/jue05.jpg?1.0"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_06.png",
+                        "text01": "小瀬鵜飼",
+                        "text02": "小瀨鵜飼與岐阜市的長良川鵜飼一樣有著悠久的歷史。在奧長良川觀光景點，可以搭乘屋形船與漁船一起順流而下，親眼觀賞鵜鶘與職人的出色捕魚手法。",
+                        "id": "jue06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>小瀬鵜飼",
+                            "add": "〒501-3265 岐阜県關市小瀬76-3",
+                            "tel": "",
+                            "content": "小瀨鵜飼與岐阜市的長良川鵜飼一樣有著悠久的歷史。在奧長良川觀光景點，可以搭乘屋形船與漁船一起順流而下，親眼觀賞鵜鶘與職人的出色捕魚手法。"
+                        },
+                        "season": [
+                            "春",
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "https://www.ozeukai.net/",
+                        "img": "../../tw/toukai/img/jue06.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_07.png",
+                        "text01": "岐阜長良川鵜飼",
+                        "text02": "長良川鵜飼的傳統捕魚法已經有著1300年以上的歷史!鵜匠與鵜鶘的呼吸互相配合，熟練的捕魚手法加上夜晚浮在河面上的六把火炬更讓整個捕魚過程形成了夢幻般的景觀。",
+                        "id": "jue07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>岐阜長良川鵜飼",
+                            "add": "〒500-8009　岐阜市湊町1-2　岐阜市鵜飼観覧船事務所",
+                            "tel": "",
+                            "content": "長良川鵜飼的傳統捕魚法已經有著1300年以上的歷史!鵜匠與鵜鶘的呼吸互相配合，熟練的捕魚手法加上夜晚浮在河面上的六把火炬更讓整個捕魚過程形成了夢幻般的景觀。"
+                        },
+                        "season": [
+                            "5月11日～10月15日"
+                        ],
+                        "course": [],
+                        "site": "https://www.ukai-gifucity.jp/ukai/e/",
+                        "img": "../../tw/toukai/img/jue07.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_08.png",
+                        "text01": "川原町",
+                        "text02": "可以租借浴衣與和傘的復古街區。知名度雖然不高，不過正因如此，比起熱鬧的高山，在這裡可以...",
+                        "id": "jue08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>川原町",
+                            "add": "〒 500-8009　岐阜市湊町・〒 500-8008　玉井町・〒 500-8007　元浜町",
+                            "tel": "",
+                            "content": "可以租借浴衣與和傘的復古街區。知名度雖然不高，不過正因如此，比起熱鬧的高山，在這裡可以更悠閒放鬆的享受古城的氛圍。還可以探索小徑內的和菓子店家相當有趣!"
+                        },
+                        "season": [
+                            "通年"
+                        ],
+                        "course": [],
+                        "site": "https://www.gifucvb.or.jp/en/01_sightseeing/01_11.html",
+                        "img": "../../tw/toukai/img/jue08.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_09.png?1.0",
+                        "text01": "犬山城城下町",
+                        "text02": "城下町位於國寶犬山城正下方的廣闊腹地。這裡保有了江戶時期的復古街景，讓到訪的旅客能在這...",
+                        "id": "jue09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>犬山城城下町",
+                            "add": "〒484-0081 愛知県犬山市犬山",
+                            "tel": "",
+                            "content": "城下町位於國寶犬山城南邊的廣闊腹地。這裡保有了江戶時期的復古街景，讓到訪的旅客能在這裡享受到城下町的獨特風情。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://inuyama.gr.jp/castle-town.html",
+                        "img": "../../tw/toukai/img/jue09.jpg?1.0"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_10.png?1.0",
+                        "text01": "木曾川鵜飼",
+                        "text02": "木曾川地區的傳統捕魚手法。作為木曾川夏季代表的「木曾川鵜飼」活動於每年６月１日至１０月...",
+                        "id": "jue10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>木曾川鵜飼",
+                            "add": "〒484-0081 愛知県犬山市犬山北白山平2番地先　木曽川観光株式会社",
+                            "tel": "",
+                            "content": "作為木曾川夏季代表的「木曾川鵜飼」活動於每年６月１日至１０月１５日展開。遊客可以從屋形船觀賞鵜匠的熟練捕魚手法，是體驗在地文化的難得機會。"
+                        },
+                        "season": [
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "https://kisogawa-ukai.jp/",
+                        "img": "../../tw/toukai/img/jue10.jpg?1.0"
+                    }
+                }
+            ]
+        },
+        "gurume": {
+            "section": "section-gurume",
+            "title": "走進當地人的生活是旅途中最難得的體驗。從美食開始<br class=\"pc\">用富有在地風情的料理滿足你的味蕾!",
+            "img": "../../tw/toukai/img/tw/gurume.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_gurume_01.png",
+                        "text01": "下呂温泉街散策",
+                        "text02": "下呂溫泉街除了代表性的甜點外，還可以在這裡享用到日本在地的鄉土料理等各式各樣的美食。穿...",
+                        "id": "mei01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>下呂温泉街散策",
+                            "add": "〒509-2207　岐阜県下呂市湯之島",
+                            "tel": "",
+                            "content": "下呂溫泉街除了代表性的甜點外，還可以在這裡享用到日本在地的鄉土料理等各式各樣的美食。想要體驗日本文化絕對不能錯過。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://centrip-japan.com/spot/gerospa.html",
+                        "img": "../../tw/toukai/img/mei01.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_gurume_02.png",
+                        "text01": "雞chan",
+                        "text02": "使用新鮮雞肉和白菜等食材加上特製的獨門醬料而成的鄉土料理。各個地區與各店鋪都有各自講究...",
+                        "id": "mei02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>雞chan",
+                            "add": "下呂市内全域",
+                            "tel": "",
+                            "content": "使用新鮮雞肉和白菜等食材加上特製的獨門醬料而成的鄉土料理。各個地區與各店鋪都有各自講究的獨特風味，是到訪在地不能錯過的美食之一。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://centrip-japan.com/article/1316.html",
+                        "img": "../../tw/toukai/img/mei02.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_gurume_03.png",
+                        "text01": "宗祇庵",
+                        "text02": "宗祇庵以郡上代表性的舞曲之一「KAWASAKI」為發想製作出了只有這裡才能看到的聖代。當...",
+                        "id": "mei03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>宗祇庵",
+                            "add": "〒501-4216 岐阜県郡上市八幡町本町862-10",
+                            "tel": "",
+                            "content": "宗祇庵以郡上代表性的舞曲之一「KAWASAKI」為發想製作出了只有這裡才能看到的聖代。當然季節限定甜點也千萬別錯過！在復古民宅品嘗現代點心也能拍出有趣的照片呢!"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://sougian.jp/",
+                        "img": "../../tw/toukai/img/mei03.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_gurume_04.png",
+                        "text01": "鰻丼",
+                        "text02": "關市內的在地美食非「鰻魚丼」莫屬!這裡販賣「鰻魚丼」的店舖相當多。鰻魚街有著超過二十間...",
+                        "id": "mei04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>鰻丼",
+                            "add": "關市内",
+                            "tel": "",
+                            "content": "關市內的在地美食非「鰻魚丼」莫屬!這裡販賣「鰻魚丼」的店舖相當多。鰻魚街有著超過二十間以上的店舖，其中更有創業超過150年的店家。想要品嘗在地美食，關市的「鰻魚丼」一定能滿足你的味蕾!"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "",
+                        "img": "../../tw/toukai/img/mei04.jpg"
+                    }
+                }
+            ]
+        },
+        "shisetsu": {
+            "section": "section-shisetsu",
+            "title": "走訪各式歷史建築，從古城到各式紀念館<br class=\"pc\">細細品味時光在這裡留下的每個足跡。",
+            "img": "../../tw/toukai/img/tw/shisetsu.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_01.png",
+                        "text01": "Ideyu早市",
+                        "text02": "想感受日本朝市的獨特魅力嗎?數十間店舖綿延成列販售當地特色酒、工藝品與特產。充滿了日...",
+                        "id": "she01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>Ideyu早市",
+                            "add": "〒509-2202　岐阜県下呂市森2550",
+                            "tel": "",
+                            "content": "想感受日本朝市的獨特魅力嗎?數十間店舖綿延成列販售當地特色酒、工藝品與特產。充滿了日本在地的人情風情呢!"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "https://centrip-japan.com/spot/gerospa.html",
+                        "img": "../../tw/toukai/img/she01.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_02.png",
+                        "text01": "下呂温泉合掌村",
+                        "text02": "下呂溫泉合掌村以被日本指定為重要有形民俗文化財，十多棟合掌式建築所組成的知名觀光景點...",
+                        "id": "she02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>下呂温泉合掌村",
+                            "add": "〒509-2202　岐阜県下呂市森2369",
+                            "tel": "",
+                            "content": "下呂溫泉合掌村以被日本指定為重要有形民俗文化財，十多棟合掌式建築所組成的知名觀光景點。除了可以感受歷史氣息，在村內亦可享受陶器繪製等體驗與在地美食餐廳。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "http://www.gero-gassho.jp/lg_en/",
+                        "img": "../../tw/toukai/img/she02.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_03.png",
+                        "text01": "郡上八幡城",
+                        "text02": "日本木造再建天守閣中歷史最悠久的古城，每年楓葉轉紅的11月都會舉辦「郡上八幡城下町紅葉…",
+                        "id": "she03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>郡上八幡城",
+                            "add": "〒501-4214 岐阜県郡上市八幡町柳町一の平659番地",
+                            "tel": "",
+                            "content": "日本木造再建天守閣中歷史最悠久的古城，每年楓葉轉紅的11月都會舉辦「郡上八幡城下町紅葉祭」，是外國旅客體驗楓葉下的日式祭典的好機會呢!"
+                        },
+                        "season": [
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "http://castle.gujohachiman.com/",
+                        "img": "../../tw/toukai/img/she03.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_04.png",
+                        "text01": "關鍛冶傳承館",
+                        "text02": "關市於約700年前曾作為刀製品的生產地而盛極一時，至今仍保有其傳統與文化。透過關鍛冶傳...",
+                        "id": "she04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>關鍛冶傳承館",
+                            "add": "〒 501-3857　岐阜県關市南春日町9-1",
+                            "tel": "",
+                            "content": "關市於約700年前曾作為刀製品的生產地而盛極一時，至今仍保有其傳統與文化。透過關鍛冶傳承館的設施，旅客可以更了解關鍛冶的技術與相關歷史文物。此外，每月還會舉辦一次由日本刀的鍛造師與技師所帶來的精彩展演。(可能產生相關費用)"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://sekikanko.jp/modules/content/index.php?lid=97",
+                        "img": "../../tw/toukai/img/she04.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_05.png",
+                        "text01": "刃物博物館（刃物屋三秀）",
+                        "text02": "關刃物博物館為發揚傳統刀具文化的刃物屋三秀所營運的體驗型複合設施。不僅販賣「商品」，更...",
+                        "id": "she05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>刃物博物館（刃物屋三秀）",
+                            "add": " 〒501-3265 岐阜県關市小瀬950-1",
+                            "tel": "",
+                            "content": "關刃物博物館為發揚傳統刀具文化的刃物屋三秀所營運的體驗型複合設施。不僅販賣「商品」，更希望傳遞時代背景中人文故事。讓旅客在深度了解、感受日本關市的魅力的同時，更能享受其中!"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "http://www.hamonoyasan.com/",
+                        "img": "../../tw/toukai/img/she05.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_06.png",
+                        "text01": "岐阜城",
+                        "text02": "岐阜城為日本知名戰國武士，織田信長的根據地。可以360度一覽濃尾平野無邊際的壯大景色，夕…",
+                        "id": "she06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>岐阜城",
+                            "add": "〒500-0000　岐阜県岐阜市金華山天守閣18番地",
+                            "tel": "",
+                            "content": "岐阜城為日本知名戰國武士，織田信長的根據地。可以360度一覽濃尾平野無邊際的壯大景色，夕陽日落之美更令人屏息。還可以搭乘纜車前往天守閣。"
+                        },
+                        "season": [
+                            "通年"
+                        ],
+                        "course": [],
+                        "site": "https://www.gifucvb.or.jp/en/01_sightseeing/01_02.html",
+                        "img": "../../tw/toukai/img/she06.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_07.png",
+                        "text01": "岐阜大佛",
+                        "text02": "岐阜城正下方正法寺內的岐阜大佛為日本三大佛之一，高約13.7公尺。以和紙與竹子所建造的大…",
+                        "id": "she07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>岐阜大佛",
+                            "add": "〒500-8018　岐阜市大仏町8",
+                            "tel": "",
+                            "content": "岐阜大佛為日本三大佛之一，高約13.7公尺。以和紙與竹子所建造的大佛像中，岐阜大佛更是日本最大。可以說是岐阜文化代表性的存在!因此如果想要更深入的體驗岐阜文化千萬別錯過~"
+                        },
+                        "season": [
+                            "通年"
+                        ],
+                        "course": [],
+                        "site": "https://www.gifucvb.or.jp/en/01_sightseeing/01_09.html",
+                        "img": "../../tw/toukai/img/she07.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_08.png",
+                        "text01": "大龍寺",
+                        "text02": "大龍寺是個相當特別，有著不倒翁觀音的寺廟。11月庭院中盛開的紅葉滿天星相當壯觀。不過這裡...",
+                        "id": "she08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>大龍寺",
+                            "add": "〒 502-0001　岐阜市粟野2339",
+                            "tel": "",
+                            "content": "大龍寺是個相當特別，有著不倒翁觀音的寺廟。11月庭院中盛開的紅葉滿天星相當壯觀。不過這裡可是只有租車自駕才能抵達的私房景點呢!"
+                        },
+                        "season": [
+                            "11月中旬"
+                        ],
+                        "course": [],
+                        "site": "https://www.gifucvb.or.jp/sightseeing/detail_kankou.php?eid=00010",
+                        "img": "../../tw/toukai/img/she08.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_09.png",
+                        "text01": "國寶犬山城",
+                        "text02": "現存日本最古老的天守閣。更是五大國寶城之一!是海外旅客必訪景點之一。",
+                        "id": "she09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>國寶犬山城",
+                            "add": "〒484-0082 愛知県犬山市犬山北古券65-2",
+                            "tel": "",
+                            "content": "現存日本最古老的天守閣。更是五大國寶城之一!是海外旅客必訪景點之一。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://inuyama-castle.jp/",
+                        "img": "../../tw/toukai/img/she09.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_10.png",
+                        "text01": "三光稻荷",
+                        "text02": "國寶犬山城下的三光稻荷神社，其愛心繪馬是IG上的熱門景點。其位於國寶犬山城的下方，是個相…",
+                        "id": "she10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>三光稻荷",
+                            "add": "〒484-0081 愛知県犬山市犬山北古券４１−１",
+                            "tel": "",
+                            "content": "三光稻荷神社的愛心繪馬是IG上的熱門景點。其位於國寶犬山城的下方，是個相當適合年輕旅客的人氣景點。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://inuyama.gr.jp/sanko-s.html",
+                        "img": "../../tw/toukai/img/she10.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_11.png?1.0",
+                        "text01": "博物館明治村",
+                        "text02": "含有十棟重要文化財建築的主題公園，佔約十五個東京巨蛋的廣大腹地。公園內更整修、還原了...",
+                        "id": "she11"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>博物館明治村",
+                            "add": "〒484-0000 愛知県犬山市字内山1番地",
+                            "tel": "",
+                            "content": "含有十棟重要文化財建築的主題公園，佔約十五個東京巨蛋的廣大腹地。公園內更整修、還原了共67棟明治時期的原始建物，其中更有11棟被指定為日本重要文化財。穿越150年前感受日本歷史的魅力吧。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://www.meijimura.com/",
+                        "img": "../../tw/toukai/img/she11.jpg?1.0"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_12.png?1.0",
+                        "text01": "野外民族博物館小小世界",
+                        "text02": "野外民族博物館「小小世界」一周2.5公里卻彷彿環遊了世界一周，主題公園內展示並復原了從...",
+                        "id": "she12"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>野外民族博物館小小世界",
+                            "add": "〒484-0005 愛知県犬山市今井成沢90-48",
+                            "tel": "",
+                            "content": "野外民族博物館「小小世界」一周2.5公里卻彷彿環遊了世界一周，主題公園內展示並復原了從世界各國所搬移的33棟建物。在這裡可以觀賞並體驗來自世界各地的服飾與美食。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://www.littleworld.jp/",
+                        "img": "../../tw/toukai/img/she12.jpg?1.0"
+                    }
+                }
+            ]
+        },
+        "taiken": {
+            "section": "section-taiken",
+            "title": "歷史與自然除了欣賞，還能更近距離的體驗。無論是日式名湯或是傳<br class=\"pc\">統習俗，親身感受這裡充滿魅力的一切吧!",
+            "img": "../../tw/toukai/img/tw/taiken.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/quweitiyan_1.png",
+                        "text01": "下呂温泉",
+                        "text02": "富有1000年以上歷史的下呂溫泉為日本三大名泉之一。其中滑順的泉質更有著「美人之湯」的...",
+                        "id": "ti01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>下呂温泉",
+                            "add": "〒509-2207　岐阜県下呂市湯之島",
+                            "tel": "",
+                            "content": "富有1000年以上歷史的下呂溫泉為日本三大名泉之一。其中滑順的泉質更有著「美人之湯」的美譽，是外國人到日本一定要體驗的溫泉區之一。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "http://www.gero-spa.or.jp/lg_en/",
+                        "img": "../../tw/toukai/img/ti01.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/quweitiyan_2.png",
+                        "text01": "食物樣品體驗（樣品工坊）",
+                        "text02": "郡上市出身的職人岩崎瀧三所打造的食物樣品工廠已經成為大家都可以前往體驗的熱門設施。來…",
+                        "id": "ti02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>食物樣品體驗（樣品工坊）",
+                            "add": "〒501-4227　岐阜県郡上市八幡町橋本町956番地",
+                            "tel": "",
+                            "content": "郡上市出身的職人岩崎瀧三所打造的食物樣品工廠已經成為大家都可以前往體驗的熱門設施。來到這裡別忘了嘗試看看!做出世界上獨一無二的食物樣品吧!"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://samplekobo.com/",
+                        "img": "../../tw/toukai/img/ti02.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/quweitiyan_3.png",
+                        "text01": "HIRUGANO野餐花園",
+                        "text02": "夏天可以賞牽牛花、秋天則可以享受一望無際的鮮紅波波草的超人氣網美景點！除了賞花外這裡...",
+                        "id": "ti03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>HIRUGANO野餐花園",
+                            "add": "〒501-5301　岐阜県郡上市高鷲町ひるがの4670-75 ",
+                            "tel": "",
+                            "content": "夏天可以賞牽牛花、秋天則可以享受一望無際的鮮紅波波草的超人氣網美景點！除了賞花外這裡還有溜索、越野車等多樣趣味活動也別忘了體驗看看。"
+                        },
+                        "season": [
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "https://www.hiruganokogen.com/summer/",
+                        "img": "../../tw/toukai/img/ti03.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/quweitiyan_4.png?1.0",
+                        "text01": "松鼠村（金華山纜車）",
+                        "text02": "在日本也相當新奇!不僅可以近距離觀賞，還可以與松鼠互動！餵食時會爬到旅客手上的松鼠相...",
+                        "id": "ti04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>犬山・愛知/岐阜・關・郡上・下呂</span>松鼠村（金華山纜車）",
+                            "add": "〒500-8734　岐阜市千畳敷下２５７番地",
+                            "tel": "",
+                            "content": "在日本也相當新奇!不僅可以近距離觀賞，還可以與松鼠互動！餵食時會爬到旅客手上的松鼠相當療癒!特別推薦給喜歡與動物互動體驗的香港旅客。"
+                        },
+                        "season": [
+                            "通年"
+                        ],
+                        "course": [],
+                        "site": "https://www.gifucvb.or.jp/en/01_sightseeing/01_04.html",
+                        "img": "../../tw/toukai/img/ti04.jpg?1.0"
+                    }
+                }
+            ]
+        }
+    },
+    "head": {
+        "title": "犬山・愛知/岐阜・關・郡上・下呂",
+        "description": "犬山・愛知/岐阜・關・郡上・下呂"
+    },
+    "area01_01": {
+        "title": "感受日本中部獨一無二的魅力",
+        "area": " 從中部國際機場出發<br> 延著山麓間的犬山・愛知/岐阜・關・郡上・下呂<br> 用一捧溫泉水感受大自然的恩惠<br> 在每個街町中體驗時光流逝的軌跡<br> 當然也不能少了傳統習俗的趣味體驗<br> 一趟從未享受過的日本深度旅<br> 就從日本中部的歷史薰陶與自然風光出發"
+    },
+    "area01_03": {
+        "top": {
+            "title": "自駕行程推薦",
+            "small_title": "DRIVE COURSE"
+        },
+        "general": {
+            "ic": "距離IC出口",
+            "see_more": "來看看這邊有什麼景點吧..."
+        },
+        "block1": {
+            "map": "img/tw/s_map.png",
+            "title": "中部國際機場出發（愛知 犬山）",
+            "tab": {
+                "schedule_item": {
+                    "centrair": {
+                        "title": "中部國際機場東IC",
+                        "item": "中部國際機場線"
+                    },
+                    "hannda": {
+                        "title": "半田中央JCT",
+                        "item": "知多半島道路"
+                    },
+                    "oogata": {
+                        "title": "大高IC",
+                        "t1": "國道302號",
+                        "t2": "名古屋高速３號大高線",
+                        "t3": "名古屋高速都心環狀線",
+                        "huix1": "名古屋高速１號楠線",
+                        "huixi2": "楠JCT"
+                    },
+                    "komaki": {
+                        "title": "名古屋高速11號小牧線",
+                        "ic": "小牧北 IC",
+                        "huix1": "小牧IC",
+                        "text1": "東名高速道路",
+                        "huix2": "小牧JCT",
+                        "item": [
+                            {
+                                "time": "20min",
+                                "title": "三光稻荷",
+                                "img": "img/4-3_01.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "犬山城城下町",
+                                "img": "img/4-3_02.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "木曾川鵜飼",
+                                "img": "img/4-3_03.png"
+                            },
+                            {
+                                "time": "25min",
+                                "title": "國寶犬山城",
+                                "img": "img/2-1s_01.png"
+                            },
+                            {
+                                "time": "30min",
+                                "title": "野外民族博物館小小世界",
+                                "img": "img/4-3_04.png"
+                            }
+                        ]
+                    },
+                    "chuou": {
+                        "title": "中央自動車道",
+                        "ic": "小牧東 IC",
+                        "item": [
+                            {
+                                "time": "30min",
+                                "title": "博物館明治村",
+                                "img": "img/2-1s_02.png"
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "block2": {
+            "title": "中部国際空港発（岐阜-美濃・下呂）",
+            "tab": {
+                "schedule_item": {
+                    "centrair": {
+                        "title": "中部國際機場東IC",
+                        "item": "中部國際機場線"
+                    },
+                    "hannda": {
+                        "title": "半田中央JCT",
+                        "item": "知多半島道路"
+                    },
+                    "oogata": {
+                        "title": "大高IC",
+                        "t1": "國道302號",
+                        "t2": "名古屋高速３號大高線",
+                        "t3": "名古屋高速都心環狀線",
+                        "t4": "名古屋高速6號清須線",
+                        "t5": "名古屋高速16號一宮線",
+                        "t6": "名神高速道路"
+                    },
+                    "ichinomiya": {
+                        "title": "一宮JCT",
+                        "item": ""
+                    },
+                    "kagami": {
+                        "title": "東海北陸自動車道",
+                        "ic": "岐阜各務原 IC",
+                        "item": [
+                            {
+                                "time": "20min",
+                                "title": "岐阜長良川鵜飼",
+                                "img": "img/2-1s_03.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "岐阜城",
+                                "img": "img/4-3_05.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "松鼠村（金華山纜車）",
+                                "img": "img/4-3_06.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "川原町",
+                                "img": "img/2-1s_04.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "岐阜大佛",
+                                "img": "img/4-3_07.png"
+                            },
+                            {
+                                "time": "30min",
+                                "title": "大龍寺",
+                                "img": "img/4-3_08.png"
+                            }
+                        ]
+                    },
+                    "tokaijidou": {
+                        "title": "東海北陸自動車道",
+                        "item": ""
+                    },
+                    "mino": {
+                        "title": "美濃關JCT",
+                        "item": ""
+                    },
+                    "kannjou": {
+                        "title": "東海環狀自動車道",
+                        "ic": "富加關IC",
+                        "item": [
+                            {
+                                "time": "55min",
+                                "title": "苗代櫻",
+                                "img": "img/4-3_12.png"
+                            },
+                            {
+                                "time": "70min",
+                                "title": "下呂溫泉",
+                                "img": "img/4-3_09.png"
+                            },
+                            {
+                                "time": "70min",
+                                "title": "下呂溫泉街散策",
+                                "img": "img/4-3_10.png"
+                            },
+                            {
+                                "time": "70min",
+                                "title": "Ideyu朝市",
+                                "img": "img/2-1f_01.png"
+                            },
+                            {
+                                "time": "70min",
+                                "title": "下呂溫泉合掌村",
+                                "img": "img/2-1f_02.png"
+                            },
+                            {
+                                "time": "70min",
+                                "title": "雞chan （下呂市内）",
+                                "img": "img/4-3_11.png"
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "block3": {
+            "title": "中部国際空港発（關、郡上）",
+            "tab": {
+                "schedule_item": {
+                    "centrair": {
+                        "title": "中部國際機場東IC",
+                        "item": "中部國際機場線"
+                    },
+                    "hannda": {
+                        "title": "半田中央JCT",
+                        "item": "知多半島道路"
+                    },
+                    "oogata": {
+                        "title": "大高IC",
+                        "t1": "國道302號",
+                        "t2": "名古屋高速３號大高線",
+                        "t3": "名古屋高速都心環狀線",
+                        "t4": "名古屋高速6號清須線",
+                        "t5": "名古屋高速16號一宮線",
+                        "t6": "名神高速道路"
+                    },
+                    "ichinomiya": {
+                        "title": "一宮JCT",
+                        "item": ""
+                    },
+                    "tokai01": {
+                        "title": "東海北陸自動車道",
+                        "ic": "關IC",
+                        "item": [
+                            {
+                                "time": "20min",
+                                "title": "關鍛冶傳承館",
+                                "img": "img/2-1f_06.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "刃物博物館（刃物屋　三秀）",
+                                "img": "img/3-2_01.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "小瀬鵜飼",
+                                "img": "img/3-2_03.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "鰻丼（關市内）",
+                                "img": "img/3-2_02.png"
+                            }
+                        ]
+                    },
+                    "tokai02": {
+                        "title": "東海北陸自動車道",
+                        "ic": "美濃IC",
+                        "item": [
+                            {
+                                "time": "35min",
+                                "title": "無名池（莫內之池）",
+                                "img": "img/3-2_04.png"
+                            },
+                            {
+                                "time": "60min",
+                                "title": "川浦溪谷",
+                                "img": "img/2-1f_04.png"
+                            }
+                        ]
+                    },
+                    "tokai03": {
+                        "title": "東海北陸自動車道",
+                        "ic": "郡上八幡IC",
+                        "item": [
+                            {
+                                "time": "20min",
+                                "title": "郡上八幡城下町・宗祇水",
+                                "img": "img/2-1s_05.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "郡上八幡城",
+                                "img": "img/3-2_06.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "食物樣品體驗（樣品工坊）",
+                                "img": "img/2-1s_06.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "宗祇庵",
+                                "img": "img/3-2_05.png"
+                            }
+                        ]
+                    },
+                    "tokai04": {
+                        "title": "東海北陸自動車道",
+                        "ic": "高鷲IC",
+                        "item": [
+                            {
+                                "time": "20min",
+                                "title": "TAKASU TERRACE",
+                                "img": "img/3-2_07.png"
+                            }
+                        ]
+                    },
+                    "tokai05": {
+                        "title": "東海北陸自動車道",
+                        "ic": "HIRUGANO高原IC",
+                        "item": [
+                            {
+                                "time": "10min",
+                                "title": "HIRUGANO野餐花",
+                                "img": "img/3-2_08.png"
+                            }
+                        ]
+                    }
+                }
+            }
+        }
+    }
+}

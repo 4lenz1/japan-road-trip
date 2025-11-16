@@ -1,0 +1,1949 @@
+{
+    "area01_02": {
+        "area": "<span>選擇體驗活動</span><img src=\"../../common/img/area02/area02_title02.png\" width=\"\" height=\"\" alt=\"\" class=\"\">",
+        "tab": {
+            "tab_fukei": "絕美風景",
+            "tab_gurume": "在地美食",
+            "tab_shisetsu": "各式設施",
+            "tab_taiken": "趣味體驗"
+        },
+        "general": {
+            "recommand": "推薦前往季節",
+            "course": "建議行程天數",
+            "detail": "詳情請點閱這裡",
+            "btn_pop": "../../common/img/area02/btn_more2.png"
+        },
+        "fukei": {
+            "section": "section-fukei",
+            "title": "阿爾卑斯山脈，日本第一的星空，山間與世隔絕的小鎮，都是南信地區最美的風景。",
+            "pc_img": "../../common/img/area02/hukei.png",
+            "sp_img": "../../common/img/area02/hukei.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_01.png",
+                        "text01": "下栗之里",
+                        "text02": "在標高800～1100m的下栗之里處分散著耕地與民家，有著「日本奧地利」的絕美風景之稱。",
+                        "id": "hukei01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>下栗之里",
+                            "add": "〒399-1403 長野縣飯田市上村下栗",
+                            "tel": "",
+                            "content": "在標高800～1100m的下栗之里處分散著耕地與民家，有著「日本奧地利」的絕美風景之稱。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "4天3夜"
+                        ],
+                        "site": "http://www.shimoguri.com/",
+                        "img": "../../common/img/area02/hukei_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_02.png",
+                        "text01": "分杭峠（伊那市長谷）",
+                        "text02": "療癒景點「分杭峠」 位於巨大斷層的中央構造線的位置上。可以在大自然中舒適慢活的度過，因為很療癒所以也是相當具有人氣的景點。",
+                        "id": "hukei02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>分杭峠（伊那市長谷）",
+                            "add": "〒396-0405 長野縣伊那市長谷市野瀬",
+                            "tel": "",
+                            "content": "療癒景點「分杭峠」 位於巨大斷層的中央構造線的位置上。可以在大自然中舒適慢活的度過，因為很療癒所以也是相當具有人氣的景點。"
+                        },
+                        "season": [
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [
+                            "2天1夜"
+                        ],
+                        "site": "https://bungui.fineup.net/",
+                        "img": "../../common/img/area02/hukei_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_03.png",
+                        "text01": "中央阿爾卑斯千疊敷冰斗‧駒之岳纜車",
+                        "text02": "建造到標高2612m的中央阿爾卑斯千疊敷，在日本是高低差最多的駒之岳纜車。只要花7分30秒就能抵達雲端的另一個世界。在登山‧健行的人氣景點當中是排名全國第10位！",
+                        "id": "hukei03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>中央阿爾卑斯千疊敷冰斗‧駒之岳纜車",
+                            "add": "〒399-4117　長野縣駒ヶ根市赤穂759-489",
+                            "tel": "",
+                            "content": "建造到標高2612m的中央阿爾卑斯千疊敷，在日本是高低差最多的駒之岳纜車。只要花7分30秒就能抵達雲端的另一個世界。在登山‧健行的人氣景點當中是排名全國第10位！"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "4天3夜"
+                        ],
+                        "site": "http://www.kankou-komagane.com/zh/",
+                        "img": "../../common/img/area02/hukei_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_04.png",
+                        "text01": "故鄉之丘",
+                        "text02": "眼下望過去的是天龍川、駒根市街景，還有就是背後的中央阿爾卑斯山也是一覽無遺。信州觀賞日落的百選之一。",
+                        "id": "hukei04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>故鄉之丘",
+                            "add": "〒399-4321 長野縣駒ヶ根市",
+                            "tel": "",
+                            "content": "眼下望過去的是天龍川、駒根市街景，還有就是背後的中央阿爾卑斯山也是一覽無遺。信州觀賞日落的百選之一。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜"
+                        ],
+                        "site": "https://www.nagano-tabi.net/modules/enjoy/enjoy_10020001.html",
+                        "img": "../../common/img/area02/hukei_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_05.png",
+                        "text01": "宮田高原",
+                        "text02": "標高1650m，放眼望去能欣賞360°的大自然、從展望台也能眺望中央山脈的美麗風景。是個充滿魅力的露營地。",
+                        "id": "hukei05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>宮田高原",
+                            "add": "〒399-4301 長野縣上伊那郡宮田村宮田高原",
+                            "tel": "",
+                            "content": "標高1650m，放眼望去能欣賞360°的大自然、從展望台也能眺望中央山脈的美麗風景。是個充滿魅力的露營地。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "3天2夜"
+                        ],
+                        "site": "http://kankou.vill.miyada.nagano.jp/miruasobu/%E5%AE%AE%E7%94%B0%E9%AB%98%E5%8E%9F%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E5%A0%B4/",
+                        "img": "../../common/img/area02/hukei_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_06.png",
+                        "text01": "千人塚公園",
+                        "text02": "千人塚公園的背後是阿爾卑斯山，在這可以享受到露營、木槌高爾夫球、水上運動等樂趣。也是當地人休息放鬆的公園。",
+                        "id": "hukei06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>千人塚公園",
+                            "add": "〒399-3705 長野縣上伊那郡飯島町七久保３０１７-108",
+                            "tel": "",
+                            "content": "千人塚公園的背後是阿爾卑斯山，在這可以享受到露營、木槌高爾夫球、水上運動等樂趣。也是當地人休息放鬆的公園。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "3天2夜"
+                        ],
+                        "site": "http://www.inadanikankou.jp/area/iijima/%E5%8D%83%E4%BA%BA%E5%A1%9A%E5%85%AC%E5%9C%92",
+                        "img": "../../common/img/area02/hukei_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_07.png",
+                        "text01": "陣馬形山",
+                        "text02": "標高1445m。能開車前往，可以一覽中央‧南阿爾卑斯的絕美風景，被稱之為「天空露營場」。也能享受到雲海、日落、星空、黎明等美景。",
+                        "id": "hukei07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>陣馬形山",
+                            "add": "",
+                            "tel": "",
+                            "content": "標高1445m。能開車前往，可以一覽中央‧南阿爾卑斯的絕美風景，被稱之為「天空露營場」。也能享受到雲海、日落、星空、黎明等美景。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "https://www.nagano-tabi.net/modules/enjoy/enjoy_47068001.html",
+                        "img": "../../common/img/area02/hukei_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_08.png",
+                        "text01": "楓葉湖",
+                        "text02": "在箕輪水壩周圍植有約1萬株楓樹，因此在楓紅季節這裡就成為了相當有魅力的觀光景點。尤其是在有楓葉隧道之稱的末廣廣場附近，夜晚舉辦的點燈活動更是呈現相當奇幻的景緻。",
+                        "id": "hukei08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "楓葉湖",
+                            "add": "上伊那郡箕輪町東箕輪2071番地18",
+                            "tel": "",
+                            "content": "蕎麥花通常是白色，但在這裡卻可以欣賞到粉色的蕎麥花。每年到了秋季，面積4.2公頃的廣闊花田就會被染上絕美粉色!"
+                        },
+                        "season": [
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "https://www.minowa-town.jp/%e3%82%82%e3%81%bf%e3%81%98%e6%b9%96/",
+                        "img": "../../common/img/area02/hukei_pop_08.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_09.png",
+                        "text01": "赤蕎麥之里",
+                        "text02": "蕎麥花通常是白色，但在這裡卻可以欣賞到粉色的蕎麥花。每年到了秋季，面積4.2公頃的廣闊花田就會被染上絕美粉色!",
+                        "id": "hukei09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "赤蕎麥之里",
+                            "add": "上伊那郡箕輪町中箕輪5715番地1",
+                            "tel": "",
+                            "content": "蕎麥花通常是白色，但在這裡卻可以欣賞到粉色的蕎麥花。每年到了秋季，面積4.2公頃的廣闊花田就會被染上絕美粉色!"
+                        },
+                        "season": [
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "http://furutanosato.starfree.jp/index.html",
+                        "img": "../../common/img/area02/hukei_pop_09.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_10.png",
+                        "text01": "松尾峽(螢火蟲)",
+                        "text02": "松尾峽的源氏螢火蟲可以說是日本第一，每年6月中旬會在町內舉辦「螢火蟲祭典」。螢火蟲在夜晚穿梭的景象相當夢幻，讓到訪的旅客都深受感動。",
+                        "id": "hukei10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "松尾峽(螢火蟲)",
+                            "add": "",
+                            "tel": "",
+                            "content": "松尾峽的源氏螢火蟲可以說是日本第一，每年6月中旬會在町內舉辦「螢火蟲祭典」。螢火蟲在夜晚穿梭的景象相當夢幻，讓到訪的旅客都深受感動。"
+                        },
+                        "season": [
+                            "夏"
+                        ],
+                        "course": [],
+                        "site": "http://kankou.town.tatsuno.nagano.jp/firefly.html",
+                        "img": "../../common/img/area02/hukei_pop_10.jpg"
+                    }
+                }
+            ]
+        },
+        "gurume": {
+            "section": "section-gurume",
+            "title": "好山好水孕育出的美食文化，從庶民美食到西式點心，無一不能看出在地居民對「食」的用心。",
+            "pc_img": "../../common/img/area02/gurume.png",
+            "sp_img": "../../common/img/area02/gurume_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_01.png",
+                        "text01": "HIRANOYA",
+                        "text02": "坐落在鄉村能讓時間慢慢流逝的優閒咖啡廳。時髦又美味且很有隱居空間感的環境中享受奢華的氣氛。在療癒空間好好的喘息一下吧！",
+                        "id": "gurume01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>HIRANOYA",
+                            "add": "〒395-0043 長野県飯田市通り町１丁目１２",
+                            "tel": "",
+                            "content": "坐落在鄉村能讓時間慢慢流逝的優閒咖啡廳。時髦又美味且很有隱居空間感的環境中享受奢華的氣氛。在療癒空間好好的喘息一下吧！"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "3天2夜"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/gurume_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_02.png",
+                        "text01": "炒肉麵/信州蕎麥麵",
+                        "text02": "炒肉麵是誕生在昭和30年左右的伊那市。現今依舊也是市民熱愛的國民美食。將粗的中華麵條蒸過後加入羊肉、高麗菜就完成了，並且伴隨著蒜頭風味。信州蕎麥麵的起源地「伊那市」。高遠蕎麥麵則是「辣味醬汁蕎麥麵」的原型，醬汁的特色就是用，炒過的味增、辣蘿蔔、蔥等調味。也有很多手打蕎麥麵的店。",
+                        "id": "gurume02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>炒肉麵/信州蕎麥麵",
+                            "add": "",
+                            "tel": "",
+                            "content": "炒肉麵是誕生在昭和30年左右的伊那市。現今依舊也是市民熱愛的國民美食。將粗的中華麵條蒸過後加入羊肉、高麗菜就完成了，並且伴隨著蒜頭風味。信州蕎麥麵的起源地「伊那市」。高遠蕎麥麵則是「辣味醬汁蕎麥麵」的原型，醬汁的特色就是用，炒過的味增、辣蘿蔔、蔥等調味。也有很多手打蕎麥麵的店。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "3天2夜"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/gurume_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_03.png",
+                        "text01": "法式鹹可麗餅（食物）",
+                        "text02": "「使用伊那谷產的麵粉」「不僅是麵粉，也會使用一種以上的伊那谷產食材」，符合以上這兩種條件就是「信州伊那谷的法式鹹可麗餅」。品嚐這集結了伊那谷的濃縮精華「美味」，感受伊那谷的豐富自然恩惠。",
+                        "id": "gurume03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>法式鹹可麗餅（食物）",
+                            "add": "",
+                            "tel": "",
+                            "content": "「使用伊那谷產的麵粉」「不僅是麵粉，也會使用一種以上的伊那谷產食材」，符合以上這兩種條件就是「信州伊那谷的法式鹹可麗餅」。品嚐這集結了伊那谷的濃縮精華「美味」，感受伊那谷的豐富自然恩惠。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "https://www.facebook.com/inadanigalette/",
+                        "img": "../../common/img/area02/gurume_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_04.png",
+                        "text01": "駒根農場鈴蘭霜淇淋",
+                        "text02": "使用100%鈴蘭牛奶的濃醇霜淇淋，在當地也是相當有人氣！一日銷售1000個以上！",
+                        "id": "gurume04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>駒根農場鈴蘭霜淇淋",
+                            "add": "〒399-4117 長野縣駒ヶ根市赤穂 北割一區759−446",
+                            "tel": "",
+                            "content": "使用100%鈴蘭牛奶的濃醇霜淇淋，在當地也是相當有人氣！一日銷售1000個以上！"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜"
+                        ],
+                        "site": "http://www.suzuran-h.co.jp/",
+                        "img": "../../common/img/area02/gurume_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_05.png",
+                        "text01": "駒根醬汁豬排丼",
+                        "text02": "昭和初期時代在駒根市內就開始提供了。特色是在高麗菜絲上放上大又厚的炸豬排。",
+                        "id": "gurume05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>駒根醬汁豬排丼",
+                            "add": "",
+                            "tel": "",
+                            "content": "昭和初期時代在駒根市內就開始提供了。特色是在高麗菜絲上放上大又厚的炸豬排。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "4天3夜"
+                        ],
+                        "site": "http://www.kankou-komagane.com/pdf/2016sauceKatsuGuide.pdf",
+                        "img": "../../common/img/area02/gurume_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_06.png",
+                        "text01": "信州　里的菓子工房",
+                        "text02": "使用與當地農家們所打造的栗子品牌「信州伊那栗」，想把良好品質的食材所做成的菓子呈現給大家！",
+                        "id": "gurume06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>信州　里的菓子工房",
+                            "add": "〒399-3705 長野縣上伊那郡飯島町七久保２５１３-2",
+                            "tel": "",
+                            "content": "使用與當地農家們所打造的栗子品牌「信州伊那栗」，想把良好品質的食材所做成的菓子呈現給大家！"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "3天2夜"
+                        ],
+                        "site": "https://shinsyusatonokakoubou.co.jp/",
+                        "img": "../../common/img/area02/gurume_pop_06.png"
+                    }
+                }
+            ]
+        },
+        "shisetsu": {
+            "section": "section-shisetsu",
+            "title": "在名湯中放下都市的喧鬧，在石佛前感受心靈片刻的平靜，尋找每個設施獨特的意義。",
+            "pc_img": "../../common/img/area02/shisetsu.png",
+            "sp_img": "../../common/img/area02/shisetsu.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_01.png",
+                        "text01": "仲之町",
+                        "text02": "昭和22年的火災發生時，因為是被損壞較少的區域，所以遺留較多的歷史建築物。",
+                        "id": "shisetsu01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>仲之町",
+                            "add": "〒395-0021 長野県飯田市仲ノ町",
+                            "tel": "",
+                            "content": "昭和22年的火災發生時，因為是被損壞較少的區域，所以遺留較多的歷史建築物。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "3天2夜",
+                            "4天3夜"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/shisetsu_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_02.png",
+                        "text01": "茅草屋之館",
+                        "text02": "茅草屋之館坐落於在群山擁抱的大自然中，以高13公尺寬43公尺為日本第一的茅草房屋。除了提供住宿的服務外，還可以品嘗使用香菇、野菜等在地食材的宴席料理(需預約)，也別錯過當地職人的手打蕎麥麵!",
+                        "id": "shisetsu02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "茅草屋之館",
+                            "add": "上伊那郡辰野町大字横川2766",
+                            "tel": "",
+                            "content": "茅草屋之館坐落於在群山擁抱的大自然中，以高13公尺寬43公尺為日本第一的茅草房屋。除了提供住宿的服務外，還可以品嘗使用香菇、野菜等在地食材的宴席料理(需預約)，也別錯過當地職人的手打蕎麥麵!"        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://kayabukinoyakata.jp/",
+                        "img": "../../common/img/area02/shisetsu_pop_02.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_03.png",
+                        "text01": "高遠城址公園",
+                        "text02": "園內約有1500棵櫻花樹，自古開始就有「天下第一櫻」之稱，也被票選為全國知名的「櫻花名所100選」之一。",
+                        "id": "shisetsu03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>高遠城址公園",
+                            "add": "〒396-0213 長野縣伊那市高遠町東高遠",
+                            "tel": "",
+                            "content": "園內約有1500棵櫻花樹，自古開始就有「天下第一櫻」之稱，也被票選為全國知名的「櫻花名所100選」之一。"
+                        },
+                        "season": [
+                            "春"
+                        ],
+                        "course": [
+                            "3天2夜"
+                        ],
+                        "site": "http://www.inacity.jp/shisetsu/koenshisetsu/takatojoshikoen.html",
+                        "img": "../../common/img/area02/shisetsu_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_04.png",
+                        "text01": "高遠町",
+                        "text02": "JR巴士高遠站的周邊有神社佛閣、舊池上家、舊馬島家等歷史建造物。高遠石工的石佛等散布在此。",
+                        "id": "shisetsu04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>高遠町",
+                            "add": "",
+                            "tel": "",
+                            "content": "JR巴士高遠站的周邊有神社佛閣、舊池上家、舊馬島家等歷史建造物。高遠石工的石佛等散布在此。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/shisetsu_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_05.png",
+                        "text01": "高遠石工的石佛",
+                        "text02": "江戶時代，信州高遠是全國知名的石工故鄉，在全國活耀且持有優秀技術的「高遠石工」。",
+                        "id": "shisetsu05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>高遠石工的石佛",
+                            "add": "",
+                            "tel": "",
+                            "content": "江戶時代，信州高遠是全國知名的石工故鄉，在全國活耀且持有優秀技術的「高遠石工」。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "3天2夜"
+                        ],
+                        "site": "https://www.inacity.jp/kurashi/shogaigakushu_bunka/bunka/takatoishiku.html",
+                        "img": "../../common/img/area02/shisetsu_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_06.png",
+                        "text01": "綠色農園（產地直銷）",
+                        "text02": "正式的迎接春天，蔬菜、花苗、當季山菜等，豐富種類擺放至店頭。",
+                        "id": "shisetsu06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>綠色農園（產地直銷）",
+                            "add": "〒396-0027 長野縣伊那市ますみヶ丘３５１-7",
+                            "tel": "",
+                            "content": "正式的迎接春天，蔬菜、花苗、當季山菜等，豐富種類擺放至店頭。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "https://green-farm.asia/",
+                        "img": "../../common/img/area02/shisetsu_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_07.png",
+                        "text01": "光前寺(天台宗別格本山)",
+                        "text02": "長野縣首屈一指的大寺。早太郎傳說和光前寺。庭園是國家指定的名勝之地。",
+                        "id": "shisetsu07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>光前寺(天台宗別格本山)",
+                            "add": "〒399-4117 長野縣駒ヶ根市赤穂２９",
+                            "tel": "",
+                            "content": "長野縣首屈一指的大寺。早太郎傳說和光前寺。庭園是國家指定的名勝之地。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "http://www.kozenji.or.jp/",
+                        "img": "../../common/img/area02/shisetsu_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_08.png",
+                        "text01": "養命酒駒根工廠",
+                        "text02": "在森林裡的養命酒工廠。也設置咖啡廳與商店。還能輕鬆愉快的體驗養命酒的製作。",
+                        "id": "shisetsu08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>養命酒駒根工廠",
+                            "add": "〒399-4117 長野縣駒ヶ根市赤穂１６４１０",
+                            "tel": "",
+                            "content": "在森林裡的養命酒工廠。也設置咖啡廳與商店。還能輕鬆愉快的體驗養命酒的製作。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "3天2夜"
+                        ],
+                        "site": "https://www.yomeishu.co.jp/komagane/",
+                        "img": "../../common/img/area02/shisetsu_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_09.png",
+                        "text01": "悠合之森 豪華野營&餐廳",
+                        "text02": "安靜森林中的餐廳。也有能住宿的豪華野營。",
+                        "id": "shisetsu09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>悠合之森 豪華野營&amp;餐廳",
+                            "add": "〒399-4117 長野縣駒ヶ根市赤穂１６６１３-3",
+                            "tel": "",
+                            "content": "安靜森林中的餐廳。也有能住宿的豪華野營。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "https://yougocafecampglamping.jimdo.com/",
+                        "img": "../../common/img/area02/shisetsu_pop_09.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_10.png",
+                        "text01": "FIRESIDE",
+                        "text02": "薪暖爐專賣店的展示中心兼直營店。為了讓薪火更能融入生活帶來快樂，也備齊了各式商品。",
+                        "id": "shisetsu10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>FIRESIDE",
+                            "add": "〒399-4117 長野縣駒ヶ根市 赤穂４９７-871",
+                            "tel": "",
+                            "content": "薪暖爐專賣店的展示中心兼直營店。為了讓薪火更能融入生活帶來快樂，也備齊了各式商品。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://www.firesidestove.com/aboutus/aboutus_e.html",
+                        "img": "../../common/img/area02/shisetsu_pop_10.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_11.png",
+                        "text01": "本坊酒造信州火星蒸餾所",
+                        "text02": "長野縣中央阿爾卑斯駒岳山麓，標高798m的美麗深綠森林所圍繞。",
+                        "id": "shisetsu11"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>本坊酒造信州火星蒸餾所",
+                            "add": "〒399-4301 長野縣上伊那郡宮田村４７５２-31",
+                            "tel": "",
+                            "content": "長野縣中央阿爾卑斯駒岳山麓，標高798m的美麗深綠森林所圍繞。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://www.hombo.co.jp/company/kura/shinshu.html",
+                        "img": "../../common/img/area02/shisetsu_pop_11.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_12.png",
+                        "text01": "飯島町歴史民俗資料館・飯島陣屋",
+                        "text02": "明治時期被損壞的建築物，以挖掘調查、古文書作為依據去進行修復。在真實的圍爐裹邊放鬆休息、還能腳色扮演古代官員，體驗時間暫停回到古代吧！",
+                        "id": "shisetsu12"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>飯島町歴史民俗資料館・飯島陣屋",
+                            "add": "〒399-3702 長野縣上伊那郡飯島町飯島２３０９-1",
+                            "tel": "",
+                            "content": "明治時期被損壞的建築物，以挖掘調查、古文書作為依據去進行修復。在真實的圍爐裹邊放鬆休息、還能腳色扮演古代官員，體驗時間暫停回到古代吧！"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "https://www.nagano-museum.com/info/detail.php?fno=151",
+                        "img": "../../common/img/area02/shisetsu_pop_12.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/seshi-13-thumb.png",
+                        "text01": "高遠SHINWA之丘玫瑰花園",
+                        "text02": "占地約10000平方米，植有約270種、3000株以上的玫瑰。紅、黃、白、粉各式玫瑰應有盡有。從多樣化的玫瑰品種到修景玫瑰，各個季節都能享受賞花的樂趣。園內的高台還可以一覽街市甚至中央阿爾卑斯的景觀。",
+                        "id": "shisetsu13"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>高遠SHINWA之丘玫瑰花園",
+                            "add": "〒396-0213 長野県伊那市高遠町東高遠",
+                            "tel": "",
+                            "content": "占地約10000平方米，植有約270種、3000株以上的玫瑰。紅、黃、白、粉各式玫瑰應有盡有。從多樣化的玫瑰品種到修景玫瑰，各個季節都能享受賞花的樂趣。園內的高台還可以一覽街市甚至中央阿爾卑斯的景觀。"
+                        },
+                        "season": [
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "",
+                        "img": "../../common/img/area02/seshi-13.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_14.png",
+                        "text01": "信州大芝高原",
+                        "text02": "蕎麥花通常是白色，但在這裡卻可以欣賞到粉色的蕎麥花。每年到了秋季，面積4.2公頃的廣闊花田就會被染上絕美粉色!",
+                        "id": "shisetsu14"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "信州大芝高原",
+                            "add": "上伊那郡南箕輪村2358-5",
+                            "tel": "",
+                            "content": "蕎麥花通常是白色，但在這裡卻可以欣賞到粉色的蕎麥花。每年到了秋季，面積4.2公頃的廣闊花田就會被染上絕美粉色!"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://oshiba-michinoeki.net/",
+                        "img": "../../common/img/area02/shisetsu_pop_14.jpg"
+                    }
+                }
+            ]
+        },
+        "taiken": {
+            "section": "section-taiken",
+            "title": "無論是與農家一起採收當季蔬果，或是在山頂渡過難得的露營夜晚，在鄉間才有的特別體驗您千萬不能錯過。",
+            "pc_img": "../../common/img/area02/taiken.png",
+            "sp_img": "../../common/img/area02/taiken_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_01.png",
+                        "text01": "採水果",
+                        "text02": "在能眺望南阿爾卑斯山的農園採水果。採收當季水果＆品嚐道地好滋味。",
+                        "id": "taiken01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>採水果",
+                            "add": "〒399-3304 長野県下伊那郡松川町大島2065-1",
+                            "tel": "",
+                            "content": "在能眺望南阿爾卑斯山的農園採水果。採收當季水果＆品嚐道地好滋味。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "4天3夜"
+                        ],
+                        "site": "http://www.matsukan.net/",
+                        "img": "../../common/img/area02/taiken_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_02.png",
+                        "text01": "昼神溫泉",
+                        "text02": "因為良好的溫泉泉質，所以也被稱讚為美肌的溫泉。",
+                        "id": "taiken02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>昼神溫泉",
+                            "add": "長野縣下伊那郡阿智村智里425",
+                            "tel": "",
+                            "content": "因為良好的溫泉泉質，所以也被稱讚為美肌的溫泉。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜"
+                        ],
+                        "site": "http://hirugamionsen.jp/tw/",
+                        "img": "../../common/img/area02/taiken_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_03.png",
+                        "text01": "夜間行程",
+                        "text02": "依據環境省對全國星空持續的觀察當中，被票選認可為第一名(平成18年)之「最能看見耀眼星星的場所」。日本第一的星空鄉村「阿智村」。",
+                        "id": "taiken03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>夜間行程",
+                            "add": "〒395-0304 長野縣下伊那郡阿智村智里3731-4",
+                            "tel": "",
+                            "content": "依據環境省對全國星空持續的觀察當中，被票選認可為第一名(平成18年)之「最能看見耀眼星星的場所」。日本第一的星空鄉村「阿智村」。"
+                        },
+                        "season": [
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "3天2夜",
+                            "4天3夜"
+                        ],
+                        "site": "http://sva.jp/",
+                        "img": "../../common/img/area02/taiken_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_04.png",
+                        "text01": "飯島町　與田切公園（露營場）",
+                        "text02": "除了露營用地之外，網球場、游泳池等設施也是非常完善，一年之中也會舉辦各式各樣的活動。公園內湧出的天然水「越百之水」是信州的知名秘水票選15名當中之水，是飲用者們首選的熟悉之水。",
+                        "id": "taiken04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>飯島町　與田切公園（露營場）",
+                            "add": "長野縣上伊那郡飯島町 飯島與田切",
+                            "tel": "",
+                            "content": "除了露營用地之外，網球場、游泳池等設施也是非常完善，一年之中也會舉辦各式各樣的活動。公園內湧出的天然水「越百之水」是信州的知名秘水票選15名當中之水，是飲用者們首選的熟悉之水。"
+                        },
+                        "season": [
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "https://www.nagano-tabi.net/modules/enjoy/enjoy_45068002.html",
+                        "img": "../../common/img/area02/taiken_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_05.png",
+                        "text01": "伊那市　千代田湖（露營場）",
+                        "text02": "被美麗的樹木包圍的千代田湖。標高1300m，非常適合搭起帳篷。",
+                        "id": "taiken05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>伊那市　千代田湖（露營場）",
+                            "add": "〒396-0301 長野縣伊那市高遠町藤澤４９７5",
+                            "tel": "",
+                            "content": "被美麗的樹木包圍的千代田湖。標高1300m，非常適合搭起帳篷。"
+                        },
+                        "season": [
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "https://www.inacity.jp/kankojoho/kanko_news/174t_knka20190423.html",
+                        "img": "../../common/img/area02/taiken_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_06.png",
+                        "text01": "伊那市　鹿嶺高原（露營場）",
+                        "text02": "標高超過1800m的高原，盛夏時期也大約是20℃左右的舒適涼快感。日落、滿天的星空也千萬別錯過囉！",
+                        "id": "taiken06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>伊那市　鹿嶺高原（露營場）",
+                            "add": "〒396-0401 長野縣伊那市長谷非持3817-2",
+                            "tel": "",
+                            "content": "標高超過1800m的高原，盛夏時期也大約是20℃左右的舒適涼快感。日落、滿天的星空也千萬別錯過囉！"
+                        },
+                        "season": [
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [],
+                        "site": "https://karei-kogen.com/",
+                        "img": "../../common/img/area02/taiken_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_07.png",
+                        "text01": "農家住宿、農業體驗",
+                        "text02": "農家住宿是伊那市的爸爸媽媽，為了讓前來住宿的大家能享受到更親近的交流，所持續在努力的。冬季無體驗農業活動，其他的季節還是有很多的農作物。",
+                        "id": "taiken07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>農家住宿、農業體驗",
+                            "add": "",
+                            "tel": "",
+                            "content": "農家住宿是伊那市的爸爸媽媽，為了讓前來住宿的大家能享受到更親近的交流，所持續在努力的。冬季無體驗農業活動，其他的季節還是有很多的農作物。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬",
+                            "春",
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "http://mirai-ichinoha.jp/",
+                        "img": "../../common/img/area02/taiken_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_08.png",
+                        "text01": "絲綢博物館",
+                        "text02": "展示養蠶業歷史和蠶生態研究資料的博物館。可以見學飼養蠶的過程。也設立紡織、體驗手作蠶絲球工紡、餐廳。",
+                        "id": "taiken08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>絲綢博物館",
+                            "add": "〒399-4321 長野縣駒ヶ根市 ４８２",
+                            "tel": "",
+                            "content": "展示養蠶業歷史和蠶生態研究資料的博物館。可以見學飼養蠶的過程。也設立紡織、體驗手作蠶絲球工紡、餐廳。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://komagane-silk.com/zh/zh-home/",
+                        "img": "../../common/img/area02/taiken_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_09.png",
+                        "text01": "中川村蜂蜜工房",
+                        "text02": "可以品嚐到珍貴且稀少的日本蜜蜂的蜂蜜之體驗工房。",
+                        "id": "taiken09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>長野・伊那谷</span>中川村蜂蜜工房",
+                            "add": "〒399-3801 長野縣上伊那郡中川村大草４０７４",
+                            "tel": "",
+                            "content": "可以品嚐到珍貴且稀少的日本蜜蜂的蜂蜜之體驗工房。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜"
+                        ],
+                        "site": "https://www.hachimitsukobo.com/",
+                        "img": "../../common/img/area02/taiken_pop_09.png"
+                    }
+                }
+            ]
+        }
+    },
+    "head": {
+        "title": "租車自駕 | 走進伊那谷的絕美自然風光。",
+        "description": "在日本租車自駕方便快速，讓你輕鬆安排日本中部的深度之旅。從日本阿爾卑斯山脈到各式在地傳統美食，感受中部地區的無限魅力，今天就開始準備出發!"
+    },
+    "area01_01": {
+        "title": "走進山脈間的自然純樸",
+        "area": "長野・伊那谷",
+        "content": "從中部國際機場到日本阿爾卑斯山脈，從都市的喧囂到純樸的鄉間，<br class=\"pc\">感受日本名山的威嚴震撼，體驗鄉間農家的熱情款待。<br class=\"pc\">抬頭是滿天的星星，眼前是山林間的雲霧飄渺。處處都是驚喜等你來發掘。"
+    },
+    "area01_03": {
+        "title": "自駕行程推薦",
+        "tab_btn": {
+            "tab_1": "2天1夜（品嘗在地美食）",
+            "tab_2": "2天1夜（體會絕美山水）",
+            "tab_3": "3天2夜",
+            "tab_4": "4天3夜"
+        },
+        "note": "※由於是範例行程，出發與抵達中部國際機場的時間， 請依照搭乘的航空公司、旅遊情況等進行調整。",
+        "drive": [
+            {
+                "map_image": "../../common/img/area02/2days_food.png",
+                "course": {
+                    "title": "2天1夜<span>（品嘗在地美食）</span>",
+                    "description": "來自伊那谷乾淨的空氣和水，在美麗的大自然中孕育出的新鮮食材。<br>每一樣在地美食都是來自山水間的文化與堅持。",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "約120分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am700.png",
+                                            "alt": "7:00AM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "在機場租車後即可出發。",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>飯<br>田</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "約25分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am900.png",
+                                            "alt": ""
+                                        },
+                                        "title": "採水果",
+                                        "text": "在能眺望南阿爾卑斯山的農園採水果。採收當季水果＆品嚐道地好滋味。",
+                                        "pc_image": "../../common/img/area02/2-1f_01.png",
+                                        "sp_image": "../../common/img/area02/2-1f_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "約60分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "HIRANOYA",
+                                        "text": "坐落在鄉村能讓時間慢慢流逝的優閒咖啡廳。時髦又美味且很有隱居空間感的環境中享受奢華的氣氛。在療癒空間好好的喘息一下吧！",
+                                        "pc_image": "../../common/img/area02/2-1f_02.png",
+                                        "sp_image": "../../common/img/area02/2-1f_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>伊<br>那</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "約30分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1700.png",
+                                            "alt": ""
+                                        },
+                                        "title": "炒肉麵/信州蕎麥麵",
+                                        "text": "炒肉麵是誕生在昭和30年左右的伊那市。現今依舊也是市民熱愛的國民美食。將粗的中華麵條蒸過後加入羊肉、高麗菜就完成了，並且伴隨著蒜頭風味。信州蕎麥麵的起源地「伊那市」。高遠蕎麥麵則是「辣味醬汁蕎麥麵」的原型，醬汁的特色就是用，炒過的味增、辣蘿蔔、蔥等調味。也有很多手打蕎麥麵的店。",
+                                        "pc_image": "../../common/img/area02/2-1f_03.png",
+                                        "sp_image": "../../common/img/area02/2-1f_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "約25分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "中川村蜂蜜工房",
+                                        "text": "可以品嚐到珍貴且稀少的日本蜜蜂的蜂蜜之體驗工房。",
+                                        "pc_image": "../../common/img/area02/2-1f_04.png",
+                                        "sp_image": "../../common/img/area02/2-1f_04.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last2\"><span>駒<br>ケ<br>根</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "約10分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "駒根醬汁豬排丼",
+                                        "text": "昭和初期時代在駒根市內就開始提供了。特色是在高麗菜絲上放上大又厚的炸豬排。",
+                                        "pc_image": "../../common/img/area02/2-1f_05.png",
+                                        "sp_image": "../../common/img/area02/2-1f_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "約150分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "駒根農場鈴蘭霜淇淋",
+                                        "text": "使用100%鈴蘭牛奶的濃醇霜淇淋，在當地也是相當有人氣！一日銷售1000個以上！",
+                                        "pc_image": "../../common/img/area02/2-1f_06.png",
+                                        "sp_image": "../../common/img/area02/2-1f_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "抵達後請在機場還車。",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area02/n_2days_sea.png",
+                "course": {
+                    "title": "2天1夜<span>（體會絕美山水）</span>",
+                    "description": "從滿天星空到日本名湯，從壯闊的山麓間到充滿特色的咖啡小店，<br>走進伊那谷感受未知的日本。",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "約180分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am700.png",
+                                            "alt": "7:00AM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "在機場租車後即可出發。",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>西<br>尾</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "約80分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "下栗之里",
+                                        "text": "在標高800～1100m的下栗之里處分散著耕地與民家，有著「日本奧地利」的絕美風景之稱。",
+                                        "pc_image": "../../common/img/area02/2-1s_01.png",
+                                        "sp_image": "../../common/img/area02/2-1s_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "約15分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "昼神溫泉",
+                                        "text": "因為良好的溫泉泉質，所以也被稱讚為美肌的溫泉。",
+                                        "pc_image": "../../common/img/area02/2-1s_02.png",
+                                        "sp_image": "../../common/img/area02/2-1s_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>駒<br>ケ<br>根</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "約80分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "夜間行程",
+                                        "text": "依據環境省對全國星空持續的觀察當中，被票選認可為第一名(平成18年)之「最能看見耀眼星星的場所」。日本第一的星空鄉村「阿智村」。",
+                                        "pc_image": "../../common/img/area02/2-1s_03.png",
+                                        "sp_image": "../../common/img/area02/2-1s_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "約45分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am900.png",
+                                            "alt": ""
+                                        },
+                                        "title": "中央阿爾卑斯千疊敷冰斗・駒之岳纜車",
+                                        "text": "建造到標高2612m的中央阿爾卑斯千疊敷，在日本是高低差最多的駒之岳纜車。只要花7分30秒就能抵達雲端的另一個世界。在登山‧健行的人氣景點當中是排名全國第10位！",
+                                        "pc_image": "../../common/img/area02/2-1s_04.png",
+                                        "sp_image": "../../common/img/area02/2-1s_04.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last2\"><span>伊<br>那</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "約25分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "故鄉之丘",
+                                        "text": "眼下望過去的是天龍川、駒根市街景，還有就是背後的中央阿爾卑斯山也是一覽無遺。信州觀賞日落的百選之一。",
+                                        "pc_image": "../../common/img/area02/2-1s_05.png",
+                                        "sp_image": "../../common/img/area02/2-1s_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "約180分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "分杭峠",
+                                        "text": "療癒景點「分杭峠」 位於巨大斷層的中央構造線的位置上。可以在大自然中舒適慢活的度過，因為很療癒所以也是相當具有人氣的景點。",
+                                        "pc_image": "../../common/img/area02/2-1s_06.png",
+                                        "sp_image": "../../common/img/area02/2-1s_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "抵達後請在機場還車。",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area02/n_3days.png",
+                "course": {
+                    "title": "3天2夜",
+                    "description": "除了體驗鄉間城鎮的純樸民風與溫暖的人情味，<br>走訪在地美食與傳統工藝也能讓你的旅行更豐富。",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "約60分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am730.png",
+                                            "alt": "7:30AM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "在機場租車後即可出發。",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>飯<br>田</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "約3分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "仲之町",
+                                        "text": "昭和22年的火災發生時，因為是被損壞較少的區域，所以遺留較多的歷史建築物。",
+                                        "pc_image": "../../common/img/area02/3-2_01.png",
+                                        "sp_image": "../../common/img/area02/3-2_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "約15分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "HIRANOYA",
+                                        "text": "坐落在鄉村能讓時間慢慢流逝的優閒咖啡廳。時髦又美味且很有隱居空間感的環境中享受奢華的氣氛。在療癒空間好好的喘息一下吧！",
+                                        "pc_image": "../../common/img/area02/3-2_02.png",
+                                        "sp_image": "../../common/img/area02/3-2_02.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "約25分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "採水果",
+                                        "text": "在能眺望南阿爾卑斯山的農園採水果。採收當季水果＆品嚐道地好滋味。",
+                                        "pc_image": "../../common/img/area02/2-1f_01.png",
+                                        "sp_image": "../../common/img/area02/2-1f_01.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>駒<br>ケ<br>根</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "約45分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "夜間行程",
+                                        "text": "依據環境省對全國星空持續的觀察當中，被票選認可為第一名(平成18年)之「最能看見耀眼星星的場所」。日本第一的星空鄉村「阿智村」。",
+                                        "pc_image": "../../common/img/area02/3-2_04.png",
+                                        "sp_image": "../../common/img/area02/3-2_04.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "約10分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "養命酒駒根工廠",
+                                        "text": "在森林裡的養命酒工廠。也設置咖啡廳與商店。還能輕鬆愉快的體驗養命酒的製作。",
+                                        "pc_image": "../../common/img/area02/3-2_05.png",
+                                        "sp_image": "../../common/img/area02/3-2_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "約60分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "信州里的菓子工房",
+                                        "text": "使用與當地農家們所打造的栗子品牌「信州伊那栗」，想把良好品質的食材所做成的菓子呈現給大家！",
+                                        "pc_image": "../../common/img/area02/3-2_06.png",
+                                        "sp_image": "../../common/img/area02/3-2_06.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_07.png",
+                                            "alt": "07",
+                                            "ride": "約70分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "宮田高原",
+                                        "text": "標高1650m，放眼望去能欣賞360°的大自然、從展望台也能眺望中央山脈的美麗風景。是個充滿魅力的露營地。",
+                                        "pc_image": "../../common/img/area02/3-2_07.png",
+                                        "sp_image": "../../common/img/area02/3-2_07.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_08.png",
+                                            "alt": "08",
+                                            "ride": "約50分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "千人塚公園",
+                                        "text": "千人塚公園的背後是阿爾卑斯山，在這可以享受到露營、木槌高爾夫球、水上運動等樂趣。也是當地人休息放鬆的公園。",
+                                        "pc_image": "../../common/img/area02/3-2_08.png",
+                                        "sp_image": "../../common/img/area02/3-2_08.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last3\"><span>伊<br>那</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_09.png",
+                                            "alt": "09",
+                                            "ride": "約20分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "高遠石工的石佛",
+                                        "text": "江戶時代，信州高遠是全國知名的石工故鄉，在全國活耀且持有優秀技術的「高遠石工」。",
+                                        "pc_image": "../../common/img/area02/3-2_09.png",
+                                        "sp_image": "../../common/img/area02/3-2_09.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_10.png",
+                                            "alt": "10",
+                                            "ride": "約20分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "炒肉麵/信州蕎麥麵",
+                                        "text": "炒肉麵是誕生在昭和30年左右的伊那市。現今依舊也是市民熱愛的國民美食。將粗的中華麵條蒸過後加入羊肉、高麗菜就完成了，並且伴隨著蒜頭風味。信州蕎麥麵的起源地「伊那市」。高遠蕎麥麵則是「辣味醬汁蕎麥麵」的原型，醬汁的特色就是用，炒過的味增、辣蘿蔔、蔥等調味。也有很多手打蕎麥麵的店。",
+                                        "pc_image": "../../common/img/area02/3-2_10.png",
+                                        "sp_image": "../../common/img/area02/3-2_10.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_11.png",
+                                            "alt": "11",
+                                            "ride": "約180分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "高遠城址公園",
+                                        "text": "園內約有1500棵櫻花樹，自古開始就有「天下第一櫻」之稱，也被票選為全國知名的「櫻花名所100選」之一。",
+                                        "pc_image": "../../common/img/area02/3-2_11.png",
+                                        "sp_image": "../../common/img/area02/3-2_11.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "抵達後請在機場還車。",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area02/n_4days.png",
+                "course": {
+                    "title": "4天3夜",
+                    "description": "探訪伊那谷阿爾卑斯山脈的震撼魄力，走進農家體驗在地的日本文化，<br>在私房美食中感受屬於你的深度日本之旅!!",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "約60分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am700.png",
+                                            "alt": "7:00AM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "在機場租車後即可出發。",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>伊<br>那</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "約10分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "綠色農園（產地直銷）",
+                                        "text": "正式的迎接春天，蔬菜、花苗、當季山菜等，豐富種類擺放至店頭。",
+                                        "pc_image": "../../common/img/area02/4-3_01.png",
+                                        "sp_image": "../../common/img/area02/4-3_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "約20分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "法式鹹可麗餅（食物）",
+                                        "text": "「使用伊那谷產的麵粉」「不僅是麵粉，也會使用一種以上的伊那谷產食材」，符合以上這兩種條件就是「信州伊那谷的法式鹹可麗餅」。品嚐這集結了伊那谷的濃縮精華「美味」，感受伊那谷的豐富自然恩惠。",
+                                        "pc_image": "../../common/img/area02/4-3_02.png",
+                                        "sp_image": "../../common/img/area02/4-3_02.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "約20分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "高遠町",
+                                        "text": "JR巴士高遠站的周邊有神社佛閣、舊池上家、舊馬島家等歷史建造物。高遠石工的石佛等散布在此。",
+                                        "pc_image": "../../common/img/area02/4-3_03.png",
+                                        "sp_image": "../../common/img/area02/4-3_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "約60分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "農家住宿、農業體驗",
+                                        "text": "農家住宿是伊那市的爸爸媽媽，為了讓前來住宿的大家能享受到更親近的交流，所持續在努力的。冬季無體驗農業活動，其他的季節還是有很多的農作物。",
+                                        "pc_image": "../../common/img/area02/4-3_04.png",
+                                        "sp_image": "../../common/img/area02/4-3_04.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>駒<br>ケ<br>根</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "約30分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "中央阿爾卑斯千疊敷冰斗・駒之岳纜車",
+                                        "text": "建造到標高2612m的中央阿爾卑斯千疊敷，在日本是高低差最多的駒之岳纜車。只要花7分30秒就能抵達雲端的另一個世界。在登山‧健行的人氣景點當中是排名全國第10位！",
+                                        "pc_image": "../../common/img/area02/4-3_05.png",
+                                        "sp_image": "../../common/img/area02/4-3_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "約15分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "駒根醬汁豬排丼",
+                                        "text": "昭和初期時代在駒根市內就開始提供了。特色是在高麗菜絲上放上大又厚的炸豬排。",
+                                        "pc_image": "../../common/img/area02/4-3_06.png",
+                                        "sp_image": "../../common/img/area02/4-3_06.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_07.png",
+                                            "alt": "07",
+                                            "ride": "約10分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "飯島町歴史民俗資料館・飯島陣屋",
+                                        "text": "明治時期被損壞的建築物，以挖掘調查、古文書作為依據去進行修復。在真實的圍爐裹邊放鬆休息、還能腳色扮演古代官員，體驗時間暫停回到古代吧！",
+                                        "pc_image": "../../common/img/area02/4-3_07.png",
+                                        "sp_image": "../../common/img/area02/4-3_07.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_08.png",
+                                            "alt": "08",
+                                            "ride": "約40分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "悠合之森 豪華野營&餐廳",
+                                        "text": "安靜森林中的餐廳。也有能住宿的豪華野營。",
+                                        "pc_image": "../../common/img/area02/4-3_08.png",
+                                        "sp_image": "../../common/img/area02/4-3_08.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_09.png",
+                                            "alt": "09",
+                                            "ride": "約40分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "陣馬形山",
+                                        "text": "標高1445m。能開車前往，可以一覽中央‧南阿爾卑斯的絕美風景，被稱之為「天空露營場」。也能享受到雲海、日落、星空、黎明等美景。",
+                                        "pc_image": "../../common/img/area02/4-3_09.png",
+                                        "sp_image": "../../common/img/area02/4-3_09.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_10.png",
+                                            "alt": "10",
+                                            "ride": "約40分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "駒根醬汁豬排丼",
+                                        "text": "昭和初期時代在駒根市內就開始提供了。特色是在高麗菜絲上放上大又厚的炸豬排。",
+                                        "pc_image": "../../common/img/area02/4-3_10.png",
+                                        "sp_image": "../../common/img/area02/4-3_10.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last5\"><span>飯<br>田</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_11.png",
+                                            "alt": "11",
+                                            "ride": "約40分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "仲之町",
+                                        "text": "昭和22年的火災發生時，因為是被損壞較少的區域，所以遺留較多的歷史建築物。",
+                                        "pc_image": "../../common/img/area02/4-3_11.png",
+                                        "sp_image": "../../common/img/area02/4-3_11.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_12.png",
+                                            "alt": "12",
+                                            "ride": "約90分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "夜間行程",
+                                        "text": "依據環境省對全國星空持續的觀察當中，被票選認可為第一名(平成18年)之「最能看見耀眼星星的場所」。日本第一的星空鄉村「阿智村」。",
+                                        "pc_image": "../../common/img/area02/4-3_12.png",
+                                        "sp_image": "../../common/img/area02/4-3_12.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_13.png",
+                                            "alt": "13",
+                                            "ride": "約60分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "下栗之里",
+                                        "text": "在標高800～1100m的下栗之里處分散著耕地與民家，有著「日本奧地利」的絕美風景之稱。",
+                                        "pc_image": "../../common/img/area02/4-3_13.png",
+                                        "sp_image": "../../common/img/area02/4-3_13.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_14.png",
+                                            "alt": "14",
+                                            "ride": "約30分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "採水果",
+                                        "text": "在能眺望南阿爾卑斯山的農園採水果。採收當季水果＆品嚐道地好滋味。",
+                                        "pc_image": "../../common/img/area02/4-3_14.png",
+                                        "sp_image": "../../common/img/area02/4-3_14.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_15.png",
+                                            "alt": "15",
+                                            "ride": "約120分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "HIRANOYA",
+                                        "text": "坐落在鄉村能讓時間慢慢流逝的優閒咖啡廳。時髦又美味且很有隱居空間感的環境中享受奢華的氣氛。在療癒空間好好的喘息一下吧！",
+                                        "pc_image": "../../common/img/area02/3-2_02.png",
+                                        "sp_image": "../../common/img/area02/3-2_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "抵達後請在機場還車。",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

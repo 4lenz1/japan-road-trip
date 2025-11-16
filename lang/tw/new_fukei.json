@@ -1,0 +1,66 @@
+{
+    "preview": {
+        "front_img": "../../common/img/area02/hukei_08.png",
+        "text01": "楓葉湖",
+        "text02": "在箕輪水壩周圍植有約1萬株楓樹，因此在楓紅季節這裡就成為了相當有魅力的觀光景點。尤其是在有楓葉隧道之稱的末廣廣場附近，夜晚舉辦的點燈活動更是呈現相當奇幻的景緻。",
+        "id": "hukei08"
+    },
+    "pop_up": {
+        "info": {
+            "name": "楓葉湖",
+            "add": "上伊那郡箕輪町東箕輪2071番地18",
+            "tel": "",
+            "content": "蕎麥花通常是白色，但在這裡卻可以欣賞到粉色的蕎麥花。每年到了秋季，面積4.2公頃的廣闊花田就會被染上絕美粉色!"
+        },
+        "season": [
+            "秋"
+        ],
+        "course": [],
+        "site": "https://www.minowa-town.jp/%e3%82%82%e3%81%bf%e3%81%98%e6%b9%96/",
+        "img": "../../common/img/area02/hukei_pop_08.jpg"
+    }
+},
+{
+    "preview": {
+        "front_img": "../../common/img/area02/n_hukei_09.png",
+        "text01": "赤蕎麥之里",
+        "text02": "蕎麥花通常是白色，但在這裡卻可以欣賞到粉色的蕎麥花。每年到了秋季，面積4.2公頃的廣闊花田就會被染上絕美粉色!",
+        "id": "hukei09"
+    },
+    "pop_up": {
+        "info": {
+            "name": "赤蕎麥之里",
+            "add": "上伊那郡箕輪町中箕輪5715番地1",
+            "tel": "",
+            "content": "蕎麥花通常是白色，但在這裡卻可以欣賞到粉色的蕎麥花。每年到了秋季，面積4.2公頃的廣闊花田就會被染上絕美粉色!"
+        },
+        "season": [
+            "秋"
+        ],
+        "course": [],
+        "site": "http://furutanosato.starfree.jp/index.html",
+        "img": "../../common/img/area02/hukei_pop_09.jpg"
+    }
+},
+{
+    "preview": {
+        "front_img": "../../common/img/area02/n_hukei_10.png",
+        "text01": "松尾峽(螢火蟲)",
+        "text02": "松尾峽的源氏螢火蟲可以說是日本第一，每年6月中旬會在町內舉辦「螢火蟲祭典」。螢火蟲在夜晚穿梭的景象相當夢幻，讓到訪的旅客都深受感動。",
+        "id": "hukei10"
+    },
+    "pop_up": {
+        "info": {
+            "name": "松尾峽(螢火蟲)",
+            "add": "",
+            "tel": "",
+            "content": "松尾峽的源氏螢火蟲可以說是日本第一，每年6月中旬會在町內舉辦「螢火蟲祭典」。螢火蟲在夜晚穿梭的景象相當夢幻，讓到訪的旅客都深受感動。"
+        },
+        "season": [
+            "夏"
+        ],
+        "course": [],
+        "site": "http://kankou.town.tatsuno.nagano.jp/firefly.html",
+        "img": "../../common/img/area02/hukei_pop_10.jpg"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "title":"看看別的地區吧",
+    "small_title" : "DESTINATIONS",
+    "top":{
+        "tokai":{
+            "link":"../toukai/index.html",
+            "name":"犬山・愛知/岐阜・関・郡上・下呂",
+            "img":"img/shisetsu_pop_03.jpg"
+        },
+        "chudo":{
+            "link":"../chuodo/index.html",
+            "name":"東美濃（多治見・恵那・中津川）",
+            "img":"img/shisetsu_pop_03.png"
+        }
+    },
+    "bottom":{
+        "sanen":{
+            "link":"../sanen/index.html",
+            "name":"愛知・三河 / 静岡・浜松",
+            "img":"img/taiken_pop_06@2x.png"
+        },
+        "nanshinn":{
+            "link":"../nanshinn/index.html",
+            "name":"長野・伊那谷",
+            "img":"img/taiken_pop_03@2x.png"
+        }
+    }
+}

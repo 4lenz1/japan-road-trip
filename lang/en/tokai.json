@@ -1,0 +1,1136 @@
+{
+    "area01_02": {
+        "area": "<span>Choose a type of experiences</span><img src=\"img/area02_title02.png\" width=\"\" height=\"\" alt=\"\" class=\"\">",
+        "tab": {
+            "tab_fukei": "Beautiful scenery",
+            "tab_gurume": "Local delicacies",
+            "tab_shisetsu": "Interesting facilities",
+            "tab_taiken": "Fun experiences"
+        },
+        "general": {
+            "recommand": "Recommended Seasons",
+            "detail": "PLEASE CLICK HERE FOR DETAILS ",
+            "btn_pop": "../../tw/toukai/img/en/jue01.jpg"
+        },
+        "fukei": {
+            "section": "section-fukei",
+            "title": "The picturesque landscape spreads itself out before the eyes. <br class=\"pc\"> Seasonal scenery is hidden inside mountains and valleys. Come experience the beauty of nature by yourself!",
+            "img": "../../tw/toukai/img/en/hukei.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_01.png",
+                        "text01": "Nawashiro Cherry Blossom",
+                        "text02": "The 400-year-old Nawashiro Cherry Blossom is selected as “Gifu Prefecture Designated Natural Monument”...",
+                        "id": "jue01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Nawashiro Cherry Blossom",
+                            "add": "Wasa, Gero City, Gifu,509-2133, Japan",
+                            "tel": "",
+                            "content": [
+                                "The 400-year-old Nawashiro Cherry Blossom is selected as “Gifu Prefecture Designated Natural Monument”. The lighting event when the cherry blossoms are in full bloom makes the gently swaying flowers reflected on the water of the paddy fields in front of the cherry trees. This is also a rarely seen breathtakingly beautiful view even in Japan."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "",
+                            "",
+                            ""
+                        ],
+                        "site": "http://www.city.gero.lg.jp.e.zq.hp.transer.com/kankou/node_7779/node_7787/node_37076",
+                        "img": "../../tw/toukai/img/jue01.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_02.png",
+                        "text01": "Gujo Hachiman Castle Town・Pristine Waterways",
+                        "text02": "Gujo Hachiman, located at the upper stream of Nagara River…",
+                        "id": "jue02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Gujo Hachiman Castle Town・Pristine Waterways",
+                            "add": "",
+                            "tel": "",
+                            "content": [
+                                "Gujo Hachiman, located at the upper stream of Nagara River, is famous for its pristine waterways and the colossal Gujo Odori Bon Dance Festival only for the summer. Come visit Gujo Hachiman for a time travel to live a life in Edo era!"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            ""
+                        ],
+                        "site": "http://www.gujohachiman.com/kanko/",
+                        "img": "../../tw/toukai/img/jue02.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_03.png",
+                        "text01": "TAKASU TERRACE",
+                        "text02": "Let cable cars ferry you up to the cafe on a snow capped mountain...",
+                        "id": "jue03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>TAKASU TERRACE",
+                            "add": "3086-1, Takasucho Nishibora, Gujo City, Gifu,501-5305, Japan",
+                            "tel": "",
+                            "content": [
+                                "Let cable cars ferry you up to the cafe on a snow capped mountain. In addition to the hot chocolates that warm your souls and the spectacular snow mountains that are perfect for you to take amazing photos to share on social network, you may also get the chance to view the magnificent sea of clouds, if lucky enough."
+                            ]
+                        },
+                        "season": [
+                            "Winter",
+                            "",
+                            "",
+                            ""
+                        ],
+                        "site": "https://www.takasu.gr.jp/terrace/",
+                        "img": "../../tw/toukai/img/jue03.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_04.png?1.0",
+                        "text01": "Nameless Pond（Monet's Pond）",
+                        "text02": "Next to Nemichi Shrine, the water of the pond is crystal-clear. The pond is nicknamed “Monet's Pond” because...",
+                        "id": "jue04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Nameless Pond（Monet's Pond）",
+                            "add": "Shiratani, Itadori, Seki Shi, Gifu, 501-2901, Japan",
+                            "tel": "",
+                            "content": [
+                                "Next to Nemichi Shrine, the water of the pond is crystal-clear. The pond is nicknamed “Monet's Pond” because the carp and water lilies create a picturesque scene that resembles the work “Water Lilies” by Claude Monet. It is an art work manufactured by Mother Nature!"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            ""
+                        ],
+                        "site": "http://www.itadori-flower.com/home/Monet",
+                        "img": "../../tw/toukai/img/jue04.jpg?1.0"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_05.png?1.0",
+                        "text01": "Kaore Valley",
+                        "text02": "With a total length of about 7 kilometers, the cliff valley is a famous local place for viewing autumn leaves...",
+                        "id": "jue05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Kaore Valley",
+                            "add": "Sugihara, Itadori, Seki City, Gifu, 501-2901, Japan",
+                            "tel": "",
+                            "content": [
+                                "With a total length of about 7 kilometers, the cliff valley is a famous local place for viewing autumn leaves. It is chosen as one of the Top 33 Autumn Leaf Spots in Hida and Mino for the stark contrast formed by the bright colors of trees and the wilderness of the stream. A forty-minute walk won’t disappoint you if you want to be fascinated by the beauty of seasonal changes in Japan!"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Autumn",
+                            "",
+                            ""
+                        ],
+                        "site": "https://sekikanko.jp/modules/content/index.php?lid=187&cid=13",
+                        "img": "../../tw/toukai/img/jue05.jpg?1.0"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_06.png",
+                        "text01": "Oze Ukai",
+                        "text02": "Oze ukai and Nagaragawa ukai both have a long history of traditional fishing techniques. At Oku Nagara River...",
+                        "id": "jue06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Oze Ukai",
+                            "add": "76-3, Oze, Seki City, Gifu, 501-3265, Japan",
+                            "tel": "",
+                            "content": [
+                                "Oze ukai and Nagaragawa ukai both have a long history of traditional fishing techniques. At Oku Nagara River, you can have a Yakatabune boat cruise to watch ukai in person.The Yakatabune boat goes down the river along with fishing boats, and visitors can watch the outstanding fishing techniques of cormorant and fishermen."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Autumn",
+                            "",
+                            ""
+                        ],
+                        "site": "https://www.ozeukai.net/",
+                        "img": "../../tw/toukai/img/jue06.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_07.png",
+                        "text01": "Gifu Nagaragawa Ukai",
+                        "text02": "The traditional fishing technique of Nagaragawa ukai has a history of more than 1,300 years! The cormorant and the fisherman...",
+                        "id": "jue07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Gifu Nagaragawa Ukai",
+                            "add": "1-2, Minatomachi, Gifu City, Gifu, 500-8009, Japan　Gifu City Cormorant Fishing Observation Boat Office",
+                            "tel": "",
+                            "content": [
+                                "The traditional fishing technique of Nagaragawa ukai has a history of more than 1,300 years! The cormorant and the fisherman act and breathe in concert, and the skillful techniques with the six torches floating on the river at night create a dreamlike scene of this whole fishing process. You can also take a Yakatabune boat cruise to watch ukai personally."
+                            ]
+                        },
+                        "season": [
+                            "May 11-October 15",
+                            "",
+                            "",
+                            ""
+                        ],
+                        "site": "https://www.ukai-gifucity.jp/ukai/e/",
+                        "img": "../../tw/toukai/img/jue07.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_08.png",
+                        "text01": "Kaharamachi",
+                        "text02": "A retro street area is a place where you can rent yukata (Japneses bathrobe) and Japanese umbrellas...",
+                        "id": "jue08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Kaharamachi",
+                            "add": "Minatomachi, Gifu City, Gifu, 500-8009, Japan・Tamaicho, Gifu City, Gifu, 500-8008, Japan・Motohamacho, Gifu City, Gifu, 500-8007, Japan",
+                            "tel": "",
+                            "content": [
+                                "A retro street area is a place where you can rent yukata (Japneses bathrobe) and Japanese umbrellas. Just because it is less popular, visitors can relax and enjoy the leisure atmosphere of this ancient city compared to the lively mountains. You can also add flavor to your trip by discovering the Wagashi stores in the alleys."
+                            ]
+                        },
+                        "season": [
+                            "All year round",
+                            "",
+                            "",
+                            ""
+                        ],
+                        "site": "https://www.gifucvb.or.jp/en/01_sightseeing/01_11.html",
+                        "img": "../../tw/toukai/img/jue08.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_09.png?1.0",
+                        "text01": "Inuyama Castle Town",
+                        "text02": "The “Castle Town” is situated in the vast hinterland directly below the national treasure Inuyama Castle...",
+                        "id": "jue09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Inuyama Castle Town",
+                            "add": "Inuyama, Inuyama City, Aichi, 484-0081, Japan",
+                            "tel": "",
+                            "content": [
+                                "The “Castle Town” is situated in the vast hinterland directly below the national treasure Inuyama Castle. Visitors can enjoy the unique style of “Castle Town” with the preserved retro street view of Edo Era."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "https://inuyama.gr.jp/castle-town.html",
+                        "img": "../../tw/toukai/img/jue09.jpg?1.0"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_hukei_10.png?1.0",
+                        "text01": "Kiso River Ukai",
+                        "text02": "Kiso River Ukai is a traditional fishing technique used in Kiso area. As the Kiso River’s summer representative...",
+                        "id": "jue10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Kiso River Ukai",
+                            "add": "Inuyama Kitahakusanbira 2, Inuyama City, Aichi,484-0081, Japan",
+                            "tel": "",
+                            "content": [
+                                "Kiso River Ukai is a traditional fishing technique used in Kiso area. As the Kiso River’s summer representative, “Kiso River Ukai” event takes place from June 1st to October 15th every year. Visitors can admire the skillful fishing techniques of the cormorant fisherman from the Yakatabune boat, a once in a lifetime chance to get a taste of the local culture."
+                            ]
+                        },
+                        "season": [
+                            "Summer",
+                            "Autumn",
+                            "",
+                            ""
+                        ],
+                        "site": "https://kisogawa-ukai.jp/",
+                        "img": "../../tw/toukai/img/jue10.jpg?1.0"
+                    }
+                }
+            ]
+        },
+        "gurume": {
+            "section": "section-gurume",
+            "title": "Living like a local is the most treasurable way of traveling. <br class=\"pc\">Let's begin your trip by first satisfying your taste buds with authentic cuisine!",
+            "img": "../../tw/toukai/img/en/gurume.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_gurume_01.png",
+                        "text01": "Gero Onsen Street",
+                        "text02": "Besides the typical desserts in Gero Onsen Street, you can enjoy Japanese various local cuisine here…",
+                        "id": "mei01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Gero Onsen Street",
+                            "add": "Yunoshima, Gero City, Gifu,509-2207, Japan",
+                            "tel": "",
+                            "content": [
+                                "Besides the typical desserts in Gero Onsen Street, you can enjoy Japanese various local cuisine here. Wandering in the streets with the yukata  (Japanese bathrobe) provided by the hotel, you can’t miss it out if you want to experience Japanese culture!"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "https://centrip-japan.com/spot/gerospa.html",
+                        "img": "../../tw/toukai/img/mei01.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_gurume_02.png",
+                        "text01": "Kei-Chan",
+                        "text02": "Fresh chicken and Napa cabbage seasoned with special soy sauce is the authentic cuisine...",
+                        "id": "mei02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Kei-Chan",
+                            "add": "Gero City",
+                            "tel": "",
+                            "content": [
+                                "Fresh chicken and Napa cabbage seasoned with special soy sauce is the authentic cuisine. The flavor varies from regions to regions and from stores to stores. It would be such a pity if visitors miss out this delicacy."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "https://centrip-japan.com/article/1316.html",
+                        "img": "../../tw/toukai/img/mei02.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_gurume_03.png",
+                        "text01": "Sougian",
+                        "text02": "Sougian created a sundae that can only be seen here, using \"KAWASAKI\",one of the representative dance songs...",
+                        "id": "mei03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Sougian",
+                            "add": "862-10, Hachimancho Honmachi, Gujo City, Gifu, 501-4216, Japan",
+                            "tel": "",
+                            "content": [
+                                "Sougian created a sundae that can only be seen here, using \"KAWASAKI\", one of the representative dance songs of the county. You can take enchanting photos when tasting modern desserts in an old-school house."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "https://sougian.jp/",
+                        "img": "../../tw/toukai/img/mei03.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_gurume_04.png",
+                        "text01": "Unagi Don",
+                        "text02": "The local delicacy in Seki City must be \"Unagi Don\"! There are quite many shops selling...",
+                        "id": "mei04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Unagi Don",
+                            "add": "Seki City",
+                            "tel": "",
+                            "content": [
+                                "The local delicacy in Seki City must be \"Unagi Don\"! There are quite many shops selling \"Unagi Don\". More than 20 stores can be found on the \"Unagi\" street, including ones that have been in business for more than 150 years. If you want to taste local cuisine, \"Unagi Don\" of Seki City will surely be able to satisfy your taste buds!"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "",
+                        "img": "../../tw/toukai/img/mei04.jpg"
+                    }
+                }
+            ]
+        },
+        "shisetsu": {
+            "section": "section-shisetsu",
+            "title": "Visit a variety of historical buildings from old towns to traditional houses<br class=\"pc\">and savor every moment the time has left behind.",
+            "img": "../../tw/toukai/img/en/shisetsu.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_01.png",
+                        "text01": "Ideyu Morning Market",
+                        "text02": "Do you want to feel the unique charm of Japan’s morning markets? Several dozens of stalls line along the street...",
+                        "id": "she01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Ideyu Morning Market",
+                            "add": "2550, Mori, Gero City, Gifu,509-2202, Japan",
+                            "tel": "",
+                            "content": [
+                                "Do you want to feel the unique charm of Japan’s morning markets? Several dozens of stalls line along the street, which sell special sake, local handicrafts and food specialties. This is a place filled with Japanese atmosphere!"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            ""
+                        ],
+                        "site": "https://centrip-japan.com/spot/gerospa.html",
+                        "img": "../../tw/toukai/img/she01.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_02.png",
+                        "text01": "Gero Onsen Gassho-mura",
+                        "text02": "At Gero Onsen Gassho-mura, a nationally designated Important Tangible Folk Cultural Property, more than 10 gassho-zukuri...",
+                        "id": "she02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Gero Onsen Gassho-mura",
+                            "add": "2369, Mori, Gero City, Gifu,509-2202, Japan",
+                            "tel": "",
+                            "content": [
+                                "At Gero Onsen Gassho-mura, a nationally designated Important Tangible Folk Cultural Property, more than 10 gassho-zukuri (thatched) houses form this well-known sightseeing spot. Tourists can not only feel the historical atmosphere, but they also can immerse themselves in local restaurants and DIY activities such as pottery painting."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "http://www.gero-gassho.jp/lg_en/",
+                        "img": "../../tw/toukai/img/she02.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_03.png",
+                        "text01": "Gujo Hachiman Castle Town",
+                        "text02": "The time-honored Gujo Hachiman castle was reconstructed in wood. Every November when the maple leaves turn red…",
+                        "id": "she03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Gujo Hachiman Castle Town",
+                            "add": "659, 1nohei, Hachimancho Yanagimachi, Gujo City, Gifu,501-4214, Japan",
+                            "tel": "",
+                            "content": [
+                                "The time-honored Gujo Hachiman castle was reconstructed in wood. Every November when the maple leaves turn red, Momiji Festival offers a great opportunity for foreign tourists to experience the Japanese festivals under maple trees."
+                            ]
+                        },
+                        "season": [
+                            "Autumn",
+                            "",
+                            "",
+                            ""
+                        ],
+                        "site": "http://castle.gujohachiman.com/",
+                        "img": "../../tw/toukai/img/she03.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_04.png",
+                        "text01": "Seki Blacksmith Oral History Museum",
+                        "text02": "Once a center for manufacturing samurai sword 700 years ago, Seki still holds its tradition and culture...",
+                        "id": "she04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Seki Blacksmith Oral History Museum",
+                            "add": "9-1, Minamikasugacho, Seki City, Gifu, 501-3857, Japan",
+                            "tel": "",
+                            "content": [
+                                "Once a center for manufacturing samurai sword 700 years ago, Seki still holds its tradition and culture. In Seki Blacksmith Oral History Museum, visitors can learn more about the culture of techniques of blacksmithing as well as some historical items. Besides, the demonstrations from Japanese blacksmiths take place every month. (The demonstrations may charge extra fees.)"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "https://sekikanko.jp/modules/content/index.php?lid=97",
+                        "img": "../../tw/toukai/img/she04.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_05.png",
+                        "text01": "Hamonoya Sansyu Seki Hamono Museum",
+                        "text02": "Seki Hamono Museum, a facility operated by Cutler Sanshu, promotes the traditional Japanese swordsmithing culture...",
+                        "id": "she05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Hamonoya Sansyu Seki Hamono Museum",
+                            "add": "950-1, Oze, Seki City, Gifu, 501-3265, Japan",
+                            "tel": "",
+                            "content": [
+                                "Seki Hamono Museum, a facility operated by Cutler Sanshu, promotes the traditional Japanese swordsmithing culture. Here you can not only find cutlery all available for direct purchase but also learn the humanities and cultures of the background stories. Tourists will be able to get a deep understanding as well as feel the charm of Seki City and at the same time enjoy it!"
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "http://www.hamonoyasan.com/",
+                        "img": "../../tw/toukai/img/she05.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_06.png",
+                        "text01": "Gifu Castle",
+                        "text02": "Gifu Castle is the base for Oda Nobunaga, a notable Samurai (Japanese warrior). You can not only have…",
+                        "id": "she06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Gifu Castle",
+                            "add": "18,Kinkazan Tenshyukaku, Gifu City, Gifu, 500-0000, Japan",
+                            "tel": "",
+                            "content": [
+                                "Gifu Castle is the base for Oda Nobunaga, a notable Samurai (Japanese warrior). You can not only have a panoramic view of the endless magnificent Nobi heiya and appreciate the breathtaking sunset, but also ride  a cable car to Tenshukaku."
+                            ]
+                        },
+                        "season": [
+                            "All year round",
+                            "",
+                            "",
+                            ""
+                        ],
+                        "site": "https://www.gifucvb.or.jp/en/01_sightseeing/01_02.html",
+                        "img": "../../tw/toukai/img/she06.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_07.png",
+                        "text01": "Gifu Great Buddha",
+                        "text02": "Gifu Great Buddha with a height of about 13.7 meters in Shoho-ji Temple directly below Gifu Castle…",
+                        "id": "she07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Gifu Great Buddha",
+                            "add": "8, Daibutsucho, Gifu City, Gifu, 500-8018, Japan",
+                            "tel": "",
+                            "content": [
+                                "Gifu Great Buddha with a height of about 13.7 meters in Shoho-ji Temple directly below Gifu Castle is one of the three largest Buddhas in Japan. Among the giant Buddha made of paper and bamboo, it's the largest, which can be said to be a representative of Gifu culture. So don’t miss it out if you want to experience Gifu culture in depth!"
+                            ]
+                        },
+                        "season": [
+                            "All year round",
+                            "",
+                            "",
+                            ""
+                        ],
+                        "site": "https://www.gifucvb.or.jp/en/01_sightseeing/01_09.html",
+                        "img": "../../tw/toukai/img/she07.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_08.png",
+                        "text01": "Dairyuji Temple",
+                        "text02": "Dairyuji Temple is a remarkable temple with a roly poly Guanyin. In November, the maples of...",
+                        "id": "she08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Dairyuji Temple",
+                            "add": "2339 Awano, Gifu City, Gifu,502-0001, Japan",
+                            "tel": "",
+                            "content": [
+                                "Dairyuji Temple is a remarkable temple with a roly poly Guanyin. In November, the maples of enkianthus perulatus in full bloom are spectacular. By the way, this is a private attraction which can only be reached by driving cars!"
+                            ]
+                        },
+                        "season": [
+                            "Mid-November",
+                            "",
+                            "",
+                            ""
+                        ],
+                        "site": "https://www.gifucvb.or.jp/sightseeing/detail_kankou.php?eid=00010",
+                        "img": "../../tw/toukai/img/she08.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_09.png",
+                        "text01": "National Treasure Inuyama Castle",
+                        "text02": "It is the oldest existing castle and one of the five national treasures in Japan…",
+                        "id": "she09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>National Treasure Inuyama Castle",
+                            "add": "65-2, Kitakoken, Inuyama City, Aichi, 484-0082, Japan",
+                            "tel": "",
+                            "content": [
+                                "It is the oldest existing castle and one of the five national treasures in Japan. This is a must-visit attractions for overseas tourists."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "https://inuyama-castle.jp/",
+                        "img": "../../tw/toukai/img/she09.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_10.png",
+                        "text01": "Sanko Inari Shrine",
+                        "text02": "The love Ema Votive Plaques at Sanko Inari Shrine which just at the foot of National Treasure Inuyama Castle…",
+                        "id": "she10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Sanko Inari Shrine",
+                            "add": "Kitakoken-41-1 Inuyama City, Aichi, 484-0081, Japan",
+                            "tel": "",
+                            "content": [
+                                "The love Ema Votive Plaques at Sanko Inari Shrine which just at the foot of National Treasure Inuyama Castle is popular on IG. The shrine is located below the national treasure Inuyama Castle and is well liked by many young visitors."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "https://inuyama.gr.jp/sanko-s.html",
+                        "img": "../../tw/toukai/img/she10.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_11.png?1.0",
+                        "text01": "Museum Meiji-mura",
+                        "text02": "A theme park containing 10 important cultural buildings occupies a vast land of roughly 15 Tokyo Dome...",
+                        "id": "she11"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Museum Meiji-mura",
+                            "add": "1,Uchiyama, Inuyama city, Aichi, 484-0000, Japan",
+                            "tel": "",
+                            "content": [
+                                "A theme park containing 10 important cultural buildings occupies a vast land of roughly 15 Tokyo Dome. 67 buildings from the Meiji Era are restored and rebuilt in the park, including 11 ones designated as Japan important cultural assets. Travel back to 150 years ago and feel the attractiveness of Japanese history."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "https://www.meijimura.com/",
+                        "img": "../../tw/toukai/img/she11.jpg?1.0"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/n_shisetsu_12.png?1.0",
+                        "text01": "The Little World Museum of Man",
+                        "text02": "The open air museum \"Little World\" is a 2.5 km walkway but you feel like traveling around the world...",
+                        "id": "she12"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>The Little World Museum of Man",
+                            "add": "90-48 Imai-narusawa, Inuyama City, Aichi, 484-0005, Japan",
+                            "tel": "",
+                            "content": [
+                                "The open air museum “Little World” is a 2.5 km walkway but you feel like traveling around the world. Inside the theme park, 33 restored buildings from all over the world are exhibited.  Here you can enjoy the costumes and food throughout the globe."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "https://www.littleworld.jp/",
+                        "img": "../../tw/toukai/img/she12.jpg?1.0"
+                    }
+                }
+            ]
+        },
+        "taiken": {
+            "section": "section-taiken",
+            "title": "Besides simply admiring the history and nature time brought for us, you can also experience them from a close distance. <br class=\"pc\">From hot spring with high-quality in Japan to traditional customs, come experience all these spectacles!",
+            "img": "../../tw/toukai/img/en/taiken.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/quweitiyan_1.png",
+                        "text01": "Gero Onsen",
+                        "text02": "With over 1,000-year history, Gero Onsen is one of Japan’s three renowned hot spring...",
+                        "id": "ti01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Gero Onsen",
+                            "add": "Yunoshima, Gero City, Gifu,509-2207, Japan",
+                            "tel": "",
+                            "content": [
+                                "With over 1,000-year history, Gero Onsen is one of Japan's three renowned hot spring. The silky smooth quality of the water earns the name of \"water of beauties\", making it a must-visit attraction in Japan for visitors."
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "http://www.gero-spa.or.jp/lg_en/",
+                        "img": "../../tw/toukai/img/ti01.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/quweitiyan_2.png",
+                        "text01": "The food replicas factory ",
+                        "text02": "The food replicas factory established by Iwasaki Takizo, who born and raised in Gujo…",
+                        "id": "ti02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>The food replicas factory ",
+                            "add": "956, Hachimancho Hashimotocho, Gujo City, Gifu,501-4227, Japan",
+                            "tel": "",
+                            "content": [
+                                "The food replicas factory established by Iwasaki Takizo, who born and raised in Gujo, has become a hot spot where people can make their own distinctive food samples! "
+                            ]
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "site": "https://samplekobo.com/",
+                        "img": "../../tw/toukai/img/ti02.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/quweitiyan_3.png",
+                        "text01": "Hirugano Picnic Garden",
+                        "text02": "In the summer, you can view the Morning Glory; in the autumn, you can enjoy the endless...",
+                        "id": "ti03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Hirugano Picnic Garden",
+                            "add": "4670-75, Takasucho Hirugano, Gujo City, Gifu, 501-5301, Japan",
+                            "tel": "",
+                            "content": [
+                                "In the summer, you can view the Morning Glory; in the autumn, you can enjoy the endless bright red Kochia, a popular online checked-in place! Aside from flower viewing, don't forget to get a taste of other various fun activities such as zipline and off-roading."
+                            ]
+                        },
+                        "season": [
+                            "Summer",
+                            "Autumn",
+                            "",
+                            ""
+                        ],
+                        "site": "https://www.hiruganokogen.com/summer/",
+                        "img": "../../tw/toukai/img/ti03.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../tw/toukai/img/quweitiyan_4.png?1.0",
+                        "text01": "Squirrel Village（Kinkazan Ropeway）",
+                        "text02": "It is also novel in Japan! Tourists can not only watch up close and personal but also interact with the squirrels...",
+                        "id": "ti04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Inuyama・Aichi/Gifu・Seki・Gujo・Gero</span>Squirrel Village（Kinkazan Ropeway）",
+                            "add": "257, Senjojiki Shita, Gifu City,500-8734, Japan",
+                            "tel": "",
+                            "content": [
+                                "It is also novel in Japan! Tourists can not only watch up close and personal but also interact with the squirrels. These animals may climb onto people’s arm when being fed. It is especially recommended to tourists from Hong Kong who love interaction with animals. The aerial scenery from the cable cars to the Gifu castle is worth viewing as well!"
+                            ]
+                        },
+                        "season": [
+                            "All year round",
+                            "",
+                            "",
+                            ""
+                        ],
+                        "site": "https://www.gifucvb.or.jp/en/01_sightseeing/01_04.html",
+                        "img": "../../tw/toukai/img/ti04.jpg?1.0"
+                    }
+                }
+            ]
+        }
+    },
+    "head": {
+        "title": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero",
+        "description": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero"
+    },
+    "area01_01": {
+        "title": "Feel the unique charm of central Japan",
+        "area": " Depart from Chubu Centrair International Airport.<br> Drive along Inuyama・Aichi/Gifu・Seki・Gujo・Gero located on a foothill.<br> Feel the bounty of nature by scooping up hot spring water with hands.<br> Experience the flow of times inside every single street.  <br> A trip isn’t completed without experiencing traditional customs.<br> If you have never lived through a Japan trip in-depth,<br> A set-out from Chubu area, the place filled with historic sites and natural landscapes will be a good choice."
+    },
+    "area01_03": {
+        "top": {
+            "title": "Recommended driving itinerary",
+            "small_title": "EXPERIENCE"
+        },
+        "general": {
+            "see_more": "Take a look what attractions are here…",
+            "ic": "Distance from IC"
+        },
+        "block1": {
+            "map": "img/en/s_map.png",
+            "title": "Depart from Central Japan International Airport（Aichi Inuyama）",
+            "tab": {
+                "schedule_item": {
+                    "centrair": {
+                        "title": "Centrair higashi IC",
+                        "item": "Centrair Line"
+                    },
+                    "hannda": {
+                        "title": "Handa Chuo JCT",
+                        "item": "Chita Hanto Road"
+                    },
+                    "oogata": {
+                        "title": "Odaka IC",
+                        "t1": "National Route 302",
+                        "t2": "Nagoya Expressway Route 3",
+                        "t3": "Nagoya Expressway Ring Route",
+                        "huix1": "Nagoya Expressway Route 1",
+                        "huixi2": "Kusunoki JCT"
+                    },
+                    "komaki": {
+                        "title": "Nagoya Expressway Route 11",
+                        "ic": "Komaki IC",
+                        "huix1": "Komaki kita IC",
+                        "text1": "Tomei Expressway",
+                        "huix2": "Komaki JCT",
+                        "item": [
+                            {
+                                "time": "20min",
+                                "title": "Sanko Inari Shrine",
+                                "img": "img/4-3_01.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "Inuyama Castle Town",
+                                "img": "img/4-3_02.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "Kiso River Ukai",
+                                "img": "img/4-3_03.png"
+                            },
+                            {
+                                "time": "25min",
+                                "title": "National Treasure Inuyama Castle",
+                                "img": "img/2-1s_01.png"
+                            },
+                            {
+                                "time": "30min",
+                                "title": "The Little World Museum of Man",
+                                "img": "img/4-3_04.png"
+                            }
+                        ]
+                    },
+                    "chuou": {
+                        "title": "Chūō Expressway　　　　　　　　　",
+                        "ic": "Komaki higashi IC",
+                        "item": [
+                            {
+                                "time": "30min",
+                                "title": "Museum Meiji-Mura",
+                                "img": "img/2-1s_02.png"
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "block2": {
+            "title": "Depart from Central Japan International Airport（Gifu-Mino・Gero）",
+            "tab": {
+                "schedule_item": {
+                    "centrair": {
+                        "title": "Centrair higashi IC",
+                        "item": "Centrair Line"
+                    },
+                    "hannda": {
+                        "title": "Handa Chuo JCT"
+                    },
+                    "oogata": {
+                        "title": "Odaka IC",
+                        "t1": "National Route 302",
+                        "t2": "Nagoya Expressway Route 3",
+                        "t3": "Nagoya Expressway Ring Route",
+                        "t4": "Nagoya Expressway Route 6",
+                        "t5": "Nagoya Expressway Route 16",
+                        "t6": "Meishin Expressway "
+                    },
+                    "ichinomiya": {
+                        "title": "Ichinomiya JCT",
+                        "item": ""
+                    },
+                    "kagami": {
+                        "title": "Tokai Hokuriku Expressway",
+                        "ic": "Gifu Kakamigahara IC",
+                        "item": [
+                            {
+                                "time": "20min",
+                                "title": "Gifu Nagaragawa ukai",
+                                "img": "img/2-1s_03.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "Gifu Castle",
+                                "img": "img/4-3_05.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "Squirrel Village（Kinkazan Ropeway）",
+                                "img": "img/4-3_06.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "Kaharamachi",
+                                "img": "img/2-1s_04.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "Gifu Great Buddha",
+                                "img": "img/4-3_07.png"
+                            },
+                            {
+                                "time": "30min",
+                                "title": "Dairyuji Temple",
+                                "img": "img/4-3_08.png"
+                            }
+                        ]
+                    },
+                    "tokaijidou": {
+                        "title": "Tokai Hokuriku Expressway",
+                        "item": ""
+                    },
+                    "mino": {
+                        "title": "Minoseki JCT",
+                        "item": ""
+                    },
+                    "kannjou": {
+                        "title": "Tokai Ring Expressway",
+                        "ic": "Tomika-sekiIC",
+                        "item": [
+                            {
+                                "time": "55min",
+                                "title": "Nawashiro Cherry Blossom",
+                                "img": "img/4-3_12.png"
+                            },
+                            {
+                                "time": "70min",
+                                "title": "Gero Onsen",
+                                "img": "img/4-3_09.png"
+                            },
+                            {
+                                "time": "70min",
+                                "title": "Gero Onsen Street",
+                                "img": "img/4-3_10.png"
+                            },
+                            {
+                                "time": "70min",
+                                "title": "Ideyu Morning Market",
+                                "img": "img/2-1f_01.png"
+                            },
+                            {
+                                "time": "70min",
+                                "title": "Gero Onsen Gassho-mura",
+                                "img": "img/2-1f_02.png"
+                            },
+                            {
+                                "time": "70min",
+                                "title": "Kei-Chan（Gero City）",
+                                "img": "img/4-3_11.png"
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "block3": {
+            "title": "Depart from Central Japan International Airport（Seki・Gujo）",
+            "tab": {
+                "schedule_item": {
+                    "centrair": {
+                        "title": "Centrair higashi IC",
+                        "item": "Centrair Line"
+                    },
+                    "hannda": {
+                        "title": "Handa Chuo JCT",
+                        "item": "Chita Hanto Road"
+                    },
+                    "oogata": {
+                        "title": "Odaka IC",
+                        "t1": "National Route 302",
+                        "t2": "Nagoya Expressway Route 3",
+                        "t3": "Nagoya Expressway Ring Route",
+                        "t4": "Nagoya Expressway Route 6",
+                        "t5": "Nagoya Expressway Route 16",
+                        "t6": "Meishin Expressway "
+                    },
+                    "ichinomiya": {
+                        "title": "Ichinomiya JCT",
+                        "item": ""
+                    },
+                    "tokai01": {
+                        "title": "Tokai Hokuriku Expressway",
+                        "ic": "SekiIC",
+                        "item": [
+                            {
+                                "time": "20min",
+                                "title": "Seki Blacksmith Oral History Museum",
+                                "img": "img/2-1f_06.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "Hamonoya Sansyu Seki Hamono Museum",
+                                "img": "img/3-2_01.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "Oze Uka",
+                                "img": "img/3-2_03.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "Unagi Don（Seki City）",
+                                "img": "img/3-2_02.png"
+                            }
+                        ]
+                    },
+                    "tokai02": {
+                        "title": "Tokai Hokuriku Expressway",
+                        "ic": "Mino IC",
+                        "item": [
+                            {
+                                "time": "35min",
+                                "title": "Nameless Pond（Monet's Pond）",
+                                "img": "img/3-2_04.png"
+                            },
+                            {
+                                "time": "60min",
+                                "title": "Kaore Valley",
+                                "img": "img/2-1f_04.png"
+                            }
+                        ]
+                    },
+                    "tokai03": {
+                        "title": "Tokai Hokuriku Expressway",
+                        "ic": "Gujo Hachiman IC",
+                        "item": [
+                            {
+                                "time": "20min",
+                                "title": "Gujo Hachiman Castle Town・Pristine Waterways",
+                                "img": "img/2-1s_05.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "Gujo Hachiman Castle Town",
+                                "img": "img/3-2_06.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "The food replicas factory ",
+                                "img": "img/2-1s_06.png"
+                            },
+                            {
+                                "time": "20min",
+                                "title": "Sougian",
+                                "img": "img/3-2_05.png"
+                            }
+                        ]
+                    },
+                    "tokai04": {
+                        "title": "Tokai Hokuriku Expressway",
+                        "ic": "Takasu IC",
+                        "item": [
+                            {
+                                "time": "20min",
+                                "title": "TAKASU TERRACE",
+                                "img": "img/3-2_07.png"
+                            }
+                        ]
+                    },
+                    "tokai05": {
+                        "title": "Tokai Hokuriku Expressway",
+                        "ic": "Hirugano Kogen IC",
+                        "item": [
+                            {
+                                "time": "10min",
+                                "title": "HIRUGANO Picnic garden",
+                                "img": "img/3-2_08.png"
+                            }
+                        ]
+                    }
+                }
+            }
+        }
+    }
+}

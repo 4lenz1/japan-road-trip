@@ -1,0 +1,66 @@
+{
+    "preview": {
+        "front_img": "../../common/img/area02/hukei_08.png",
+        "text01": "Maple Leaf Lake",
+        "text02": "There are about 10,000 maple trees around the Minowa Dam and hence, it is a charming tourism site when the maple trees turn red. This is especially true near the Suehiro Square, known as the Maple Leave Tunnel. Lighting events at night presents visitors with fantastic scenery.",
+        "id": "hukei08"
+    },
+    "pop_up": {
+        "info": {
+            "name": "Maple Leaf Lake",
+            "add": "2071-18,Higashi Minowamura, Minowa Machi, Kamiina Gun",
+            "tel": "",
+            "content": "There are about 10,000 maple trees around the Minowa Dam and hence, it is a charming tourism site when the maple trees turn red. This is especially true near the Suehiro Square, known as the Maple Leave Tunnel. Lighting events at night presents visitors with fantastic scenery."
+        },
+        "season": [
+            "Autumn"
+        ],
+        "course": [],
+        "site": "https://www.minowa-town.jp/%e3%82%82%e3%81%bf%e3%81%98%e6%b9%96/",
+        "img": "../../common/img/area02/hukei_pop_08.jpg"
+    }
+},
+{
+    "preview": {
+        "front_img": "../../common/img/area02/n_hukei_09.png",
+        "text01": "Red Buckwheat Community",
+        "text02": "Buckwheat often has white flowers but here, visitors can view pink buckwheat flowers. Each autumn, the 4.2-hectare flower field turns into a beautiful pink color!",
+        "id": "hukei09"
+    },
+    "pop_up": {
+        "info": {
+            "name": "Red Buckwheat Community",
+            "add": "5715-1, Nakaminowa, Minowa Machi, Kamiina Gun",
+            "tel": "",
+            "content": "Buckwheat often has white flowers but here, visitors can view pink buckwheat flowers. Each autumn, the 4.2-hectare flower field turns into a beautiful pink color!"
+        },
+        "season": [
+            "Autumn"
+        ],
+        "course": [],
+        "site": "http://furutanosato.starfree.jp/index.html",
+        "img": "../../common/img/area02/hukei_pop_09.jpg"
+    }
+},
+{
+    "preview": {
+        "front_img": "../../common/img/area02/n_hukei_10.png",
+        "text01": "Matsuo Cape (Firefly Watching)",
+        "text02": "Luciola curciata. at Matsuo Cape is a special species in Japan. In the middle of June each year, “the Firefly Festival” is organized to give the visitors a dreamy experience of firefly watching in a fascinating scenery. ",
+        "id": "hukei10"
+    },
+    "pop_up": {
+        "info": {
+            "name": "Matsuo Cape (Firefly Watching)",
+            "add": "1006-1, Kamihirade, YokokawaTatsuno, Kamiina District, Nagano, Japan",
+            "tel": "",
+            "content": "Luciola curciata. at Matsuo Cape is a special species in Japan. In the middle of June each year, “the Firefly Festival” is organized to give the visitors a dreamy experience of firefly watching in a fascinating scenery. "
+        },
+        "season": [
+            "Summer"
+        ],
+        "course": [],
+        "site": "http://kankou.town.tatsuno.nagano.jp/firefly.html",
+        "img": "../../common/img/area02/hukei_pop_10.jpg"
+    }
+}

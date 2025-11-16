@@ -1,0 +1,10 @@
+let root = document.querySelectorAll('#area01_03 .js-tab-contents');
+
+console.log(root);
+
+let array = [];
+
+for(let x of root){
+    let map_image = x.querySelector('.map_image').src;
+    console.log(map_image);
+}

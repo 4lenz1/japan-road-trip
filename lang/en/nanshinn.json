@@ -1,0 +1,1952 @@
+{
+    "area01_02": {
+        "area": "<span>Choose a type of experiences</span>",
+        "tab": {
+            "tab_fukei": "Beautiful scenery",
+            "tab_gurume": "Local delicacies",
+            "tab_shisetsu": "Interesting facilities",
+            "tab_taiken": "Fun experiences"
+        },
+        "general": {
+            "recommand": "Recommended Seasons",
+            "course": "Suggested Duration of your Trip",
+            "detail": "PLEASE CLICK HERE FOR DETAILS",
+            "btn_pop": "../../common/img/area02/btn_more2.png"
+        },
+        "fukei": {
+            "section": "section-fukei",
+            "title": "Ina Valley boasts a picturesque landscape with the Japanese Alps, the most beautiful starry sky in Japan, and quiet villages between the mountains.",
+            "pc_img": "../../common/img/area02/hukei.png",
+            "sp_img": "../../common/img/area02/hukei.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_01.png",
+                        "text01": "Shimoguri",
+                        "text02": "Farmland and farmers scatter across Shimoguri in 800m to 1100m altitude. The breathtaking scenery warranted it the nickname “the Austria of Japan”.",
+                        "id": "hukei01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Shimoguri",
+                            "add": "Shimoguri Kamimura, Iida, Nagano 399-1403",
+                            "tel": "",
+                            "content": "Farmland and farmers scatter across Shimoguri in 800m to 1100m altitude. The breathtaking scenery warranted it the nickname “the Austria of Japan”."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "2days",
+                            "4days"
+                        ],
+                        "site": "http://www.shimoguri.com/",
+                        "img": "../../common/img/area02/hukei_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_02.png",
+                        "text01": "Bungui Ridge",
+                        "text02": "Located at the centre of the huge fault, the Bungui Ridge offers views so magnificent that they will ease your worries. This soothing quality explains the spot’s popularity.",
+                        "id": "hukei02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Bungui Ridge",
+                            "add": "Nose, Hase-shi, Ina, Nagano 396-0405",
+                            "tel": "",
+                            "content": "Located at the centre of the huge fault, the Bungui Ridge offers views so magnificent that they will ease your worries. This soothing quality explains the spot’s popularity."
+                        },
+                        "season": [
+                            "Summer",
+                            "Autumn"
+                        ],
+                        "course": [
+                            "2days"
+                        ],
+                        "site": "https://bungui.fineup.net/",
+                        "img": "../../common/img/area02/hukei_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_03.png",
+                        "text01": "Central Apls-Senjojiki Cirque, Komagatake Ropeway",
+                        "text02": "Built at 2612m altitude in the Central Alps’ Senjojiki Cirque, the Komagatake Ropeway is the ride with the largest elevation in Japan. Enter a sea of clouds in only 7.5 minutes. Ranked number 10 on popular hiking lists in Japan.",
+                        "id": "hukei03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Central Apls-Senjojiki Cirque, Komagatake Ropeway",
+                            "add": "759-489 Akaho, Komagane, Nagano 339-4117",
+                            "tel": "",
+                            "content": "Built at 2612m altitude in the Central Alps’ Senjojiki Cirque, the Komagatake Ropeway is the ride with the largest elevation in Japan. Enter a sea of clouds in only 7.5 minutes. Ranked number 10 on popular hiking lists in Japan."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "2days",
+                            "4days"
+                        ],
+                        "site": "http://www.kankou-komagane.com/en/",
+                        "img": "../../common/img/area02/hukei_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_04.png",
+                        "text01": "Furusato no oka",
+                        "text02": "A bird’s-eye view of the Tenryu River and the streets of Komagane city, not to mention the Central Alps in the backdrop. On the list of 100 places for sunsets in Nagano.",
+                        "id": "hukei04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Furusato no oka",
+                            "add": "Komagane, Nagano 399-4321",
+                            "tel": "",
+                            "content": "A bird’s-eye view of the Tenryu River and the streets of Komagane city, not to mention the Central Alps in the backdrop. On the list of 100 places for sunsets in Nagano."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "2days"
+                        ],
+                        "site": "https://www.nagano-tabi.net/modules/enjoy/enjoy_10020001.html",
+                        "img": "../../common/img/area02/hukei_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_05.png",
+                        "text01": "Miyada Plateau",
+                        "text02": "Admire the 360° view from the lookout at 1650m altitude, where the stunning central mountain range is within sight. Also a charming camping spot.",
+                        "id": "hukei05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Miyada Plateau",
+                            "add": "Miyadakogen, Miyada, Kamiina district, Nagano 399-4301",
+                            "tel": "",
+                            "content": "Admire the 360° view from the lookout at 1650m altitude, where the stunning central mountain range is within sight. Also a charming camping spot."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "3days"
+                        ],
+                        "site": "http://kankou.vill.miyada.nagano.jp/miruasobu/%E5%AE%AE%E7%94%B0%E9%AB%98%E5%8E%9F%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E5%A0%B4/",
+                        "img": "../../common/img/area02/hukei_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_06.png",
+                        "text01": "Senninzuka Park",
+                        "text02": "With the Alps in the background, enjoy camping, wooden golfing and water sports in Senninzuka Park, or simply take a break and relax.",
+                        "id": "hukei06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Senninzuka Park",
+                            "add": "3017-108 Nanakubo, Iijima, Kamiina District, Nagano 399-3705",
+                            "tel": "",
+                            "content": "With the Alps in the background, enjoy camping, wooden golfing and water sports in Senninzuka Park, or simply take a break and relax."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "3days"
+                        ],
+                        "site": "http://www.inadanikankou.jp/area/iijima/%E5%8D%83%E4%BA%BA%E5%A1%9A%E5%85%AC%E5%9C%92",
+                        "img": "../../common/img/area02/hukei_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_07.png",
+                        "text01": "Jinbagatayama",
+                        "text02": "At 1445m altitude. Reachable by car and offers a full view of the Central and Southern Alps. Admire the magnificent views of the sea of clouds, sunset, the starlit skies and daybreak at the “campground of the heavens”.",
+                        "id": "hukei07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Jinbagatayama",
+                            "add": "",
+                            "tel": "",
+                            "content": "At 1445m altitude. Reachable by car and offers a full view of the Central and Southern Alps. Admire the magnificent views of the sea of clouds, sunset, the starlit skies and daybreak at the “campground of the heavens”."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "4days"
+                        ],
+                        "site": "https://www.nagano-tabi.net/modules/enjoy/enjoy_47068001.html",
+                        "img": "../../common/img/area02/hukei_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_08.png",
+                        "text01": "Maple Leaf Lake",
+                        "text02": "There are about 10,000 maple trees around the Minowa Dam and hence, it is a charming tourism site when the maple trees turn red. This is especially true near the Suehiro Square, known as the Maple Leave Tunnel. Lighting events at night presents visitors with fantastic scenery.",
+                        "id": "hukei08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "Maple Leaf Lake",
+                            "add": "2071-18,Higashi Minowamura, Minowa Machi, Kamiina Gun",
+                            "tel": "",
+                            "content": "There are about 10,000 maple trees around the Minowa Dam and hence, it is a charming tourism site when the maple trees turn red. This is especially true near the Suehiro Square, known as the Maple Leave Tunnel. Lighting events at night presents visitors with fantastic scenery."
+                        },
+                        "season": [
+                            "Autumn"
+                        ],
+                        "course": [],
+                        "site": "https://www.minowa-town.jp/%e3%82%82%e3%81%bf%e3%81%98%e6%b9%96/",
+                        "img": "../../common/img/area02/hukei_pop_08.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_09.png",
+                        "text01": "Red Buckwheat Community",
+                        "text02": "Buckwheat often has white flowers but here, visitors can view pink buckwheat flowers. Each autumn, the 4.2-hectare flower field turns into a beautiful pink color!",
+                        "id": "hukei09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "Red Buckwheat Community",
+                            "add": "5715-1, Nakaminowa, Minowa Machi, Kamiina Gun",
+                            "tel": "",
+                            "content": "Buckwheat often has white flowers but here, visitors can view pink buckwheat flowers. Each autumn, the 4.2-hectare flower field turns into a beautiful pink color!"
+                        },
+                        "season": [
+                            "Autumn"
+                        ],
+                        "course": [],
+                        "site": "http://furutanosato.starfree.jp/index.html",
+                        "img": "../../common/img/area02/hukei_pop_09.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_10.png",
+                        "text01": "Matsuo Cape (Firefly Watching)",
+                        "text02": "Luciola curciata. at Matsuo Cape is a special species in Japan. In the middle of June each year, “the Firefly Festival” is organized to give the visitors a dreamy experience of firefly watching in a fascinating scenery. ",
+                        "id": "hukei10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "Matsuo Cape (Firefly Watching)",
+                            "add": "1006-1, Kamihirade, YokokawaTatsuno, Kamiina District, Nagano, Japan",
+                            "tel": "",
+                            "content": "Luciola curciata. at Matsuo Cape is a special species in Japan. In the middle of June each year, “the Firefly Festival” is organized to give the visitors a dreamy experience of firefly watching in a fascinating scenery. "
+                        },
+                        "season": [
+                            "Summer"
+                        ],
+                        "course": [],
+                        "site": "http://kankou.town.tatsuno.nagano.jp/firefly.html",
+                        "img": "../../common/img/area02/hukei_pop_10.jpg"
+                    }
+                }
+            ]
+        },
+        "gurume": {
+            "section": "section-gurume",
+            "title": "With a food culture cradled in beautiful mountains and waters, the area offers a wonderful range of delicious local food, from inexpensive popular dishes to exquisite western confections. The locals’ dedication to good food can be tasted in your every bite.",
+            "pc_img": "../../common/img/area02/gurume.png",
+            "sp_img": "../../common/img/area02/gurume_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_01.png",
+                        "text01": "HIRANOYA",
+                        "text02": "A café to sit back and let time slowly slip away. Trendy and tasty food in secluded ambiance – the ideal space for a hideout.",
+                        "id": "gurume01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>HIRANOYA",
+                            "add": "1 Chome-12 Torimachi, Iida, Nagano 395-0043",
+                            "tel": "",
+                            "content": "A café to sit back and let time slowly slip away. Trendy and tasty food in secluded ambiance – the ideal space for a hideout."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "2days",
+                            "3days"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/gurume_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_02.png",
+                        "text01": "Stir-fried Noodle / Romen",
+                        "text02": "Originated from Ina in 1955 (Shōwa year 30), stir-fried romen is still well-loved today. Thick romen noodles are first steamed, then accompanied with lamb, cabbage and fragrant garlic. Ina is the birthplace of Nagano-ken romen. Takatō romen is the prototype of “romen in spicy soy sauce”, where the sauce is seasoned with sautéed miso, spicy radish, onion and other aromats. There are also a number of shops selling handmade romen noodles.",
+                        "id": "gurume02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Stir-fried Noodle / Romen",
+                            "add": "",
+                            "tel": "",
+                            "content": "Originated from Ina in 1955 (Shōwa year 30), stir-fried romen is still well-loved today. Thick romen noodles are first steamed, then accompanied with lamb, cabbage and fragrant garlic. Ina is the birthplace of Nagano-ken romen. Takatō romen is the prototype of “romen in spicy soy sauce”, where the sauce is seasoned with sautéed miso, spicy radish, onion and other aromats. There are also a number of shops selling handmade romen noodles."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "2days",
+                            "3days"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/gurume_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_03.png",
+                        "text01": "Galette",
+                        "text02": "Using Ina Valley flour and having another ingredient produced from the Valley – Nagano Inadani Galette meets both requirements. Devour the gastronomic essence of Ina Valley and experience the gifts of nature.",
+                        "id": "gurume03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Galette",
+                            "add": "",
+                            "tel": "",
+                            "content": "Using Ina Valley flour and having another ingredient produced from the Valley – Nagano Inadani Galette meets both requirements. Devour the gastronomic essence of Ina Valley and experience the gifts of nature."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "4days"
+                        ],
+                        "site": "https://www.facebook.com/inadanigalette/",
+                        "img": "../../common/img/area02/gurume_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_04.png",
+                        "text01": "Suzuran House Ice cream",
+                        "text02": "A rich soft serve made with 100% Suzuran milk, highly popular in the area. More than 1000 serves sold daily!",
+                        "id": "gurume04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Suzuran House Ice cream",
+                            "add": "759-446 Kitawari 1 ku, Akaho, Komagane, Nagano 399-4117",
+                            "tel": "",
+                            "content": "A rich soft serve made with 100% Suzuran milk, highly popular in the area. More than 1000 serves sold daily!"
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "2days"
+                        ],
+                        "site": "http://www.suzuran-h.co.jp/",
+                        "img": "../../common/img/area02/gurume_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_05.png",
+                        "text01": "Komagane Sauce Katsudon",
+                        "text02": "Already on offer in Komagane back in the early years of the Shōwa era. Known for placing a weighty piece of pork cutlet on shredded cabbage.",
+                        "id": "gurume05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Komagane Sauce Katsudon",
+                            "add": "",
+                            "tel": "",
+                            "content": "Already on offer in Komagane back in the early years of the Shōwa era. Known for placing a weighty piece of pork cutlet on shredded cabbage."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "2days",
+                            "4days"
+                        ],
+                        "site": "http://www.kankou-komagane.com/pdf/2016sauceKatsuGuide.pdf",
+                        "img": "../../common/img/area02/gurume_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_06.png",
+                        "text01": "Shinsyu Satonokakoubou",
+                        "text02": "Nagano Ina chestnuts from a brand created by local farmers are used to ensure the confectionaries are of the best quality.",
+                        "id": "gurume06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Shinsyu Satonokakoubou",
+                            "add": "2513-2 Nanakubo, Iijima, Kamiina District, Nagano 399-3705",
+                            "tel": "",
+                            "content": "Nagano Ina chestnuts from a brand created by local farmers are used to ensure the confectionaries are of the best quality."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "3days"
+                        ],
+                        "site": "https://shinsyusatonokakoubou.co.jp/",
+                        "img": "../../common/img/area02/gurume_pop_06.png"
+                    }
+                }
+            ]
+        },
+        "shisetsu": {
+            "section": "section-shisetsu",
+            "title": "Take a break from the hustle and bustle of city life and relax in a famous hot spring. Restore the peace and tranquility of the mind in front of a stone buddha statue. There are meanings behind every facility.",
+            "pc_img": "../../common/img/area02/shisetsu.png",
+            "sp_img": "../../common/img/area02/shisetsu.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_01.png",
+                        "text01": "Nakano Cho",
+                        "text02": "The fire in 1947 (Shōwa year 22) did not cause extensive damage to the area, explaining the fairly large amount of historical buildings preserved.",
+                        "id": "shisetsu01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Nakano Cho",
+                            "add": "Nakanocho Iida, Nagano 395-0021",
+                            "tel": "",
+                            "content": "The fire in 1947 (Shōwa year 22) did not cause extensive damage to the area, explaining the fairly large amount of historical buildings preserved."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "3days",
+                            "4days"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/shisetsu_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_02.png",
+                        "text01": "Hall of Thatched Cottages",
+                        "text02": "Surrounded by mountains, the Hall of Thatched Cottages which is 13 meters tall and  43 meters wide, is known as the biggest in Japan. In addition to accommodation services, banquet cuisines made of local produce such as mushrooms and vegetables are served here (reservation is required) and guests shall not miss the hand-made buckwheat noodle prepared by local masters.",
+                        "id": "shisetsu02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "Hall of Thatched Cottages",
+                            "add": "2766 YokokawaTatsuno, Kamiina District, Nagano, Japan",
+                            "tel": "",
+                            "content": "Surrounded by mountains, the Hall of Thatched Cottages which is 13 meters tall and  43 meters wide, is known as the biggest in Japan. In addition to accommodation services, banquet cuisines made of local produce such as mushrooms and vegetables are served here (reservation is required) and guests shall not miss the hand-made buckwheat noodle prepared by local masters."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [],
+                        "site": "https://kayabukinoyakata.jp/",
+                        "img": "../../common/img/area02/shisetsu_pop_02.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_03.png",
+                        "text01": "Takato Castle Park",
+                        "text02": "With 1500 cherry blossom trees, the park has long been hailed “Second to None” and is also shortlisted on the 100 best sights of cherry trees.",
+                        "id": "shisetsu03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Takato Castle Park",
+                            "add": "Higashitakato, Takatomachi, Ina, Nagano 396-0213",
+                            "tel": "",
+                            "content": "With 1500 cherry blossom trees, the park has long been hailed “Second to None” and is also shortlisted on the 100 best sights of cherry trees."
+                        },
+                        "season": [
+                            "Spring"
+                        ],
+                        "course": [
+                            "3days"
+                        ],
+                        "site": "http://www.inacity.jp/shisetsu/koenshisetsu/takatojoshikoen.html",
+                        "img": "../../common/img/area02/shisetsu_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_04.png",
+                        "text01": "Takato Cho",
+                        "text02": "In the vicinity of the Takatō JR bus stop lies a number of historical sites: shrines, temples, the former residences of the Ikegami and Majima families and more. Stone buddha statues by the Takatō masons are scattered in the area.",
+                        "id": "shisetsu04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Takato Cho",
+                            "add": "",
+                            "tel": "",
+                            "content": "In the vicinity of the Takatō JR bus stop lies a number of historical sites: shrines, temples, the former residences of the Ikegami and Majima families and more. Stone buddha statues by the Takatō masons are scattered in the area."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "4days"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/shisetsu_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_05.png",
+                        "text01": "Buddha statue of Takato Mason",
+                        "text02": "During the Edo era, Takatō in Nagano was home to Japan’s most prominent stone masons. Takatō stone masons possessed the finest skills and were active across the country.",
+                        "id": "shisetsu05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Buddha statue of Takato Mason",
+                            "add": "",
+                            "tel": "",
+                            "content": "During the Edo era, Takatō in Nagano was home to Japan’s most prominent stone masons. Takatō stone masons possessed the finest skills and were active across the country."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "3days"
+                        ],
+                        "site": "https://www.inacity.jp/kurashi/shogaigakushu_bunka/bunka/takatoishiku.html",
+                        "img": "../../common/img/area02/shisetsu_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_06.png",
+                        "text01": "Green Farm",
+                        "text02": "The official countdown to spring begins! A wide selection of vegetables, flowers and seasonal produces is displayed at the shop entrance.",
+                        "id": "shisetsu06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Green Farm",
+                            "add": "351-7 Masumigaoka, Ina, Nagano 396-0027",
+                            "tel": "",
+                            "content": "The official countdown to spring begins! A wide selection of vegetables, flowers and seasonal produces is displayed at the shop entrance."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "4days"
+                        ],
+                        "site": "https://green-farm.asia/",
+                        "img": "../../common/img/area02/shisetsu_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_07.png",
+                        "text01": "Hoshakuzan Kozenji Temple",
+                        "text02": "The #1 temple in Nagano Prefecture and the origin of the Hayataro and Kozenji temple myth. The courtyard is a tourist site designated by the Japanese government.",
+                        "id": "shisetsu07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Hoshakuzan Kozenji Temple",
+                            "add": "29 Akaho, Komagane, Nagano 399-4117",
+                            "tel": "",
+                            "content": "The #1 temple in Nagano Prefecture and the origin of the Hayataro and Kozenji temple myth. The courtyard is a tourist site designated by the Japanese government."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [],
+                        "site": "http://www.kozenji.or.jp/",
+                        "img": "../../common/img/area02/shisetsu_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_08.png",
+                        "text01": "Yomeishu Komagane Factory",
+                        "text02": "A Yomeishu factory in the forests. A café, a shop and a delightful Yomeishu-making experience at your disposal.",
+                        "id": "shisetsu08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Yomeishu Komagane Factory",
+                            "add": "16410 Akaho, Komagane, Nagano 399-4117",
+                            "tel": "",
+                            "content": "A Yomeishu factory in the forests. A café, a shop and a delightful Yomeishu-making experience at your disposal."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "3days"
+                        ],
+                        "site": "https://www.yomeishu.co.jp/komagane/",
+                        "img": "../../common/img/area02/shisetsu_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_09.png",
+                        "text01": "Yugonomori Glamping and Restaurant",
+                        "text02": "A restaurant in a serene forest. Deluxe tent accommodation available.",
+                        "id": "shisetsu09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Yugonomori Glamping and Restaurant",
+                            "add": "16613-3 Akaho, Komagane, Nagano 399-4117",
+                            "tel": "",
+                            "content": "A restaurant in a serene forest. Deluxe tent accommodation available."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "4days"
+                        ],
+                        "site": "https://yougocafecampglamping.jimdo.com/",
+                        "img": "../../common/img/area02/shisetsu_pop_09.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_10.png",
+                        "text01": "FIRESIDE",
+                        "text02": "A showroom and an outlet of FIRESIDE heaters. Other everyday products available for sale.",
+                        "id": "shisetsu10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>FIRESIDE",
+                            "add": "497-871 Akaho, Komagane, Nagano 399-4117",
+                            "tel": "",
+                            "content": "A showroom and an outlet of FIRESIDE heaters. Other everyday products available for sale."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [],
+                        "site": "https://www.firesidestove.com/aboutus/aboutus_e.html",
+                        "img": "../../common/img/area02/shisetsu_pop_10.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_11.png",
+                        "text01": "Hombo Mars Distillery",
+                        "text02": "At 798m altitude, the Komagatake foothill is at the heart of Nagano Prefecture, enveloped by beautiful dark green forests.",
+                        "id": "shisetsu11"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Hombo Mars Distillery",
+                            "add": "4752-31 Miyada, Kamiina district, Nagano 399-4301",
+                            "tel": "",
+                            "content": "At 798m altitude, the Komagatake foothill is at the heart of Nagano Prefecture, enveloped by beautiful dark green forests."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [],
+                        "site": "https://www.hombo.co.jp/company/kura/shinshu.html",
+                        "img": "../../common/img/area02/shisetsu_pop_11.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_12.png",
+                        "text01": "Museum of History and Folklore of Iijima Machi, Jinya",
+                        "text02": "Buildings damaged in the Meiji era are restored based on excavation investigations and historic records. Relax beside an antique furnace, or even dress up as officials in the ancient times. Turn back the clocks and revisit the past!",
+                        "id": "shisetsu12"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Museum of History and Folklore of Iijima Machi, Jinya",
+                            "add": "2309-1 Iijima, Iijimamachi, Kamiina-gun, Nagano 399-3702",
+                            "tel": "",
+                            "content": "Buildings damaged in the Meiji era are restored based on excavation investigations and historic records. Relax beside an antique furnace, or even dress up as officials in the ancient times. Turn back the clocks and revisit the past!"
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "4days"
+                        ],
+                        "site": "https://www.nagano-museum.com/info/detail.php?fno=151",
+                        "img": "../../common/img/area02/shisetsu_pop_12.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/seshi-13-thumb.png",
+                        "text01": "Takato Shinwano-Oka Rose Garden",
+                        "text02": "The rose garden occupies an area of about 10,000m2 with over 3,000 strains of roses from about 270 species in red, yellow, white, and pink. From a wide range of species to landscaping roses, visitors can enjoy the fun of different species in different seasons. From the platform in the garden, visitors can see the street view and even the alpine landscape in the center.",
+                        "id": "shisetsu13"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "Takato Shinwano-Oka Rose Garden",
+                            "add": "396-0213 Takatomachi Higashitakato, Ina-shi, Nagano Prefecture",
+                            "tel": "",
+                            "content": "The rose garden occupies an area of about 10,000m2 with over 3,000 strains of roses from about 270 species in red, yellow, white, and pink. From a wide range of species to landscaping roses, visitors can enjoy the fun of different species in different seasons. From the platform in the garden, visitors can see the street view and even the alpine landscape in the center."
+                        },
+                        "season": [
+                            "Summer",
+                            "Autumn"
+                        ],
+                        "course": [],
+                        "site": "",
+                        "img": "../../common/img/area02/seshi-13.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_14.png",
+                        "text01": "Shinshu Oshiba Kogen",
+                        "text02": "On this 100-hectare spacious Kogen, visitors can enjoy all recreational facilities such as the hot spring, café, farmer’s market, various kinds of exercise facilities, forest hiking trails, and camping sites. Here visitors can spend the whole day immersed in nature. ",
+                        "id": "shisetsu14"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "Shinshu Oshiba Kogen",
+                            "add": "2358-5, Minamiminowa ura, Kamiina Gun",
+                            "tel": "",
+                            "content": "On this 100-hectare spacious Kogen, visitors can enjoy all recreational facilities such as the hot spring, café, farmer’s market, various kinds of exercise facilities, forest hiking trails, and camping sites. Here visitors can spend the whole day immersed in nature. "
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [],
+                        "site": "https://oshiba-michinoeki.net/",
+                        "img": "../../common/img/area02/shisetsu_pop_14.jpg"
+                    }
+                }
+            ]
+        },
+        "taiken": {
+            "section": "section-taiken",
+            "title": "Picking seasonal fruits with the farmers and camping on the mountaintop are experiences that can be found nowhere except in the countryside.",
+            "pc_img": "../../common/img/area02/taiken.png",
+            "sp_img": "../../common/img/area02/taiken_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_01.png",
+                        "text01": "Fruit Picking",
+                        "text02": "Pick fruits from a field overlooking the Southern Alps. Enjoy seasonal produce and have a taste of local specialties.",
+                        "id": "taiken01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Fruit Picking",
+                            "add": "2065-1 Ojima, Matsukawacho, Shimoina-gun, Nagano 399-3304",
+                            "tel": "",
+                            "content": "Pick fruits from a field overlooking the Southern Alps. Enjoy seasonal produce and have a taste of local specialties."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn"
+                        ],
+                        "course": [
+                            "2days",
+                            "4days"
+                        ],
+                        "site": "http://www.matsukan.net/",
+                        "img": "../../common/img/area02/taiken_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_02.png",
+                        "text01": "Hirugami Onsen",
+                        "text02": "A skin-beautifying onsen thanks to its excellent natural properties.",
+                        "id": "taiken02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Hirugami Onsen",
+                            "add": "338-25 Chisato, Achi, Shimoina-gun, Nagano",
+                            "tel": "",
+                            "content": "A skin-beautifying onsen thanks to its excellent natural properties."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "2days"
+                        ],
+                        "site": "http://hirugamionsen.jp/en/",
+                        "img": "../../common/img/area02/taiken_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_03.png",
+                        "text01": "Night Tour",
+                        "text02": "The #1 area for stargazing as recognised by the Ministry of the Environment in 2006 (Heisei year 18). Star Village Achi boasts the best skies in Japan.",
+                        "id": "taiken03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Night Tour",
+                            "add": "3731-4 Chisato, Achi, Shimoina-gun, Nagano 395-0304",
+                            "tel": "",
+                            "content": "The #1 area for stargazing as recognised by the Ministry of the Environment in 2006 (Heisei year 18). Star Village Achi boasts the best skies in Japan."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "2days",
+                            "3days",
+                            "4days"
+                        ],
+                        "site": "http://sva.jp/",
+                        "img": "../../common/img/area02/taiken_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_04.png",
+                        "text01": "Yotagiri Park",
+                        "text02": "Apart from campsites, other facilities include tennis ball courts and swimming pools, supporting a variety of events all year around. The Kosmo natural water gushing from the park is one of Nagano’s 15 renowned waters, a variety consumers are familiar with.",
+                        "id": "taiken04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Yotagiri Park",
+                            "add": "Iijimayatagiri, Iijima-machi, Kamiina-gun, Nagano",
+                            "tel": "",
+                            "content": "Apart from campsites, other facilities include tennis ball courts and swimming pools, supporting a variety of events all year around. The Kosmo natural water gushing from the park is one of Nagano’s 15 renowned waters, a variety consumers are familiar with."
+                        },
+                        "season": [
+                            "Summer",
+                            "Autumn"
+                        ],
+                        "course": [],
+                        "site": "https://www.nagano-tabi.net/modules/enjoy/enjoy_45068002.html",
+                        "img": "../../common/img/area02/taiken_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_05.png",
+                        "text01": "Chiyoda Lake",
+                        "text02": "Chiyoda Lake surrounded by splendid trees. An ideal spot to build a tent at 1300m altitude.",
+                        "id": "taiken05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Chiyoda Lake",
+                            "add": "4975 Fujisawa, Takatomachi, Ina, Nagano 396-0301",
+                            "tel": "",
+                            "content": "Chiyoda Lake surrounded by splendid trees. An ideal spot to build a tent at 1300m altitude."
+                        },
+                        "season": [
+                            "Summer",
+                            "Autumn"
+                        ],
+                        "course": [],
+                        "site": "https://www.inacity.jp/kankojoho/kanko_news/174t_knka20190423.html",
+                        "img": "../../common/img/area02/taiken_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_06.png",
+                        "text01": "Karei Plateau",
+                        "text02": "On a plateau at over 1800m altitude, the peak temperature at a breezy 20℃, even during summer. Don’t miss out the sunsets and starry skies there!",
+                        "id": "taiken06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Karei Plateau",
+                            "add": "3817-2 Hasehiji, Ina, Nagano 396-0401",
+                            "tel": "",
+                            "content": "On a plateau at over 1800m altitude, the peak temperature at a breezy 20℃, even during summer. Don’t miss out the sunsets and starry skies there!"
+                        },
+                        "season": [
+                            "Summer",
+                            "Autumn"
+                        ],
+                        "course": [],
+                        "site": "https://karei-kogen.com/",
+                        "img": "../../common/img/area02/taiken_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_07.png",
+                        "text01": "Farm House Stay, Experience",
+                        "text02": "The farmhouse is a creation of the mums and dads in Ina, who endeavour to deliver the most authentic farmhouse experience. It’s not available in winter, but the abundance of crops in other seasons make up for it.",
+                        "id": "taiken07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Farm House Stay, Experience",
+                            "add": "",
+                            "tel": "",
+                            "content": "The farmhouse is a creation of the mums and dads in Ina, who endeavour to deliver the most authentic farmhouse experience. It’s not available in winter, but the abundance of crops in other seasons make up for it."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter",
+                            "Spring",
+                            "Summer",
+                            "Autumn"
+                        ],
+                        "course": [
+                            "4days"
+                        ],
+                        "site": "http://mirai-ichinoha.jp/",
+                        "img": "../../common/img/area02/taiken_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_08.png",
+                        "text01": "Silk Museum",
+                        "text02": "A museum about the history of the sericulture industry and the ecology of silkworms. Learn about silkworm farming, join weaving workshops, make silk balls or simply dine at the restaurant.",
+                        "id": "taiken08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Silk Museum",
+                            "add": "482 Komagane, Nagano 399-4321",
+                            "tel": "",
+                            "content": "A museum about the history of the sericulture industry and the ecology of silkworms. Learn about silkworm farming, join weaving workshops, make silk balls or simply dine at the restaurant."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [],
+                        "site": "https://komagane-silk.com/en/en-home/",
+                        "img": "../../common/img/area02/taiken_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_09.png",
+                        "text01": "Nakagawa hachimitsukobo",
+                        "text02": "A workshop to sample honey made by the rare and treasured Japanese bees.",
+                        "id": "taiken09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Ina Valley, Nagano</span>Nakagawa hachimitsukobo",
+                            "add": "4074 Okusa, Nakagawa, Kamiina-gun, Nagano 399-3801",
+                            "tel": "",
+                            "content": "A workshop to sample honey made by the rare and treasured Japanese bees."
+                        },
+                        "season": [
+                            "Spring",
+                            "Summer",
+                            "Autumn",
+                            "Winter"
+                        ],
+                        "course": [
+                            "2days"
+                        ],
+                        "site": "https://www.hachimitsukobo.com/",
+                        "img": "../../common/img/area02/taiken_pop_09.png"
+                    }
+                }
+            ]
+        }
+    },
+    "head": {
+        "title": "Road trip by car rental | Set foot in the natural landscape in the Ina Valley forests",
+        "description": "Renting a car in Japan is hassle-free, making a road trip in the depths of Central Japan highly accessible. From the Japanese Alps to the wide array of local delicacies, experience the charisma of the Chūbu region and hit the road today!"
+    },
+    "area01_01": {
+        "title": "Walk into the mountains and embrace the nature",
+        "area": "Ina Valley, Nagano",
+        "content": "Start out from the Chubu Centrair International Airport.<br>Visit the birthplace of miso in search of its delicious origin.<br>Savor the scent of matcha in a nostalgic atmosphere in a teahouse.<br>A shrine sheltered by a luxuriant forest; <br>an art island surrounded by the blue ocean;<br>every corner is worth exploring.<br><br>Get your luggage and driving license ready and embark on a journey to this fascinating land!"
+    },
+    "area01_03": {
+        "title": "Choose a type of experiences",
+        "tab_btn": {
+            "tab_1": "2 Days 1 Night <br> (Must-try Gourmet and Local Enjoyment)",
+            "tab_2": "2 Days 1 Night <br> (Stunning Seaview and Relaxing Scenery)",
+            "tab_3": "3 Days 2 Nights",
+            "tab_4": "4 Days 3 Nights"
+        },
+        "note": "This is due to the sample Itinerary, please coordinate your departure/arrival time depending on your fright schedule and own destinations.",
+        "drive": [
+            {
+                "map_image": "../../common/img/area02/2days_food.png",
+                "course": {
+                    "title": "2 Days 1 Night<span> (Must-try Gourmet and Local Enjoyment)</span>",
+                    "description": "Only here can you experience the ultimate gastronomic culture gifted by nature. From dainty local shops to homey cafes by the stream, there is always a surprise around the corner, something wild and aromatic to take away.",
+                    "schudle": [
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "120 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am700.png",
+                                            "alt": "7:00AM"
+                                        },
+                                        "title": "Chubu Centrair International Airport",
+                                        "text": "Start your journey from the airport with your rental car",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><span>Iida</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "25 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am900.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Fruit Picking",
+                                        "text": "Pick fruits from a field overlooking the Southern Alps. Enjoy seasonal produce and have a taste of local specialties.",
+                                        "pc_image": "../../common/img/area02/2-1f_01.png",
+                                        "sp_image": "../../common/img/area02/2-1f_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "60 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "HIRANOYA",
+                                        "text": "A café to sit back and let time slowly slip away. Trendy and tasty food in secluded ambiance – the ideal space for a hideout.",
+                                        "pc_image": "../../common/img/area02/2-1f_02.png",
+                                        "sp_image": "../../common/img/area02/2-1f_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s02\"><span>Ina</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "30 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1700.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Stir-fried Noodle / Romen",
+                                        "text": "Originated from Ina in 1955 (Shōwa year 30), stir-fried romen is still well-loved today. Thick romen noodles are first steamed, then accompanied with lamb, cabbage and fragrant garlic. Ina is the birthplace of Nagano-ken romen. Takatō romen is the prototype of “romen in spicy soy sauce”, where the sauce is seasoned with sautéed miso, spicy radish, onion and other aromats. There are also a number of shops selling handmade romen noodles.",
+                                        "pc_image": "../../common/img/area02/2-1f_03.png",
+                                        "sp_image": "../../common/img/area02/2-1f_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "25 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Nakagawa Hachimitsukobo",
+                                        "text": "A workshop to sample honey made by the rare and treasured Japanese bees.",
+                                        "pc_image": "../../common/img/area02/2-1f_04.png",
+                                        "sp_image": "../../common/img/area02/2-1f_04.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s_last2\"><span>Komagene</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "10 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Komagane Sauce Katsudon",
+                                        "text": "Already on offer in Komagane back in the early years of the Shōwa era. Known for placing a weighty piece of pork cutlet on shredded cabbage.",
+                                        "pc_image": "../../common/img/area02/2-1f_05.png",
+                                        "sp_image": "../../common/img/area02/2-1f_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "150 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Suzuran House Ice cream",
+                                        "text": "A rich soft serve made with 100% Suzuran milk, highly popular in the area. More than 1000 serves sold daily!",
+                                        "pc_image": "../../common/img/area02/2-1f_06.png",
+                                        "sp_image": "../../common/img/area02/2-1f_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "Chubu Centrair International Airport",
+                                        "text": "Return your rental car at the airport after arriving from your journey",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area02/n_2days_sea.png",
+                "course": {
+                    "title": "2 Days 1 Night<span> (Experience the Magnificent Landscape)</span>",
+                    "description": "The Japanese Alps possess abundant resources from the forests. Get away from the city’s clamour and step into the shadow of the trees. Slow down – take in the magnificent valleys and tranquillity of the fields.",
+                    "schudle": [
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "180 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am700.png",
+                                            "alt": "7:00AM"
+                                        },
+                                        "title": "Chubu Centrair International Airport",
+                                        "text": "Start your journey from the airport with your rental car",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><span>Nishio</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "80 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Shimoguri",
+                                        "text": "Farmland and farmers scatter across Shimoguri in 800m to 1100m altitude. The breathtaking scenery warranted it the nickname “the Austria of Japan”.",
+                                        "pc_image": "../../common/img/area02/2-1s_01.png",
+                                        "sp_image": "../../common/img/area02/2-1s_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "15 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Hirugami Onsen",
+                                        "text": "A skin-beautifying onsen thanks to its excellent natural properties.",
+                                        "pc_image": "../../common/img/area02/2-1s_02.png",
+                                        "sp_image": "../../common/img/area02/2-1s_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s02\"><span>Komagane</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "80 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Night Tour",
+                                        "text": "The #1 area for stargazing as recognised by the Ministry of the Environment in 2006 (Heisei year 18). Star Village Achi boasts the best skies in Japan.",
+                                        "pc_image": "../../common/img/area02/2-1s_03.png",
+                                        "sp_image": "../../common/img/area02/2-1s_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "45 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am900.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Central Apls-Senjojiki Cirque, Komagatake Ropeway",
+                                        "text": "Alps’ Senjojiki Cirque, the Komagatake Ropeway is the ride with the largest elevation in Japan. Enter a sea of clouds in only 7.5 minutes. Ranked number 10 on popular hiking lists in Japan.",
+                                        "pc_image": "../../common/img/area02/2-1s_04.png",
+                                        "sp_image": "../../common/img/area02/2-1s_04.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s_last2\"><span>Ina</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "25 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Furusato no oka",
+                                        "text": "A bird’s-eye view of the Tenryu River and the streets of Komagane city, not to mention the Central Alps in the backdrop. On the list of 100 places for sunsets in Nagano.",
+                                        "pc_image": "../../common/img/area02/2-1s_05.png",
+                                        "sp_image": "../../common/img/area02/2-1s_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "180 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Bungui Ridge",
+                                        "text": "Located at the centre of the huge fault, the Bungui Ridge offers views so magnificent that they will ease your worries. This soothing quality explains the spot’s popularity.",
+                                        "pc_image": "../../common/img/area02/2-1s_06.png",
+                                        "sp_image": "../../common/img/area02/2-1s_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "Chubu Centrair International Airport",
+                                        "text": "Return your rental car at the airport after arriving from your journey",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area02/n_3days.png",
+                "course": {
+                    "title": "3 Days 2 Nights",
+                    "description": "Enrich your trip by experiencing the simplicity of country life and the warm hospitality of the villagers. Don’t miss the local delicacies and traditional crafts!",
+                    "schudle": [
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "60 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am730.png",
+                                            "alt": "7:30AM"
+                                        },
+                                        "title": "Chubu Centrair International Airport",
+                                        "text": "Start your journey from the airport with your rental car",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><span>Iida</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "3 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Nakano Cho",
+                                        "text": "The fire in 1947 (Shōwa year 22) did not cause extensive damage to the area, explaining the fairly large amount of historical buildings preserved.",
+                                        "pc_image": "../../common/img/area02/3-2_01.png",
+                                        "sp_image": "../../common/img/area02/3-2_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "15 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "HIRANOYA",
+                                        "text": "A café to sit back and let time slowly slip away. Trendy and tasty food in secluded ambiance – the ideal space for a hideout.",
+                                        "pc_image": "../../common/img/area02/3-2_02.png",
+                                        "sp_image": "../../common/img/area02/3-2_02.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "25 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Fruit Picking",
+                                        "text": "Pick fruits from a field overlooking the Southern Alps. Enjoy seasonal produce and have a taste of local specialties.",
+                                        "pc_image": "../../common/img/area02/2-1f_01.png",
+                                        "sp_image": "../../common/img/area02/2-1f_01.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s02\"><span>Komagane</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "45 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Night Tour",
+                                        "text": "The #1 area for stargazing as recognised by the Ministry of the Environment in 2006 (Heisei year 18). Star Village Achi boasts the best skies in Japan.",
+                                        "pc_image": "../../common/img/area02/3-2_04.png",
+                                        "sp_image": "../../common/img/area02/3-2_04.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "10 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Yomeishu Komagane Factory",
+                                        "text": "A Yomeishu factory in the forests. A café, a shop and a delightful Yomeishu-making experience at your disposal.",
+                                        "pc_image": "../../common/img/area02/3-2_05.png",
+                                        "sp_image": "../../common/img/area02/3-2_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "60 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Shinsyu Satonokakoubou",
+                                        "text": "Nagano Ina chestnuts from a brand created by local farmers are used to ensure the confectionaries are of the best quality.",
+                                        "pc_image": "../../common/img/area02/3-2_06.png",
+                                        "sp_image": "../../common/img/area02/3-2_06.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_07.png",
+                                            "alt": "07",
+                                            "ride": "70 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Miyada Plateau",
+                                        "text": "Admire the 360° view from the lookout at 1650m altitude, where the stunning central mountain range is within sight. Also a charming camping spot.",
+                                        "pc_image": "../../common/img/area02/3-2_07.png",
+                                        "sp_image": "../../common/img/area02/3-2_07.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_08.png",
+                                            "alt": "08",
+                                            "ride": "50 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Senninzuka Park",
+                                        "text": "With the Alps in the background, enjoy camping, wooden golfing and water sports in Senninzuka Park, or simply take a break and relax.",
+                                        "pc_image": "../../common/img/area02/3-2_08.png",
+                                        "sp_image": "../../common/img/area02/3-2_08.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s_last3\"><span>Ina</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_09.png",
+                                            "alt": "09",
+                                            "ride": "20 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Buddha statue of Takato Mason",
+                                        "text": "During the Edo era, Takatō in Nagano was home to Japan’s most prominent stone masons. Takatō stone masons possessed the finest skills and were active across the country.",
+                                        "pc_image": "../../common/img/area02/3-2_09.png",
+                                        "sp_image": "../../common/img/area02/3-2_09.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_10.png",
+                                            "alt": "10",
+                                            "ride": "20 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Stir-fried Noodle / Romen",
+                                        "text": "Originated from Ina in 1955 (Shōwa year 30), stir-fried romen is still well-loved today. Thick romen noodles are first steamed, then accompanied with lamb, cabbage and fragrant garlic. Ina is the birthplace of Nagano-ken romen. Takatō romen is the prototype of “romen in spicy soy sauce”, where the sauce is seasoned with sautéed miso, spicy radish, onion and other aromats. There are also a number of shops selling handmade romen noodles.",
+                                        "pc_image": "../../common/img/area02/3-2_10.png",
+                                        "sp_image": "../../common/img/area02/3-2_10.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_11.png",
+                                            "alt": "11",
+                                            "ride": "180 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Takato Castle Park",
+                                        "text": "With 1500 cherry blossom trees, the park has long been hailed “Second to None” and is also shortlisted on the 100 best sights of cherry trees.",
+                                        "pc_image": "../../common/img/area02/3-2_11.png",
+                                        "sp_image": "../../common/img/area02/3-2_11.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "Chubu Centrair International Airport",
+                                        "text": "Return your rental car at the airport after arriving from your journey",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area02/n_4days.png",
+                "course": {
+                    "title": "4 Days 3 Nights",
+                    "description": "Be mesmerized by the majesty of the Japanese Alps and experience local cultures in the village. Enjoy an in-depth trip to Japan with authentic local delicacies!",
+                    "schudle": [
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "60 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am700.png",
+                                            "alt": "7:00AM"
+                                        },
+                                        "title": "Chubu Centrair International Airport",
+                                        "text": "Start your journey from the airport with your rental car",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><span>Ina</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "10 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Green Farm",
+                                        "text": "The official countdown to spring begins! A wide selection of vegetables, flowers and seasonal produces is displayed at the shop entrance.",
+                                        "pc_image": "../../common/img/area02/4-3_01.png",
+                                        "sp_image": "../../common/img/area02/4-3_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "20 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Galette",
+                                        "text": "Using Ina Valley flour and having another ingredient produced from the Valley – Nagano Inadani Galette meets both requirements. Devour the gastronomic essence of Ina Valley and experience the gifts of nature.",
+                                        "pc_image": "../../common/img/area02/4-3_02.png",
+                                        "sp_image": "../../common/img/area02/4-3_02.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "20 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Takato Cho",
+                                        "text": "In the vicinity of the Takatō JR bus stop lies a number of historical sites: shrines, temples, the former residences of the Ikegami and Majima families and more. Stone buddha statues by the Takatō masons are scattered in the area.",
+                                        "pc_image": "../../common/img/area02/4-3_03.png",
+                                        "sp_image": "../../common/img/area02/4-3_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "60 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Farm House Stay, Experience",
+                                        "text": "The farmhouse is a creation of the mums and dads in Ina, who endeavour to deliver the most authentic farmhouse experience. It’s not available in winter, but the abundance of crops in other seasons make up for it.",
+                                        "pc_image": "../../common/img/area02/4-3_04.png",
+                                        "sp_image": "../../common/img/area02/4-3_04.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s02\"><span>Komagane</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "30 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Central Apls-Senjojiki Cirque, Komagatake Ropeway",
+                                        "text": "Alps’ Senjojiki Cirque, the Komagatake Ropeway is the ride with the largest elevation in Japan. Enter a sea of clouds in only 7.5 minutes. Ranked number 10 on popular hiking lists in Japan.",
+                                        "pc_image": "../../common/img/area02/4-3_05.png",
+                                        "sp_image": "../../common/img/area02/4-3_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "15 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Komagane Sauce Katsudon",
+                                        "text": "Already on offer in Komagane back in the early years of the Shōwa era. Known for placing a weighty piece of pork cutlet on shredded cabbage.",
+                                        "pc_image": "../../common/img/area02/4-3_06.png",
+                                        "sp_image": "../../common/img/area02/4-3_06.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_07.png",
+                                            "alt": "07",
+                                            "ride": "10 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Museum of History and Folklore of Iijima Machi, Jinya",
+                                        "text": "Buildings damaged in the Meiji era are restored based on excavation investigations and historic records. Relax beside an antique furnace, or even dress up as officials in the ancient times. Turn back the clocks and revisit the past!",
+                                        "pc_image": "../../common/img/area02/4-3_07.png",
+                                        "sp_image": "../../common/img/area02/4-3_07.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_08.png",
+                                            "alt": "08",
+                                            "ride": "40 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Yugonomori Glamping and Restaurant",
+                                        "text": "A restaurant in a serene forest. Deluxe tent accommodation available.",
+                                        "pc_image": "../../common/img/area02/4-3_08.png",
+                                        "sp_image": "../../common/img/area02/4-3_08.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_09.png",
+                                            "alt": "09",
+                                            "ride": "40 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Jinbagatayama",
+                                        "text": "At 1445m altitude. Reachable by car and offers a full view of the Central and Southern Alps. Admire the magnificent views of the sea of clouds, sunset, the starlit skies and daybreak at the “campground of the heavens”.",
+                                        "pc_image": "../../common/img/area02/4-3_09.png",
+                                        "sp_image": "../../common/img/area02/4-3_09.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_10.png",
+                                            "alt": "10",
+                                            "ride": "40 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Komagane Sauce Katsudon",
+                                        "text": "Already on offer in Komagane back in the early years of the Shōwa era. Known for placing a weighty piece of pork cutlet on shredded cabbage.",
+                                        "pc_image": "../../common/img/area02/4-3_10.png",
+                                        "sp_image": "../../common/img/area02/4-3_10.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s_last5\"><span>Iida</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_11.png",
+                                            "alt": "11",
+                                            "ride": "40 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Nakano Cho",
+                                        "text": "The fire in 1947 (Shōwa year 22) did not cause extensive damage to the area, explaining the fairly large amount of historical buildings preserved.",
+                                        "pc_image": "../../common/img/area02/4-3_11.png",
+                                        "sp_image": "../../common/img/area02/4-3_11.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_12.png",
+                                            "alt": "12",
+                                            "ride": "90 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Night Tour",
+                                        "text": "The #1 area for stargazing as recognised by the Ministry of the Environment in 2006 (Heisei year 18). Star Village Achi boasts the best skies in Japan.",
+                                        "pc_image": "../../common/img/area02/4-3_12.png",
+                                        "sp_image": "../../common/img/area02/4-3_12.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_13.png",
+                                            "alt": "13",
+                                            "ride": "60 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Shimoguri",
+                                        "text": "Farmland and farmers scatter across Shimoguri in 800m to 1100m altitude. The breathtaking scenery warranted it the nickname “the Austria of Japan”.",
+                                        "pc_image": "../../common/img/area02/4-3_13.png",
+                                        "sp_image": "../../common/img/area02/4-3_13.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_14.png",
+                                            "alt": "14",
+                                            "ride": "30 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Fruit Picking",
+                                        "text": "Pick fruits from a field overlooking the Southern Alps. Enjoy seasonal produce and have a taste of local specialties.",
+                                        "pc_image": "../../common/img/area02/4-3_14.png",
+                                        "sp_image": "../../common/img/area02/4-3_14.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_15.png",
+                                            "alt": "15",
+                                            "ride": "120 min."
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "HIRANOYA",
+                                        "text": "A café to sit back and let time slowly slip away. Trendy and tasty food in secluded ambiance – the ideal space for a hideout.",
+                                        "pc_image": "../../common/img/area02/2-1f_02.png",
+                                        "sp_image": "../../common/img/area02/2-1f_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "Chubu Centrair International Airport",
+                                        "text": "Return your rental car at the airport after arriving from your journey",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

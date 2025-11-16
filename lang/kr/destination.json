@@ -1,0 +1,28 @@
+{
+    "title": "다른 영역을 봐",
+    "small_title": "DESTINATIONS",
+    "top": {
+       "tokai": {
+          "link": "../toukai/index.html",
+          "name": "이누 야마・아이치 / 기후・세키・구조・게로",
+          "img": "img/shisetsu_pop_03.jpg"
+       },
+       "chudo": {
+          "link": "../chuodo/index.html",
+          "name": "히가시 미노 (타지 미・ 에나・나카츠가와)",
+          "img": "img/shisetsu_pop_03.png"
+       }
+    },
+    "bottom": {
+       "sanen": {
+          "link": "../sanen/index.html",
+          "name": "아이치·미카와/시즈오카·하마마츠",
+          "img": "img/taiken_pop_06@2x.png"
+       },
+       "nanshinn": {
+          "link": "../nanshinn/index.html",
+          "name": "나가노현 ·이나다니",
+          "img": "img/taiken_pop_03@2x.png"
+       }
+    }
+ }

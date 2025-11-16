@@ -1,0 +1,1949 @@
+{
+    "area01_02": {
+        "area": "<span>체험 내용</span><img src=\"../../common/img/area02/area02_title02.png\" width=\"\" height=\"\" alt=\"\" class=\"\">",
+        "tab": {
+            "tab_fukei": "절경 즐기기",
+            "tab_gurume": "음식",
+            "tab_shisetsu": "시설 탐방",
+            "tab_taiken": "체험하기"
+        },
+        "general": {
+            "recommand": "추천 시즌",
+            "course": "추천 숙박일수",
+            "detail": "상세 정보 확인하기",
+            "btn_pop": "../../common/img/area02/btn_more2.png"
+        },
+        "fukei": {
+            "section": "section-fukei",
+            "title": "알프스 산맥, 일본에서 가장 아름다운 밤하늘, 인적 드문 작은 마을, 모든 것이 난신의 아름다운 풍경입니다.",
+            "pc_img": "../../common/img/area02/hukei.png",
+            "sp_img": "../../common/img/area02/hukei.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_01.png",
+                        "text01": "시모구리노사토",
+                        "text02": "시모구리노사토는 고도 800~1100m로 경지와 민가가 점재하는 '일본의 티롤'이라고 표현 할 정도로 절경지입니다.",
+                        "id": "hukei01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>시모구리노사토",
+                            "add": "〒399-1403 나가노현 이다시 카미무라시모구리",
+                            "tel": "",
+                            "content": "시모구리노사토는 고도 800~1100m로 경지와 민가가 점재하는 '일본의 티롤'이라고 표현 할 정도로절경지입니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "1박2일",
+                            "3박4일"
+                        ],
+                        "site": "http://www.shimoguri.com/",
+                        "img": "../../common/img/area02/hukei_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_02.png",
+                        "text01": "분구이토게(이나시 하세）",
+                        "text02": "힐링 스팟 '분구이토게' 거대 단층인 중앙구조선상에 위치하는 이 산마루는 대자연안에서 유유자적 보낼 수 있는 인기명소입니다.",
+                        "id": "hukei02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>분구이토게(이나시 하세）",
+                            "add": "〒396-0405 나가노현 이나시 하세이치노세",
+                            "tel": "",
+                            "content": "힐링 스팟 '분구이토게' 거대 단층인 중앙구조선상에 위치하는 이 산마루는 대자연안에서 유유자적 보낼 수있는 인기 명소입니다."
+                        },
+                        "season": [
+                            "여름",
+                            "가을"
+                        ],
+                        "course": [
+                            "1박2일"
+                        ],
+                        "site": "https://bungui.fineup.net/",
+                        "img": "../../common/img/area02/hukei_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_03.png",
+                        "text01": "중앙 알프스 센조지키카르/고마가다케 로프웨이",
+                        "text02": "해발 2,612m 중앙 알프스 센죠지키까지 이어지는 일본에서 가장 고도차이가 많이나는 고마가다케 로프웨이. 소요시간 약7분 30초만에 구름위의 새로운 세상으로 갈 수 있습니다. 등산과 하이킹 인기 스팟 랭킹 전국 TOP10!",
+                        "id": "hukei03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>중앙 알프스 센조지키카르/고마가다케 로프웨이",
+                            "add": "〒399-4117　나가노현 고마가네시 아카호 759-489",
+                            "tel": "",
+                            "content": "해발 2,612m 중앙 알프스 센죠지키까지 이어지는 일본에서 가장 고도차이가 많이나는 고마가다케로프웨이. 소요시간 약 7분 30초만에 구름위의 새로운 세상으로 갈 수 있습니다. 등산과 하이킹 인기 스팟 랭킹 전국 TOP10!"
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "1박2일",
+                            "3박4일"
+                        ],
+                        "site": "http://www.kankou-komagane.com/ko/",
+                        "img": "../../common/img/area02/hukei_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_04.png",
+                        "text01": "후루사토노오카",
+                        "text02": "덴류강과 고마가네시 거리, 그리고 그 뒤에 있는 중앙 알프스 산들이 한눈에 보입니다. 신슈의 선셋 포인트이기도 합니다.",
+                        "id": "hukei04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>후루사토노오카",
+                            "add": "〒399-4321 나가노현 고마가네시",
+                            "tel": "",
+                            "content": "덴류강과 고마가네시 거리, 그리고 그 뒤에 있는 중앙 알프스 산들이 한눈에 보입니다. 신슈의 선셋포인트이기도 합니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "1박2일"
+                        ],
+                        "site": "https://www.nagano-tabi.net/modules/enjoy/enjoy_10020001.html",
+                        "img": "../../common/img/area02/hukei_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_05.png",
+                        "text01": "미야다 고원",
+                        "text02": "해발 1,650m, 360도로 한없이 넓게 펼쳐진 대자연과 전망대에서 보이는 조망, 중앙 알프스의 절경이 매력적인캠프장입니다.",
+                        "id": "hukei05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>미야다 고원",
+                            "add": "〒399-4301 나가노현 카미이나군 미야다무라 미야다 고원",
+                            "tel": "",
+                            "content": "해발 1,650m, 360도로 한없이 넓게 펼쳐진 대자연과 전망대에서 보이는 조망, 중앙 알프스의 절경이매력적인 캠프장입니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "2박3일"
+                        ],
+                        "site": "http://kankou.vill.miyada.nagano.jp/miruasobu/%E5%AE%AE%E7%94%B0%E9%AB%98%E5%8E%9F%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%97%E5%A0%B4/",
+                        "img": "../../common/img/area02/hukei_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_06.png",
+                        "text01": "센닌즈카 공원",
+                        "text02": "센닌즈카 공원은 중앙 알프스를 배경으로 꽃놀이, 캠핑, 맬릿 골프, 수상 스포츠를 즐길 수 있습니다. 현지의 쉼터역할을 하는 공원입니다.",
+                        "id": "hukei06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>센닌즈카 공원",
+                            "add": "〒399-3705 나가노현 카미이나군 이지마마치 나나쿠보 3017-108",
+                            "tel": "",
+                            "content": "센닌즈카 공원은 중앙 알프스를 배경으로 꽃놀이, 캠핑, 맬릿 골프, 수상 스포츠를 즐길 수 있습니다.현지의 쉼터 역할을 하는 공원입니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "2박3일"
+                        ],
+                        "site": "http://www.inadanikankou.jp/area/iijima/%E5%8D%83%E4%BA%BA%E5%A1%9A%E5%85%AC%E5%9C%92",
+                        "img": "../../common/img/area02/hukei_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_07.png",
+                        "text01": "진바가타산",
+                        "text02": "해발 1,445m. 차로 갈 수 있는 중앙/남 알프스, 이나다니를 한눈에 볼 수 있는 절경은 '천공 캠프장'이라고불리고 있습니다. 운해, 노을, 별, 일출도 즐길 수 있습니다.",
+                        "id": "hukei07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>진바가타산",
+                            "add": "",
+                            "tel": "",
+                            "content": "해발 1,445m. 차로 갈 수 있는 중앙/남 알프스, 이나다니를 한눈에 볼 수 있는 절경은 '천공캠프장'이라고 불리고 있습니다. 운해, 노을, 별, 일출도 즐길 수 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "3박4일"
+                        ],
+                        "site": "https://www.nagano-tabi.net/modules/enjoy/enjoy_47068001.html",
+                        "img": "../../common/img/area02/hukei_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_08.png",
+                        "text01": "단풍 호수",
+                        "text02": "미노와 댐 주변에는 약 만 그루의 단풍나무가 심어져 있어 단풍 시즌이면 이곳은 매우 매혹적인 관광 명소로 변신합니다. 특히 단풍 터널이라고 불리는 스에히로 광장 부근에서 밤에 열리는 조명 이벤트는 매우 환상적인 경관을 선사합니다.",
+                        "id": "hukei08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "단풍 호수",
+                            "add": "가미이나군 미노와마치 히가시미노와 2071번지 18",
+                            "tel": "",
+                            "content": "미노와 댐 주변에는 약 만 그루의 단풍나무가 심어져 있어 단풍 시즌이면 이곳은 매우 매혹적인 관광 명소로 변신합니다. 특히 단풍 터널이라고 불리는 스에히로 광장 부근에서 밤에 열리는 조명 이벤트는 매우 환상적인 경관을 선사합니다."
+                        },
+                        "season": [
+                            "가을"
+                        ],
+                        "course": [],
+                        "site": "https://www.minowa-town.jp/%e3%82%82%e3%81%bf%e3%81%98%e6%b9%96/",
+                        "img": "../../common/img/area02/hukei_pop_08.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_09.png",
+                        "text01": "붉은 메밀의 마을",
+                        "text02": "메밀꽃은 보통 흰색이지만 이곳에서는 분홍색의 메밀꽃을 감상할 수 있습니다. 매년 가을철이면 면적 4.2헥타르의 드넓은 들판이 분홍색으로 아름답게 물들어 있습니다!",
+                        "id": "hukei09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "붉은 메밀의 마을",
+                            "add": "가미이나군 미노와마치 나카미노와 5715번지 1",
+                            "tel": "",
+                            "content": "메밀꽃은 보통 흰색이지만 이곳에서는 분홍색의 메밀꽃을 감상할 수 있습니다. 매년 가을철이면 면적 4.2헥타르의 드넓은 들판이 분홍색으로 아름답게 물들어 있습니다!"
+                        },
+                        "season": [
+                            "가을"
+                        ],
+                        "course": [],
+                        "site": "http://furutanosato.starfree.jp/index.html",
+                        "img": "../../common/img/area02/hukei_pop_09.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_hukei_10.png",
+                        "text01": " 마츠오 협곡(반딧불이)",
+                        "text02": "마츠오 협곡의 겐지 보타루 반딧불이는 일본 최고라고 할 수 있으며, 매년 6월 중순이면 마을에서 「반딧불이 축제」가 열립니다. 밤하늘을 날아다니는 반딧불이의 매우 환상적인 모습은 여행객들에게 깊은 감동을 선사합니다. ",
+                        "id": "hukei10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": " 마츠오 협곡(반딧불이)",
+                            "add": "가미이나군 다쓰노마치 가미히라이데 1006-1",
+                            "tel": "",
+                            "content": "마츠오 협곡의 겐지 보타루 반딧불이는 일본 최고라고 할 수 있으며, 매년 6월 중순이면 마을에서 「반딧불이 축제」가 열립니다. 밤하늘을 날아다니는 반딧불이의 매우 환상적인 모습은 여행객들에게 깊은 감동을 선사합니다. "
+                        },
+                        "season": [
+                            "겨울"
+                        ],
+                        "course": [],
+                        "site": "http://kankou.town.tatsuno.nagano.jp/firefly.html",
+                        "img": "../../common/img/area02/hukei_pop_10.jpg"
+                    }
+                }
+            ]
+        },
+        "gurume": {
+            "section": "section-gurume",
+            "title": "산과 물이 만들어낸 미식 문화, 서민요리부터 양과자까지, 아무도 몰랐던 지역주민의 음식에 대한 애착이 여기에 있습니다.",
+            "pc_img": "../../common/img/area02/gurume.png",
+            "sp_img": "../../common/img/area02/gurume_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_01.png",
+                        "text01": "히라노야",
+                        "text02": "시골에서만 즐길 수 있는 편안한 시간이 흐르는 카페. 세련되고 맛있는 나만 아는 맛집 같은 공간에서 사치스러운 기분을느낄 수 있습니다. 힐링 공간에서 잠깐의 휴식을 즐기세요.",
+                        "id": "gurume01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>히라노야",
+                            "add": "〒395-0043 나가노현 이다시 도리마치 1-12",
+                            "tel": "",
+                            "content": "시골에서만 즐길 수 있는 편안한 시간이 흐르는 카페. 세련되고 맛있는 나만 아는 맛집 같은 공간에서사치스러운 기분을 느낄 수 있습니다. 힐링 공간에서 잠깐의 휴식을 즐기세요."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "1박2일",
+                            "2박3일"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/gurume_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_02.png",
+                        "text01": "로멘/신슈소바",
+                        "text02": "로멘은 쇼와 30년 즈음 이나시에서 탄생하여 지금도 시민에게 사랑 받고있는 소울푸드. 두꺼운 중화면을 쪄서 양고기와양배추를 넣고 마늘향을 내며 완성시킵니다. 신슈소바 발상지로 알려져 있는 '이나시'. 그 중에서도 '다카토 소바'는 '매운 간장 소바'라고불리는 것이 원형으로, 볶은된장, 매운 양념을 한 무, 파로 조미 된 간장이 특징입니다. 이외에도 수제소바 식당이 많이 있습니다.",
+                        "id": "gurume02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>로멘/신슈소바",
+                            "add": "",
+                            "tel": "",
+                            "content": "로멘은 쇼와 30년 즈음 이나시에서 탄생하여 지금도 시민에게 사랑 받고있는 소울푸드. 두꺼운 중화면을쪄서 양고기와 양배추를 넣고 마늘향을 내며 완성시킵니다. 신슈소바 발상지로 알려져 있는 '이나시'. 그 중에서도 '다카토 소바'는'매운 간장 소바'라고 불리는 것이 원형으로, 볶은된장, 매운 양념을 한 무, 파로 조미 된 간장이 특징입니다. 이외에도 수제소바식당이 많이 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "1박2일",
+                            "2박3일"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/gurume_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_03.png",
+                        "text01": "갈레트(음식)",
+                        "text02": "이나다니산 메밀가루를 사용 할 것' '메밀가루 이외의 이나다니산의 식재료를 한가지 이상 사용 할 것' 이 두가지 조건을만족하는 것이 '신슈 이나다니 갈레트'입니다. 이나다니의 '맛'이 담겨있는 갈레트를 먹고 이나다니의 풍부한 자연을 체감해 보세요.",
+                        "id": "gurume03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>갈레트(음식)",
+                            "add": "",
+                            "tel": "",
+                            "content": "이나다니산 메밀가루를 사용 할 것' '메밀가루 이외의 이나다니산의 식재료를 한가지 이상 사용 할 것' 이두가지 조건을 만족하는 것이 '신슈 이나다니 갈레트'입니다. 이나다니의 '맛'이 담겨있는 갈레트를 먹고 이나다니의 풍부한 자연을체감해 보세요."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "3박4일"
+                        ],
+                        "site": "https://www.facebook.com/inadanigalette/",
+                        "img": "../../common/img/area02/gurume_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_04.png",
+                        "text01": "고마가네 팜스 스즈란 소프트 아이스크림",
+                        "text02": "스즈란 우유를 100% 사용한 진한 맛의 소프트 아이스크림은 현지에서도 대인기! 1일 1,000개 이상 판매되고있습니다.",
+                        "id": "gurume04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>고마가네 팜스 스즈란 소프트 아이스크림",
+                            "add": "〒399-4117 나가노현 고마가네시 아카호 키타와리잇쿠 759−446",
+                            "tel": "",
+                            "content": "스즈란 우유를 100% 사용한 진한 맛의 소프트 아이스크림은 현지에서도 대인기! 1일 1,000개 이상판매되고 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "1박2일"
+                        ],
+                        "site": "http://www.suzuran-h.co.jp/",
+                        "img": "../../common/img/area02/gurume_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_05.png",
+                        "text01": "고마가네 소스 카츠동",
+                        "text02": "예부터 고마가네시내에서 제공 되고 있으며, 길게 썬 양배추 위에 올린 큰 커틀릿이 특징입니다.",
+                        "id": "gurume05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>고마가네 소스 카츠동",
+                            "add": "",
+                            "tel": "",
+                            "content": "예부터 고마가네시내에서 제공 되고 있으며, 길게 썬 양배추 위에 올린 큰 커틀릿이 특징입니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "1박2일",
+                            "3박4일"
+                        ],
+                        "site": "http://www.kankou-komagane.com/pdf/2016sauceKatsuGuide.pdf",
+                        "img": "../../common/img/area02/gurume_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_gurume_06.png",
+                        "text01": "신슈 사토노카코보",
+                        "text02": "현지 농가의 모두와 함께 만드는 밤 브랜드 '신슈이나밤'을 사용하여 좋은 소재를 활용한 과자를 전합니다.",
+                        "id": "gurume06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>신슈 사토노카코보",
+                            "add": "〒399-3705 나가노현 카미이나군 이지마마치 나나쿠보 2513-2",
+                            "tel": "",
+                            "content": "현지 농가의 모두와 함께 만드는 밤 브랜드 '신슈이나밤'을 사용하여 좋은 소재를 활용한 과자를 전합니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "2박3일"
+                        ],
+                        "site": "https://shinsyusatonokakoubou.co.jp/",
+                        "img": "../../common/img/area02/gurume_pop_06.png"
+                    }
+                }
+            ]
+        },
+        "shisetsu": {
+            "section": "section-shisetsu",
+            "title": "유명 온천을 즐기며 도시의 소음에서 해방되어 보고, 석불 앞에서 마음의 고요를 느끼고, 여러 시설이 가지는 독특한 의의를 찾으러 가보세요.",
+            "pc_img": "../../common/img/area02/shisetsu.png",
+            "sp_img": "../../common/img/area02/shisetsu.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_01.png",
+                        "text01": "나카노쵸",
+                        "text02": "1947년에 있었던 화재의 피해가 적었던 지역이기 때문에 역사적인 건물이 많이 남아 있습니다.",
+                        "id": "shisetsu01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>나카노쵸",
+                            "add": "〒395-0021 나가노현 이다시 나카노쵸",
+                            "tel": "",
+                            "content": "1947년에 있었던 화재의 피해가 적었던 지역이기 때문에 역사적인 건물이 많이 남아 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "2박3일",
+                            "3박4일"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/shisetsu_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_02.png",
+                        "text01": " 가야부키 민가",
+                        "text02": "산으로 둘러싸인 대자연 속에 자리잡은 높이 13미터, 폭 43미터의 가야부키 민가는 일본 최고의 초가집입니다. 숙박 서비스 이외에 버섯, 산나물 등의 지역 식재료를 사용한 연회요리(예약 필수)도 맛볼 수 있으며, 지역 장인이 직접 만든 소바도 놓치지 마세요!",
+                        "id": "shisetsu02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": " 가야부키 민가",
+                            "add": "가미이나군 다쓰노마치 오아자 요코카와 2766",
+                            "tel": "",
+                            "content": "산으로 둘러싸인 대자연 속에 자리잡은 높이 13미터, 폭 43미터의 가야부키 민가는 일본 최고의 초가집입니다. 숙박 서비스 이외에 버섯, 산나물 등의 지역 식재료를 사용한 연회요리(예약 필수)도 맛볼 수 있으며, 지역 장인이 직접 만든 소바도 놓치지 마세요!"
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [],
+                        "site": "https://kayabukinoyakata.jp/",
+                        "img": "../../common/img/area02/shisetsu_pop_02.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_03.png",
+                        "text01": "다카토성지 공원",
+                        "text02": "원내에는 약 1,500그루의 벚꽃나무가 있으며 옛날부터 '천하제일의 벚꽃'이라고 불리며 전국적으로 유명하여 '벚꽃명소100선'에도 뽑혔습니다.",
+                        "id": "shisetsu03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>다카토성지 공원",
+                            "add": "〒396-0213 나가노현 이나시 다카토마치 히가시다카토",
+                            "tel": "",
+                            "content": "원내에는 약 1,500그루의 벚꽃나무가 있으며 옛날부터 '천하제일의 벚꽃'이라고 불리며 전국적으로유명하여 '벚꽃명소 100선'에도 뽑혔습니다."
+                        },
+                        "season": [
+                            "봄"
+                        ],
+                        "course": [
+                            "2박3일"
+                        ],
+                        "site": "http://www.inacity.jp/shisetsu/koenshisetsu/takatojoshikoen.html",
+                        "img": "../../common/img/area02/shisetsu_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_04.png",
+                        "text01": "다카토 거리",
+                        "text02": "JR버스의 다카토역에서 가까우며 주변에는 신사불각, 큐이케가미케주택, 큐마지마케주택같은 역사적 건축물 외에도 다카토석공의 석불등이 있습니다.",
+                        "id": "shisetsu04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>다카토 거리",
+                            "add": "",
+                            "tel": "",
+                            "content": "JR버스의 다카토역에서 가까우며 주변에는 신사불각, 큐이케가미케주택, 큐마지마케주택같은 역사적 건축물외에도 다카토 석공의 석불등이 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "2박3일"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area02/shisetsu_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_05.png",
+                        "text01": "다카토 석공의 석불",
+                        "text02": "에도시대, 신슈다카토는 석공의 마을로 전국적으로 유명하며 기술이 뛰어난 '다카토 석공'은 전국에서 활약. 다카토지구에서는 구석구석에서 석불과 석상, 경신탑 등을 볼 수 있으며 사원내에서도 불상을 참배할 수 있습니다.",
+                        "id": "shisetsu05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>다카토 석공의 석불",
+                            "add": "",
+                            "tel": "",
+                            "content": "에도시대, 신슈다카토는 석공의 마을로 전국적으로 유명하며 기술이 뛰어난 '다카토 석공'은 전국에서 활약.다카토 지구에서는 구석구석에서 석불과 석상, 경신탑 등을 볼 수 있으며 사원내에서도 불상을 참배할 수 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "2박3일",
+                            "3박4일"
+                        ],
+                        "site": "https://www.inacity.jp/kurashi/shogaigakushu_bunka/bunka/takatoishiku.html",
+                        "img": "../../common/img/area02/shisetsu_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_06.png",
+                        "text01": "그린 팜(산지직매)",
+                        "text02": "본격적인 봄을 맞아 채소와 꽃의 모종, 제철 산채 등 많은 종류가 가게에 진열되어 있습니다.",
+                        "id": "shisetsu06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>그린 팜(산지직매)",
+                            "add": "〒396-0027 나가노현 이나시 마스미가오카 351-7",
+                            "tel": "",
+                            "content": "본격적인 봄을 맞아 채소와 꽃의 모종, 제철 산채 등 많은 종류가 가게에 진열되어 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [],
+                        "site": "https://green-farm.asia/",
+                        "img": "../../common/img/area02/shisetsu_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_07.png",
+                        "text01": "고젠지 (천태종 별격본산)",
+                        "text02": "나가노현 아래 굴지의 대신사. 하야타로 전설과 히카리코게의 절입니다.",
+                        "id": "shisetsu07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>고젠지 (천태종 별격본산)",
+                            "add": "〒399-4117 나가노현 고마가네시 아카호 29",
+                            "tel": "",
+                            "content": "나가노현 아래 굴지의 대신사. 하야타로 전설과 히카리코게의 절입니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [],
+                        "site": "http://www.kozenji.or.jp/",
+                        "img": "../../common/img/area02/shisetsu_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_08.png",
+                        "text01": "요메이슈(양명주) 고마가네 공장",
+                        "text02": "산림안에 있는 양명주 공장. 카페와 가게들도 있습니다. 양명주 만들기 체험을 즐길 수 있습니다.",
+                        "id": "shisetsu08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>요메이슈(양명주) 고마가네 공장",
+                            "add": "〒399-4117 나가노현 고마가네시 아카호 16410",
+                            "tel": "",
+                            "content": "산림안에 있는 양명주 공장. 카페와 가게들도 있습니다. 양명주 만들기 체험을 즐길 수 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "2박3일"
+                        ],
+                        "site": "https://www.yomeishu.co.jp/komagane/",
+                        "img": "../../common/img/area02/shisetsu_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_09.png",
+                        "text01": "유고노모리 글램핑&레스토랑",
+                        "text02": "조용한 숲 안의 레스토랑. 글램핑에 숙박도 가능합니다.",
+                        "id": "shisetsu09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>유고노모리 글램핑&amp;레스토랑",
+                            "add": "〒399-4117 나가노현 고마가네시 아카호 16613-3",
+                            "tel": "",
+                            "content": "조용한 숲 안의 레스토랑. 글램핑에 숙박도 가능합니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "3박4일"
+                        ],
+                        "site": "https://yougocafecampglamping.jimdo.com/",
+                        "img": "../../common/img/area02/shisetsu_pop_09.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_10.png",
+                        "text01": "FIRESIDE",
+                        "text02": "장작 난로 전문점 쇼룸 겸 직영 샵. 장작불이 있는 생활을 좀 더 즐길 수 있는 상품을 준비하고 있습니다.",
+                        "id": "shisetsu10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>FIRESIDE",
+                            "add": "〒399-4117 나가노현 고마가네시 아카호 497-871",
+                            "tel": "",
+                            "content": "장작 난로 전문점 쇼룸 겸 직영 샵. 장작불이 있는 생활을 좀 더 즐길 수 있는 상품을 준비하고있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [],
+                        "site": "https://www.firesidestove.com/aboutus/aboutus_e.html",
+                        "img": "../../common/img/area02/shisetsu_pop_10.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_11.png",
+                        "text01": "혼보 주조 신슈 MARS 증류소",
+                        "text02": "나가노현 중앙 알프스 고마가다케산록, 해발 798m의 아름다운 푸른숲에 둘러싸여 있습니다.",
+                        "id": "shisetsu11"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>혼보 주조 신슈 MARS 증류소",
+                            "add": "〒399-4301 나가노현 카미이나군 미야다무라 4752-31",
+                            "tel": "",
+                            "content": "나가노현 중앙 알프스 고마가다케산록, 해발 798m의 아름다운 푸른숲에 둘러싸여 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [],
+                        "site": "https://www.hombo.co.jp/company/kura/shinshu.html",
+                        "img": "../../common/img/area02/shisetsu_pop_11.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_12.png",
+                        "text01": "이지마쵸 역사 민속자료관/이지마진야",
+                        "text02": "메이지시대 중반에 해체된 건물을 발굴조사와 고문서에 기반하여 복원. 진짜 화로 앞에 편히 앉아 관리직 코스프레로 옛날로타임슬립 해보는건 어떨까요.",
+                        "id": "shisetsu12"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>이지마쵸 역사 민속자료관/이지마진야",
+                            "add": "〒399-3702 나가노현 카미이나군 이지마마치 이지마 2309-1",
+                            "tel": "",
+                            "content": "메이지시대 중반에 해체된 건물을 발굴조사와 고문서에 기반하여 복원. 진짜 화로 앞에 편히 앉아 관리직코스프레로 옛날로 타임슬립 해보는건 어떨까요."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "3박4일"
+                        ],
+                        "site": "https://www.nagano-museum.com/info/detail.php?fno=151",
+                        "img": "../../common/img/area02/shisetsu_pop_12.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/seshi-13-thumb.png",
+                        "text01": "다코타 SHINWA 언덕 장미 정원",
+                        "text02": "약 10000㎡의 면적에 270종 3000그루 이상의 장미가 레드, 옐로우, 화이트, 핑크 등 다양한 색상으로 심어져 있어 다양한 장미 품종부터 조경 장미까지 사계절 내내 아름다운 꽃을 감상할 수 있습니다. 공원의 언덕에서는 도심 경관 뿐 아니라 일본 알프스까지 바라볼 수 있습니다.",
+                        "id": "shisetsu13"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "다코타 SHINWA 언덕 장미 정원",
+                            "add": "나가노현 이나시 다카토마치 히가시타카토 396-0213 ",
+                            "tel": "",
+                            "content": "약 10000㎡의 면적에 270종 3000그루 이상의 장미가 레드, 옐로우, 화이트, 핑크 등 다양한 색상으로 심어져 있어 다양한 장미 품종부터 조경 장미까지 사계절 내내 아름다운 꽃을 감상할 수 있습니다. 공원의 언덕에서는 도심 경관 뿐 아니라 일본 알프스까지 바라볼 수 있습니다."
+                        },
+                        "season": [
+                            "여름",
+                            "가을"
+                        ],
+                        "course": [],
+                        "site": "",
+                        "img": "../../common/img/area02/seshi-13.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_shisetsu_14.png",
+                        "text01": "신슈 오시바 고원",
+                        "text02": "총 면적 약 100헥타르에 달하는 광활한 고원에 온천, 숙박시설, 카페, 농산물 직판장, 다양한 스포츠 시설, 삼림욕장, 캠핑장 등의 레저 시설이 완벽하게 갖추어져 있습니다. 대자연 속에서 하루 동안 마음껏 힐링해 보세요!",
+                        "id": "shisetsu14"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "신슈 오시바 고원",
+                            "add": "가미이나군 미나미미노와무라 2358-5",
+                            "tel": "",
+                            "content": "총 면적 약 100헥타르에 달하는 광활한 고원에 온천, 숙박시설, 카페, 농산물 직판장, 다양한 스포츠 시설, 삼림욕장, 캠핑장 등의 레저 시설이 완벽하게 갖추어져 있습니다. 대자연 속에서 하루 동안 마음껏 힐링해 보세요!"
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [],
+                        "site": "https://oshiba-michinoeki.net/",
+                        "img": "../../common/img/area02/shisetsu_pop_14.jpg"
+                    }
+                }
+            ]
+        },
+        "taiken": {
+            "section": "section-taiken",
+            "title": "농가와 함께 하는 제철 과일 수확이나, 산 정상에서 하는 캠핑 등, 시골에서 밖에 할 수 없는 특별한 체험을 놓치지 마세요.",
+            "pc_img": "../../common/img/area02/taiken.png",
+            "sp_img": "../../common/img/area02/taiken_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_01.png",
+                        "text01": "과일 따기",
+                        "text02": "남 알프스를 조망 할 수 있는 농원에서 과일 따기 체험. 제철과일따기 & 원조를 맛보실 수 있습니다.",
+                        "id": "taiken01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>과일 따기",
+                            "add": "〒399-3304 나가노현 시모이나군 마츠카와마치 오지마 2065-1",
+                            "tel": "",
+                            "content": "남 알프스를 조망 할 수 있는 농원에서 과일 따기 체험. 제철과일따기 & 원조를 맛보실 수 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을"
+                        ],
+                        "course": [
+                            "1박2일",
+                            "3박4일"
+                        ],
+                        "site": "http://www.matsukan.net/",
+                        "img": "../../common/img/area02/taiken_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_02.png",
+                        "text01": "히루가미 온천",
+                        "text02": "아름다운 피부를 위한 욕탕이라고 부를 정도로 양질의 온천수를 자랑합니다.",
+                        "id": "taiken02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>히루가미 온천",
+                            "add": "나가노현 시모이나군 아치무라치사토 338-25",
+                            "tel": "",
+                            "content": "아름다운 피부를 위한 욕탕이라고 부를 정도로 양질의 온천수를 자랑합니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "1박2일"
+                        ],
+                        "site": "http://hirugamionsen.jp/ko/",
+                        "img": "../../common/img/area02/taiken_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_03.png",
+                        "text01": "나이트 투어",
+                        "text02": "환경청에 의해 '별이 가장 빛나보이는 장소' 1위 (2006년)에 인정 된 일본 최고의 별하늘 마을 '아치 촌'",
+                        "id": "taiken03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>나이트 투어",
+                            "add": "〒395-0304 나가노현 시모이나군 아치무라치사토 3731-4",
+                            "tel": "",
+                            "content": "환경청에 의해 '별이 가장 빛나보이는 장소' 1위 (2006년)에 인정 된 일본 최고의 별하늘 마을'아치 촌'"
+                        },
+                        "season": [
+                            "여름",
+                            "가을"
+                        ],
+                        "course": [
+                            "1박2일",
+                            "2박3일",
+                            "3박4일"
+                        ],
+                        "site": "http://sva.jp/",
+                        "img": "../../common/img/area02/taiken_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_04.png",
+                        "text01": "이지마쵸 요다기리 공원(캠핑장)",
+                        "text02": "캠핑장 외에도 테니스코트와 풀 등의 시설도 충실 하며 년간 다양한 이벤트도 개최하고 있습니다. 공원내에 샘솟는 자연수'코스모노미즈'는 신슈의 명수비수 15선에 뽑히며 이용자들에게도 친숙합니다.",
+                        "id": "taiken04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>이지마쵸 요다기리 공원(캠핑장)",
+                            "add": "나가노현 카미이나군 이지마마치 이지마요타기리",
+                            "tel": "",
+                            "content": "캠핑장 외에도 테니스코트와 풀 등의 시설도 충실 하며 년간 다양한 이벤트도 개최하고 있습니다. 공원내에샘솟는 자연수 '코스모노미즈'는 신슈의 명수비수 15선에 뽑히며 이용자들에게도 친숙합니다."
+                        },
+                        "season": [
+                            "여름",
+                            "가을"
+                        ],
+                        "course": [],
+                        "site": "https://www.nagano-tabi.net/modules/enjoy/enjoy_45068002.html",
+                        "img": "../../common/img/area02/taiken_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_05.png",
+                        "text01": "이나시 치요다 호(캠핑장）",
+                        "text02": "아름다운 나무들에 둘러싸인 치요다 호. 해발 1300m에 있으며 시원하며 캠핑하기에도 최고입니다.",
+                        "id": "taiken05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>이나시 치요다 호(캠핑장）",
+                            "add": "〒396-0301 나가노현 이나시 다카토마치 후지사와 4975",
+                            "tel": "",
+                            "content": "아름다운 나무들에 둘러싸인 치요다 호. 해발 1300m에 있으며 시원하며 캠핑하기에도 최고입니다."
+                        },
+                        "season": [
+                            "여름",
+                            "가을"
+                        ],
+                        "course": [],
+                        "site": "https://www.inacity.jp/kankojoho/kanko_news/174t_knka20190423.html",
+                        "img": "../../common/img/area02/taiken_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_06.png",
+                        "text01": "이나시 카레이 고원(캠핑장)",
+                        "text02": "해발1800m를 넘는 고원은 한여름에도 기온 20도 전후의 쾌적한 날씨입니다. 노을과 밤하늘을 수놓은 별들도아름답습니다.",
+                        "id": "taiken06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>이나시 카레이 고원(캠핑장)",
+                            "add": "〒396-0401 나가노현 이나시 하세히지 3817-2",
+                            "tel": "",
+                            "content": "해발1800m를 넘는 고원은 한여름에도 기온 20도 전후의 쾌적한 날씨입니다. 노을과 밤하늘을 수놓은별들도 아름답습니다."
+                        },
+                        "season": [
+                            "여름",
+                            "가을"
+                        ],
+                        "course": [],
+                        "site": "https://karei-kogen.com/",
+                        "img": "../../common/img/area02/taiken_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_07.png",
+                        "text01": "농가 민박, 농업 체험",
+                        "text02": "농가 민박은 이나시의 주민들이 숙박 하는 여러분들과의 교류를 위해 노력하고 있습니다. 농가체험은 겨울을 제외하고 많은즐길 거리가 있습니다.",
+                        "id": "taiken07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>농가 민박, 농업 체험",
+                            "add": "",
+                            "tel": "",
+                            "content": "농가 민박은 이나시의 주민들이 숙박 하는 여러분들과의 교류를 위해 노력하고 있습니다. 농가체험은 겨울을제외하고 많은 즐길 거리가 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울",
+                            "봄",
+                            "여름",
+                            "가을"
+                        ],
+                        "course": [
+                            "3박4일"
+                        ],
+                        "site": "http://mirai-ichinoha.jp/",
+                        "img": "../../common/img/area02/taiken_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_08.png",
+                        "text01": "실크 뮤지엄",
+                        "text02": "양봉업 역사와 벌의 생태연구 자료를 전시하는 박물관으로, 벌 사육견학도 가능하며 베 짜기와 버드나무 수공예품 체험 공방그리고 레스토랑이 있습니다.",
+                        "id": "taiken08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>실크 뮤지엄",
+                            "add": "〒399-4321 나가노현 고마가네시 482",
+                            "tel": "",
+                            "content": "양봉업 역사와 벌의 생태연구 자료를 전시하는 박물관으로, 벌 사육견학도 가능하며 베 짜기와 버드나무수공예품 체험 공방 그리고 레스토랑이 있습니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [],
+                        "site": "https://komagane-silk.com/ko/ko-home/",
+                        "img": "../../common/img/area02/taiken_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area02/n_taiken_09.png",
+                        "text01": "나카가와촌 꿀 공방",
+                        "text02": "귀한 일본꿀벌의 꿀을 취급하는 즐겁고 맛있는 체험시설입니다.",
+                        "id": "taiken09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>나가노현 이나다니</span>나카가와촌 꿀 공방",
+                            "add": "〒399-3801 나가노현 카미이나군 나카가와무라 오쿠사 4074",
+                            "tel": "",
+                            "content": "귀한 일본꿀벌의 꿀을 취급하는 즐겁고 맛있는 체험시설입니다."
+                        },
+                        "season": [
+                            "봄",
+                            "여름",
+                            "가을",
+                            "겨울"
+                        ],
+                        "course": [
+                            "1박2일"
+                        ],
+                        "site": "https://www.hachimitsukobo.com/",
+                        "img": "../../common/img/area02/taiken_pop_09.png"
+                    }
+                }
+            ]
+        }
+    },
+    "head": {
+        "title": "렌터카 여행 | 나가노현 이나다니지방의 자연풍경에서 걸어 보기 ",
+        "description": "일본에서의 렌터카 여행은 아주 편리합니다. 가벼운 마음으로 일본 중부지방의 이곳저곳을 여행 하실 수 있습니다. 일본 알프스에서 현지 전통 맛집과 일본 중부지역의 매력을 충분히 즐기시려면 지금 여행 준비를 시작하시는 것을 추천 드립니다!"
+    },
+    "area01_01": {
+        "title": "산을 비롯한 대자연과 만나는 여행길",
+        "area": "나가노현 이나다니",
+        "content": "센트레아 공항에서 일본 알프스로, 도시의 소음에서부터 잘 알려지지 않은 전원 지대까지, 유명 일본 산맥의 장대함을 느끼며,<br>시골 농가의 따뜻한 정을 체험해 보세요.<br>하늘을 올려다보면 별 가득한 하늘, 눈 앞에는 안개 낀 산림.<br>분명 멋진 경험이 당신을 기다리고 있을 것입니다."
+    },
+    "area01_03": {
+        "title": "드라이브 코스",
+        "tab_btn": {
+            "tab_1": "1박2일（맛집 탐방 여행）",
+            "tab_2": "1박2일（해변 탐방 여행）",
+            "tab_3": "2박3일",
+            "tab_4": "3박4일"
+        },
+        "note": "※이것은 모델 코스 이므로 중부 국제 공항에서 출발 도착 시간 등은 이용되는 항공사, 여행 과정에 따라 조정하십시오.",
+        "drive": [
+            {
+                "map_image": "../../common/img/area02/2days_food.png",
+                "course": {
+                    "title": "1박2일<span>（맛집 탐방 여행）</span>",
+                    "description": "좋은 산새와 물이 있는 환경에서 자라, 이 곳에 밖에 없는 미식 문화가 있습니다. 산기슭에 있는 로컬 가게, 강변에서 여유로움을 즐길 수 있는카페 등, 가는 곳곳 마다 놀라움을 발견할 수 있습니다. 모든 음식의 한입 한입에 대자연의 향이 담겨있습니다.",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "약120분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am700.png",
+                                            "alt": "7:00AM"
+                                        },
+                                        "title": "중부국제공항",
+                                        "text": "공항에서 렌터카를 빌려 출발",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>이<br>다</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "약25분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am900.png",
+                                            "alt": ""
+                                        },
+                                        "title": "과일 따기",
+                                        "text": "남 알프스를 조망 할 수 있는 농원에서 과일 따기 체험. 제철과일따기 & 원조를 맛보실 수 있습니다.",
+                                        "pc_image": "../../common/img/area02/2-1f_01.png",
+                                        "sp_image": "../../common/img/area02/2-1f_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "약60분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "히라노야",
+                                        "text": "시골에서만 즐길 수 있는 편안한 시간이 흐르는 카페. 세련되고 맛있는 나만 아는 맛집 같은 공간에서 사치스러운기분을 느낄 수 있습니다. 힐링 공간에서 잠깐의 휴식을 즐기세요.",
+                                        "pc_image": "../../common/img/area02/2-1f_02.png",
+                                        "sp_image": "../../common/img/area02/2-1f_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>이<br>나</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "약30분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1700.png",
+                                            "alt": ""
+                                        },
+                                        "title": "로멘/신슈소바",
+                                        "text": "로멘은 쇼와 30년 즈음 이나시에서 탄생하여 지금도 시민에게 사랑 받고있는 소울푸드. 두꺼운 중화면을 쪄서양고기와 양배추를 넣고 마늘향을 내며 완성시킵니다. 신슈소바 발상지로 알려져 있는 '이나시'. 그 중에서도 '다카토 소바'는 '매운 간장소바'라고 불리는 것이 원형으로, 볶은된장, 매운 양념을 한 무, 파로 조미 된 간장이 특징입니다. 이외에도 수제소바 식당이 많이있습니다.",
+                                        "pc_image": "../../common/img/area02/2-1f_03.png",
+                                        "sp_image": "../../common/img/area02/2-1f_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "약25분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "나카가와촌 꿀 공방",
+                                        "text": "귀한 일본꿀벌의 꿀을 취급하는 즐겁고 맛있는 체험시설입니다.",
+                                        "pc_image": "../../common/img/area02/2-1f_04.png",
+                                        "sp_image": "../../common/img/area02/2-1f_04.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last2\"><span>고<br>마<br>가<br>네</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "약10분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "고마가네 소스 카츠동",
+                                        "text": "예부터 고마가네시내에서 제공 되고 있으며, 길게 썬 양배추 위에 올린 큰 커틀릿이 특징입니다.",
+                                        "pc_image": "../../common/img/area02/2-1f_05.png",
+                                        "sp_image": "../../common/img/area02/2-1f_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "약150분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "고마가네 팜스 스즈란 소프트 아이스크림",
+                                        "text": "스즈란 우유를 100% 사용한 진한 맛의 소프트 아이스크림은 현지에서도 대인기! 1일 1,000개 이상 판매되고있습니다.",
+                                        "pc_image": "../../common/img/area02/2-1f_06.png",
+                                        "sp_image": "../../common/img/area02/2-1f_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "중부국제공항",
+                                        "text": "도착하면 공항에서 렌터카를 반납",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area02/n_2days_sea.png",
+                "course": {
+                    "title": "1박2일<span>（일본 풍경 탐방 여행）</span>",
+                    "description": "일본 알프스 산맥에는 산림 자원이 풍부합니다. 일단 이 곳에 오면 도시의 소음으로부터 해방되어, 시원한 나무 그늘 속에서 대자연을 느낄 수있습니다. 느린 걸음으로 장대한 산골짜기를 바라보면, 시골 풍경에 마음이 훈훈해집니다.",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "약180분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am700.png",
+                                            "alt": "7:00AM"
+                                        },
+                                        "title": "중부국제공항",
+                                        "text": "공항에서 렌터카를 빌려 출발",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>니<br>시<br>오</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "약80분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "시모구리노사토",
+                                        "text": "시모구리노사토는 고도 800~1100m로 경지와 민가가 점재하는 '일본의 티롤'이라고 표현 할 정도로절경지입니다.",
+                                        "pc_image": "../../common/img/area02/2-1s_01.png",
+                                        "sp_image": "../../common/img/area02/2-1s_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "약15분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "히루가미 온천",
+                                        "text": "아름다운 피부를 위한 욕탕이라고 부를 정도로 양질의 온천수를 자랑합니다.",
+                                        "pc_image": "../../common/img/area02/2-1s_02.png",
+                                        "sp_image": "../../common/img/area02/2-1s_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>고<br>마<br>가<br>네</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "약80분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "나이트 투어",
+                                        "text": "환경청에 의해 '별이 가장 빛나보이는 장소' 1위 (2006년)에 인정 된 일본 최고의 별하늘 마을 '아치 촌'",
+                                        "pc_image": "../../common/img/area02/2-1s_03.png",
+                                        "sp_image": "../../common/img/area02/2-1s_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "약45분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am900.png",
+                                            "alt": ""
+                                        },
+                                        "title": "중앙 알프스 센조지키카르/고마가다케 로프웨이",
+                                        "text": "해발 2,612m 중앙 알프스 센죠지키까지 이어지는 일본에서 가장 고도차이가 많이나는 고마가다케 로프웨이.소요시간 약 7분 30초만에 구름위의 새로운 세상으로 갈 수 있습니다. 등산과 하이킹 인기 스팟 랭킹 전국 TOP10!",
+                                        "pc_image": "../../common/img/area02/2-1s_04.png",
+                                        "sp_image": "../../common/img/area02/2-1s_04.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last2\"><span>이<br>나</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "약25분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "후루사토노오카",
+                                        "text": "덴류강과 고마가네시 거리, 그리고 그 뒤에 있는 중앙 알프스 산들이 한눈에 보입니다. 신슈의 선셋 포인트이기도합니다.",
+                                        "pc_image": "../../common/img/area02/2-1s_05.png",
+                                        "sp_image": "../../common/img/area02/2-1s_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "약180분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "분구이토게(이나시(市) 하세）",
+                                        "text": "힐링 스팟 '분구이토게' 거대 단층인 중앙구조선상에 위치하는 이 산마루는 대자연안에서 유유자적 보낼 수 있는인기 명소입니다.",
+                                        "pc_image": "../../common/img/area02/2-1s_06.png",
+                                        "sp_image": "../../common/img/area02/2-1s_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "중부국제공항",
+                                        "text": "도착하면 공항에서 렌터카를 반납",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area02/n_3days.png",
+                "course": {
+                    "title": "2박3일",
+                    "description": "시골 마을의 소박한 인정을 느끼거나, 향토요리 혹은 전통공예 체험은 당신의 여행을 보다 풍요롭게 할 것 입니다.",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "약60분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am730.png",
+                                            "alt": "7:30AM"
+                                        },
+                                        "title": "중부국제공항",
+                                        "text": "공항에서 렌터카를 빌려 출발",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>이<br>다</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "약3분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "나카노쵸",
+                                        "text": "1947년에 있었던 화재의 피해가 적었던 지역이기 때문에 역사적인 건물이 많이 남아 있습니다.",
+                                        "pc_image": "../../common/img/area02/3-2_01.png",
+                                        "sp_image": "../../common/img/area02/3-2_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "약15분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "히라노야",
+                                        "text": "시골에서만 즐길 수 있는 편안한 시간이 흐르는 카페. 세련되고 맛있는 나만 아는 맛집 같은 공간에서 사치스러운기분을 느낄 수 있습니다. 힐링 공간에서 잠깐의 휴식을 즐기세요.",
+                                        "pc_image": "../../common/img/area02/3-2_02.png",
+                                        "sp_image": "../../common/img/area02/3-2_02.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "약25분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "과일 따기",
+                                        "text": "남 알프스를 조망 할 수 있는 농원에서 과일 따기 체험. 제철과일따기 & 원조를 맛보실 수 있습니다.",
+                                        "pc_image": "../../common/img/area02/2-1f_01.png",
+                                        "sp_image": "../../common/img/area02/2-1f_01.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>고<br>마<br>가<br>네</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "약45분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "나이트 투어",
+                                        "text": "환경청에 의해 '별이 가장 빛나보이는 장소' 1위 (2006년)에 인정 된 일본 최고의 별하늘 마을 '아치 촌'",
+                                        "pc_image": "../../common/img/area02/3-2_04.png",
+                                        "sp_image": "../../common/img/area02/3-2_04.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "약10분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "요메이슈(양명주) 고마가네 공장",
+                                        "text": "산림안에 있는 양명주 공장. 카페와 가게들도 있습니다. 양명주 만들기 체험을 즐길 수 있습니다.",
+                                        "pc_image": "../../common/img/area02/3-2_05.png",
+                                        "sp_image": "../../common/img/area02/3-2_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "약60분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "신슈 사토노카코보",
+                                        "text": "현지 농가의 모두와 함께 만드는 밤 브랜드 '신슈이나밤'을 사용하여 좋은 소재를 활용한 과자를 전합니다.",
+                                        "pc_image": "../../common/img/area02/3-2_06.png",
+                                        "sp_image": "../../common/img/area02/3-2_06.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_07.png",
+                                            "alt": "07",
+                                            "ride": "약70분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "미야다 고원",
+                                        "text": "해발 1,650m, 360도로 한없이 넓게 펼쳐진 대자연과 전망대에서 보이는 조망, 중앙 알프스의 절경이매력적인 캠프장입니다.",
+                                        "pc_image": "../../common/img/area02/3-2_07.png",
+                                        "sp_image": "../../common/img/area02/3-2_07.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_08.png",
+                                            "alt": "08",
+                                            "ride": "약50분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "센닌즈카 공원",
+                                        "text": "센닌즈카 공원은 중앙 알프스를 배경으로 꽃놀이, 캠핑, 맬릿 골프, 수상 스포츠를 즐길 수 있습니다. 현지의쉼터 역할을 하는 공원입니다.",
+                                        "pc_image": "../../common/img/area02/3-2_08.png",
+                                        "sp_image": "../../common/img/area02/3-2_08.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last3\"><span>이<br>나</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_09.png",
+                                            "alt": "09",
+                                            "ride": "약20분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "다카토 석공의 석불",
+                                        "text": "에도시대, 신슈다카토는 석공의 마을로 전국적으로 유명하며 기술이 뛰어난 '다카토 석공'은 전국에서 활약. 다카토지구에서는 구석구석에서 석불과 석상, 경신탑 등을 볼 수 있으며 사원내에서도 불상을 참배할 수 있습니다.",
+                                        "pc_image": "../../common/img/area02/3-2_09.png",
+                                        "sp_image": "../../common/img/area02/3-2_09.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_10.png",
+                                            "alt": "10",
+                                            "ride": "약20분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "로멘/신슈소바",
+                                        "text": "로멘은 쇼와 30년 즈음 이나시에서 탄생하여 지금도 시민에게 사랑 받고있는 소울푸드. 두꺼운 중화면을 쪄서양고기와 양배추를 넣고 마늘향을 내며 완성시킵니다. 신슈소바 발상지로 알려져 있는 '이나시'. 그 중에서도 '다카토 소바'는 '매운 간장소바'라고 불리는 것이 원형으로, 볶은된장, 매운 양념을 한 무, 파로 조미 된 간장이 특징입니다. 이외에도 수제소바 식당이 많이있습니다.",
+                                        "pc_image": "../../common/img/area02/3-2_10.png",
+                                        "sp_image": "../../common/img/area02/3-2_10.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_11.png",
+                                            "alt": "11",
+                                            "ride": "약180분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "다카토성지 공원",
+                                        "text": "원내에는 약 1,500그루의 벚꽃나무가 있으며 옛날부터 '천하제일의 벚꽃'이라고 불리며 전국적으로 유명하여'벚꽃명소 100선'에도 뽑혔습니다.",
+                                        "pc_image": "../../common/img/area02/3-2_11.png",
+                                        "sp_image": "../../common/img/area02/3-2_11.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "중부국제공항",
+                                        "text": "도착하면 공항에서 렌터카를 반납",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area02/n_4days.png",
+                "course": {
+                    "title": "3박4일",
+                    "description": "난신 알프스 산맥의 힘을 느꼈으면, 이번에는 농가 체험을 통해 현지 일본 문화를 체험하고, 이 곳에 밖에 없는 맛을 맛보고 깊이 있는 일본여행을 즐기세요.",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "약60분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am700.png",
+                                            "alt": "7:00AM"
+                                        },
+                                        "title": "중부국제공항",
+                                        "text": "공항에서 렌터카를 빌려 출발",
+                                        "pc_image": "../../common/img/area02/img_dep.png",
+                                        "sp_image": "../../common/img/area02/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>이<br>나</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "약10분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "그린 팜(산지직매)",
+                                        "text": "본격적인 봄을 맞아 채소와 꽃의 모종, 제철 산채 등 많은 종류가 가게에 진열되어 있습니다.",
+                                        "pc_image": "../../common/img/area02/4-3_01.png",
+                                        "sp_image": "../../common/img/area02/4-3_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "약20분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "갈레트(음식)",
+                                        "text": "이나다니산 메밀가루를 사용 할 것' '메밀가루 이외의 이나다니산의 식재료를 한가지 이상 사용 할 것' 이 두가지조건을 만족하는 것이 '신슈 이나다니 갈레트'입니다. 이나다니의 '맛'이 담겨있는 갈레트를 먹고 이나다니의 풍부한 자연을 체감해 보세요.",
+                                        "pc_image": "../../common/img/area02/4-3_02.png",
+                                        "sp_image": "../../common/img/area02/4-3_02.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "약20분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "다카토 거리",
+                                        "text": "JR버스의 다카토역에서 가까우며 주변에는 신사불각, 큐이케가미케주택, 큐마지마케주택같은 역사적 건축물 외에도다카토 석공의 석불등이 있습니다.",
+                                        "pc_image": "../../common/img/area02/4-3_03.png",
+                                        "sp_image": "../../common/img/area02/4-3_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "약60분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "농가 민박, 농업 체험",
+                                        "text": "농가 민박은 이나시의 주민들이 숙박 하는 여러분들과의 교류를 위해 노력하고 있습니다. 농가체험은 겨울을 제외하고많은 즐길 거리가 있습니다.",
+                                        "pc_image": "../../common/img/area02/4-3_04.png",
+                                        "sp_image": "../../common/img/area02/4-3_04.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>고<br>마<br>가<br>네</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "약30분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "중앙 알프스 센조지키카르/고마가다케 로프웨이",
+                                        "text": "해발 2,612m 중앙 알프스 센죠지키까지 이어지는 일본에서 가장 고도차이가 많이나는 고마가다케 로프웨이.소요시간 약 7분 30초만에 구름위의 새로운 세상으로 갈 수 있습니다. 등산과 하이킹 인기 스팟 랭킹 전국 TOP10!",
+                                        "pc_image": "../../common/img/area02/4-3_05.png",
+                                        "sp_image": "../../common/img/area02/4-3_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "약15분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "고마가네 소스 카츠동",
+                                        "text": "예부터 고마가네시내에서 제공 되고 있으며, 길게 썬 양배추 위에 올린 큰 커틀릿이 특징입니다.",
+                                        "pc_image": "../../common/img/area02/4-3_06.png",
+                                        "sp_image": "../../common/img/area02/4-3_06.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_07.png",
+                                            "alt": "07",
+                                            "ride": "약10분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "이지마쵸 역사 민속자료관/이지마진야",
+                                        "text": "메이지시대 중반에 해체된 건물을 발굴조사와 고문서에 기반하여 복원. 진짜 화로 앞에 편히 앉아 관리직 코스프레로옛날로 타임슬립 해보는건 어떨까요.",
+                                        "pc_image": "../../common/img/area02/4-3_07.png",
+                                        "sp_image": "../../common/img/area02/4-3_07.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_08.png",
+                                            "alt": "08",
+                                            "ride": "약40분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "유고노모리 글램핑&레스토랑",
+                                        "text": "조용한 숲 안의 레스토랑. 글램핑에 숙박도 가능합니다.",
+                                        "pc_image": "../../common/img/area02/4-3_08.png",
+                                        "sp_image": "../../common/img/area02/4-3_08.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_09.png",
+                                            "alt": "09",
+                                            "ride": "약40분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "진바가타산",
+                                        "text": "해발 1,445m. 차로 갈 수 있는 중앙/남 알프스, 이나다니를 한눈에 볼 수 있는 절경은 '천공캠프장'이라고 불리고 있습니다. 운해, 노을, 별, 일출도 즐길 수 있습니다.",
+                                        "pc_image": "../../common/img/area02/4-3_09.png",
+                                        "sp_image": "../../common/img/area02/4-3_09.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_10.png",
+                                            "alt": "10",
+                                            "ride": "약40분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "고마가네 소스 카츠동",
+                                        "text": "예부터 고마가네시내에서 제공 되고 있으며, 길게 썬 양배추 위에 올린 큰 커틀릿이 특징입니다.",
+                                        "pc_image": "../../common/img/area02/4-3_10.png",
+                                        "sp_image": "../../common/img/area02/4-3_10.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last5\"><span>이<br>다</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_11.png",
+                                            "alt": "11",
+                                            "ride": "약40분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "나카노쵸",
+                                        "text": "1947년에 있었던 화재의 피해가 적었던 지역이기 때문에 역사적인 건물이 많이 남아 있습니다.",
+                                        "pc_image": "../../common/img/area02/4-3_11.png",
+                                        "sp_image": "../../common/img/area02/4-3_11.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_12.png",
+                                            "alt": "12",
+                                            "ride": "약90분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "나이트 투어",
+                                        "text": "환경청에 의해 '별이 가장 빛나보이는 장소' 1위 (2006년)에 인정 된 일본 최고의 별하늘 마을 '아치 촌'",
+                                        "pc_image": "../../common/img/area02/4-3_12.png",
+                                        "sp_image": "../../common/img/area02/4-3_12.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_13.png",
+                                            "alt": "13",
+                                            "ride": "약60분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "시모구리노사토",
+                                        "text": "시모구리노사토는 고도 800~1100m로 경지와 민가가 점재하는 '일본의 티롤'이라고 표현 할 정도로절경지입니다.",
+                                        "pc_image": "../../common/img/area02/4-3_13.png",
+                                        "sp_image": "../../common/img/area02/4-3_13.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_14.png",
+                                            "alt": "14",
+                                            "ride": "약30분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "과일 따기",
+                                        "text": "남 알프스를 조망 할 수 있는 농원에서 과일 따기 체험. 제철과일따기 & 원조를 맛보실 수 있습니다.",
+                                        "pc_image": "../../common/img/area02/4-3_14.png",
+                                        "sp_image": "../../common/img/area02/4-3_14.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_15.png",
+                                            "alt": "15",
+                                            "ride": "약120분"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "히라노야",
+                                        "text": "시골에서만 즐길 수 있는 편안한 시간이 흐르는 카페. 세련되고 맛있는 나만 아는 맛집 같은 공간에서 사치스러운기분을 느낄 수 있습니다. 힐링 공간에서 잠깐의 휴식을 즐기세요.",
+                                        "pc_image": "../../common/img/area02/3-2_02.png",
+                                        "sp_image": "../../common/img/area02/3-2_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area02/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area02/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area02/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "중부국제공항",
+                                        "text": "도착하면 공항에서 렌터카를 반납",
+                                        "pc_image": "../../common/img/area02/img_arr.png",
+                                        "sp_image": "../../common/img/area02/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

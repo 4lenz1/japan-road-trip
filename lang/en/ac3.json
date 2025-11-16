@@ -1,0 +1,80 @@
+{
+    "head": {
+        "title": "Recommend you!Higashimino(Tajimi・Ena・Nakatsugawa) Cuisine+Inuyama・Aichi/Gifu・Seki・Gujo・Gero Cuisine",
+        "description": "Share your post and click ''Public'' as your audience selection on Facebook, you may win  Mino ceramic experience coupon as a prize of the lucky draw."
+    },
+    "box": {
+        "recommand": "Recommend you!Higashimino(Tajimi・Ena・Nakatsugawa) Cuisine+Inuyama・Aichi/Gifu・Seki・Gujo・Gero Cuisine",
+        "content": "Share your post and click ''Public'' as your audience selection on Facebook, you may win  Mino ceramic experience coupon as a prize of the lucky draw.",
+        "share": "share"
+    },
+    "slogan": {
+        "h2": "Your special schedule",
+        "h3": "Feel the unique charm of central Japan"
+    },
+    "silder": {
+        "btn": "Check the attractions",
+        "list": [
+            {
+                "tag": "[Local Cuisine]",
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)/Inuyama・Aichi/Gifu・Seki・Gujo・Gero",
+                "link": "../toukai/index.html",
+                "img": "img/img2.jpg",
+                "content":""
+            },
+            {
+                "tag": "[Secnic Landscape]",
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)",
+                "link": "../chuodu/index.html",
+                "img": "img/img7q.jpg",
+                "content":""
+            },
+            {
+                "tag": "[Fun Experience]",
+                "title": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero",
+                "link": "../toukai/index.html",
+                "img": "img/img6q.jpg",
+                "content":""
+            },
+            {
+                "tag": "[Various Facilities]",
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)",
+                "link": "../chuodu/index.html",
+                "img": "img/img5q.jpg",
+                "content":""
+            },
+            {
+                "tag": "[Various Facilities]",
+                "title": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero",
+                "link": "../toukai/index.html",
+                "img": "img/img2q.jpg",
+                "content":""
+            }
+        ]
+    },
+    "tab": {
+        "btn": "Check the attractions",
+        "list": [
+            {
+                "title": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero Fun Experience",
+                "content": "Besides simply admiring the history and nature time brought for us, you can also experience them from a close distance. From hot spring with high-quality in Japan to traditional customs, come experience all these spectacles!",
+                "img": "img/list1.jpg"
+            },
+            {
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa) Secnic Landscape",
+                "content": "Walk into precious countryside in Japan and experience seasonal shifts in colors as seasons change. \nRent a car and go on a road trip is the only way to flexibly enjoy the wonderlands hidden between mountains and river.",
+                "img": "img/list2.jpg"
+            },
+            {
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa) Various Facilities",
+                "content": "Besides landscapes and cuisine, you can say that encountering warm hospitality during every visit does make people realize how treasurable the journey is.",
+                "img": "img/list4.jpg"
+            },
+            {
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa) Cuisine/Inuyama・Aichi/Gifu・Seki・Gujo・Gero Cuisine",
+                "content": "No matter innovative snacks or traditional cuisine, you shouldn’t miss out on the gourmet feast if you want to explore local culture deeper.",
+                "img": "img/list5.jpg"
+            }
+        ]
+    }
+}

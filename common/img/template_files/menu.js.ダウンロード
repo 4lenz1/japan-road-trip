@@ -1,0 +1,23 @@
+window.addEventListener('DOMContentLoaded', (event) => {
+    loadMenu()
+        .then((data) => {
+            //menu
+            // console.log(data);
+            
+            for (let [key, value] of Object.entries(data)) {
+                // console.log(key, value);
+                document.querySelector("#navigation2 a[name='" + key + "']").textContent = value;
+            }
+            console.log('menu loaded');
+        });
+});
+
+
+async function loadMenu() {
+
+    const response = await fetch('/lang/tw/menu.json');
+
+    let data = await response.json();
+
+    return data;
+}

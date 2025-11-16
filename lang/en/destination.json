@@ -1,0 +1,28 @@
+{
+    "title": "Look at other areas",
+    "small_title": "DESTINATIONS",
+    "top": {
+        "tokai": {
+            "link": "../toukai/index.html",
+            "name": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero",
+            "img": "img/shisetsu_pop_03.jpg"
+        },
+        "chudo": {
+            "link": "../chuodo/index.html",
+            "name": "Higashimino(Tajimi・Ena・Nakatsugawa)",
+            "img": "img/shisetsu_pop_03.png"
+        }
+    },
+    "bottom": {
+        "sanen": {
+            "link": "../sanen/index.html",
+            "name": "Aichi・Mikawa/Shizuoka・Hamamatsu",
+            "img": "img/taiken_pop_06@2x.png"
+        },
+        "nanshinn": {
+            "link": "../nanshinn/index.html",
+            "name": "Nagano・Ina Valley",
+            "img": "img/taiken_pop_03@2x.png"
+        }
+    }
+}

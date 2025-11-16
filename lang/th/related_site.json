@@ -1,0 +1,12 @@
+{
+    "data": [
+        {
+            "link": "https://www.samurai-ninja-airport.jp/th/",
+            "img": "../common/img/banner/ninja/th.png"
+        },
+        {
+            "link": "https://snowtravel-japan.com/Thai/",
+            "img": "../common/img/banner/snow.png"
+        }
+    ]
+}

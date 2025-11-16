@@ -1,0 +1,2057 @@
+{
+    "area01_02": {
+        "area": "<span>เลือกจากประสบการณ์ที่อยากสัมผัส</span><img src=\"../../common/img/area01/area01_title02.png\" width=\"\" height=\"\" alt=\"\" class=\"\">",
+        "tab": {
+            "tab_fukei": "ชมทิวทัศน์อันยิ่งใหญ่",
+            "tab_gurume": "ชิมอาหารเลิศรส",
+            "tab_shisetsu": "เที่ยวชมอาคารสถานที่",
+            "tab_taiken": "ทดลองทำจริง"
+        },
+        "general": {
+            "recommand": "ฤดูกาลที่แนะนำ",
+            "course": "จำนวนวันเข้าพักที่แนะนำ",
+            "detail": "รายละเอียดคลิกที่นี่",
+            "btn_pop": "../../common/img/area01/btn_more.png"
+        },
+        "fukei": {
+            "section": "section-fukei",
+            "title": "วิวทะเลกว้างใหญ่ แหล่งกำเนิดทรัพยากรธรรมชาติอันอุดมสมบูรณ์<br>ของ San-en คือ สถานที่ที่ไม่ควรพลาด",
+            "pc_img": "../../common/img/area01/hukei.png",
+            "sp_img": "../../common/img/area01/hukei_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_01.png",
+                        "text01": "ภูเขา Sangane",
+                        "text02": "ชมดอกอะจิไซ หรือไฮเดรนเยียกว่า 7 หมื่นต้นที่จะเบ่งบานตั้งแต่เดือนมิถุนายนถึงต้นกรกฎาคม จนได้ฉายาว่า \"Ajisai Line\"",
+                        "id": "hukei01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>ภูเขา Sangane",
+                            "add": "1-236 Nyukaizan Higashi Hazu, Nishio",
+                            "tel": "",
+                            "content": "ชมดอกอะจิไซ หรือไฮเดรนเยียกว่า 7 หมื่นต้นที่จะเบ่งบานตั้งแต่เดือนมิถุนายนถึงต้นกรกฎาคม จนได้ฉายาว่า \"Ajisai Line\""
+                        },
+                        "season": [
+                            "ฤดูร้อน"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "https://www.aichi-now.jp/th/spots/detail/123/",
+                        "img": "../../common/img/area01/hukei_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_02.png",
+                        "text01": "ทะเลแหวก Tombolo Higata",
+                        "text02": "ชมปรากฏการณ์ธรรมชาติอันน่าพิศวง เวลาน้ำลงสามารถเดินข้ามไปถึงเกาะได้",
+                        "id": "hukei02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>ทะเลแหวก Tombolo Higata",
+                            "add": "20-3 Kokengyoda Higashi Hazu, Nishio, Aichi 444-0701",
+                            "tel": "",
+                            "content": "ชมปรากฏการณ์ธรรมชาติอันน่าพิศวง เวลาน้ำลงสามารถเดินข้ามไปถึงเกาะได้"
+                        },
+                        "season": [
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "http://nishiokanko.com/list/special/tonboro",
+                        "img": "../../common/img/area01/hukei_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_03.png",
+                        "text01": "เกาะ Saku",
+                        "text02": "เสน่ห์ของที่แห่งนี้ไม่ได้มีแค่งานศิลปะ แต่ยังมีทัศนียภาพที่หลอมรวมธรรมชาติและประวัติศาสตร์เข้าด้วยกันอย่างงดงามน่าผ่อนคลายอีกด้วย",
+                        "id": "hukei03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>เกาะ Saku",
+                            "add": "Saku Island, Nishio, Aichi 444-0416",
+                            "tel": "",
+                            "content": "เสน่ห์ของที่แห่งนี้ไม่ได้มีแค่งานศิลปะ แต่ยังมีทัศนียภาพที่หลอมรวมธรรมชาติและประวัติศาสตร์เข้าด้วยกันอย่างงดงามน่าผ่อนคลายอีกด้วย"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "2 วัน"
+                        ],
+                        "site": "https://sakushima.com/",
+                        "img": "../../common/img/area01/hukei_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_04.png",
+                        "text01": "หาด Miyazaki",
+                        "text02": "ผ่อนคลายบนหาดสวยราวกับอยู่ในรีสอร์ท ของประเทศทางใต้ กับต้นปาล์มลู่ลม",
+                        "id": "hukei04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>หาด Miyazaki",
+                            "add": "Miyazaki Kiracho, Nishio, Aichi 444-0513",
+                            "tel": "",
+                            "content": "ผ่อนคลายบนหาดสวยราวกับอยู่ในรีสอร์ท ของประเทศทางใต้ กับต้นปาล์มลู่ลม"
+                        },
+                        "season": [
+                            "ฤดูร้อน"
+                        ],
+                        "course": [
+                            "2 วัน"
+                        ],
+                        "site": "http://nishiokanko.com/list/shop/miyazakikaisuiyokujyou",
+                        "img": "../../common/img/area01/hukei_pop_04.png"
+                    }
+                }, {
+                    "preview": {
+                        "front_img": "../../common/img/area01/sense-10-thumb.png",
+                        "text01": "Bentenjima Seaside Park",
+                        "text02": "คุณสามารถเห็นเสาโทริอิสีแดงตั้งตระหง่านอยู่ริมทะเลสาบ Hamana วิวทัศน์พระอาทิตย์ตกประดุจเหมือนฉากในฝัน",
+                        "id": "hukei10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Hamamatsu, Shizuoka</span>Bentenjima Seaside Park",
+                            "add": "3775-2 มาอิซะคะโจเบนเทนจิมะ ฮะมะมัตสึนิชิคุ 〒431-0214",
+                            "tel": "",
+                            "content": "คุณสามารถเห็นเสาโทริอิสีแดงตั้งตระหง่านอยู่ริมทะเลสาบ Hamana วิวทัศน์พระอาทิตย์ตกประดุจเหมือนฉากในฝัน"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "http://www.bentenjima.jp/",
+                        "img": "../../common/img/area01/sense-10.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_05.png",
+                        "text01": "JA Nishimikawa Nishio City Ikoi no Noen - Bara en",
+                        "text02": "สวนกุหลาบที่นี่มีกุหลาบประมาณ 200 ชนิดโดยมีดอกกุหลาบกว่า 3,500 ต้น นอกจากนี้ยังมีร้านค้ามากมายรวมทั้งวัสดุทำสวนพืช พืชผลสดและสินค้าพื้นเมืองชนิดต่าง ๆ อย่างครบครัน",
+                        "id": "hukei05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>JA Nishimikawa Nishio City Ikoi no Noen - Bara en",
+                            "add": "28 Owari Saitocho, Nishio, Aichi 445-0056",
+                            "tel": "",
+                            "content": "สวนกุหลาบที่นี่มีกุหลาบประมาณ 200 ชนิดโดยมีดอกกุหลาบกว่า 3,500 ต้น นอกจากนี้ยังมีร้านค้ามากมายรวมทั้งวัสดุทำสวนพืช พืชผลสดและสินค้าพื้นเมืองชนิดต่าง ๆ อย่างครบครัน"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ"
+                        ],
+                        "course": [],
+                        "site": "http://www.ja-ikoi.com/",
+                        "img": "../../common/img/area01/hukei_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_06.png",
+                        "text01": "LAGUNA MARINA (แล่นเรือใบ)",
+                        "text02": "ที่นี่มีหลากหลายพื้นที่ ทั้งสวนส่วนตัวที่ย่างบาร์บีคิวได้ และชมรมกีฬาทางน้ำให้คุณทดลองแล่นเรือใบ และเรือชนิดอื่นๆ",
+                        "id": "hukei06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>LAGUNA MARINA (แล่นเรือใบ)",
+                            "add": "2-1 Kaiyocho, Gamagori, Aichi 443-0014",
+                            "tel": "",
+                            "content": "ที่นี่มีหลากหลายพื้นที่ ทั้งสวนส่วนตัวที่ย่างบาร์บีคิวได้ และชมรมกีฬาทางน้ำให้คุณทดลองแล่นเรือใบ และเรือชนิดอื่นๆ"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "2 วัน"
+                        ],
+                        "site": "http://www.lagunamarina.co.jp/",
+                        "img": "../../common/img/area01/hukei_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_07.png",
+                        "text01": "Takeshima (ศาลเจ้า Yaotomi)",
+                        "text02": "มาขอพรบนเกาะ Takeshima ที่ทั้งเกาะถือเป็น 1ในศาลเจ้า ที่นี่โด่งดังเรื่องความรักด้วยนะ",
+                        "id": "hukei07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>Takeshima (ศาลเจ้า Yaotomi)",
+                            "add": "3-15 Takeshimacho, Gamagori, Aichi 443-0031",
+                            "tel": "",
+                            "content": "มาขอพรบนเกาะ Takeshima ที่ทั้งเกาะถือเป็น 1ในศาลเจ้า ที่นี่โด่งดังเรื่องความรักด้วยนะ"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "2 วัน",
+                            "3 วัน"
+                        ],
+                        "site": "http://www.gamagori.jp/look/detail_4_0_1_0_0.html",
+                        "img": "../../common/img/area01/hukei_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_08.png",
+                        "text01": "วัด Kongoji วัดพุทธนิกายชินงอนบนเขา Kobo",
+                        "text02": "\"วัดที่ตั้งตระหง่านอยู่บนยอดเขา Kobo สูงจากระดับน้ำทะเล 100 เมตร",
+                        "id": "hukei08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>วัด Kongoji วัดพุทธนิกายชินงอนบนเขา Kobo",
+                            "add": "1-9 Minamiyama Miyacho, Gamagori, Aichi 443-0021",
+                            "tel": "",
+                            "content": "\"วัดที่ตั้งตระหง่านอยู่บนยอดเขา Kobo สูงจากระดับน้ำทะเล 100 เมตร "
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "http://www.kongoji.com/",
+                        "img": "../../common/img/area01/hukei_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_09.png",
+                        "text01": "Hamamatsu Flower Park",
+                        "text02": "ธีมปาร์คของดอกไม้นานาพรรณจากทั่วโลก กว่า 3,000 สายพันธุ์ รวม 1 แสนต้น",
+                        "id": "hukei09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Hamamatsu, Shizuoka</span>Hamamatsu Flower Park",
+                            "add": "195 Kanzanjicho Nishi-ku, Hamamatsu, Shizuoka 431-1209",
+                            "tel": "",
+                            "content": "ธีมปาร์คของดอกไม้นานาพรรณจากทั่วโลก กว่า 3,000 สายพันธุ์ รวม 1 แสนต้น"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "http://www.e-flowerpark.com/",
+                        "img": "../../common/img/area01/hukei_pop_09.png"
+                    }
+                }
+            ]
+        },
+        "gurume": {
+            "section": "section-gurume",
+            "title": "จากภูมิประเทศอันเป็นเอกลักษณ์ของ San-en<br>กำเนิดเป็นอาหารท้องถิ่นที่หลากหลาย",
+            "pc_img": "../../common/img/area01/gurume.png",
+            "sp_img": "../../common/img/area01/gurume_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_01.png",
+                        "text01": "ปลาไหลอุนากิของเมือง Isshiki",
+                        "text02": "การผลิต \"ปลาไหลอิชิกิ\" ของเมือง Nishio เป็นหนึ่งในอาหารที่ดีที่สุดในญี่ปุ่น หากคุณต้องการลิ้มลองปลาไหลที่แสนอร่อย Nishio อยู่ในรายการแนะนำอย่างแน่นอน",
+                        "id": "gurume01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>ปลาไหลอุนากิของเมือง Isshiki",
+                            "add": "(Kanemitsu) 30-3 Jaike Isshikicho Fujie, Nishio, Aichi 444-0414",
+                            "tel": "",
+                            "content": "การผลิต \"ปลาไหลอิชิกิ\" ของเมือง Nishio เป็นหนึ่งในอาหารที่ดีที่สุดในญี่ปุ่น หากคุณต้องการลิ้มลองปลาไหลที่แสนอร่อย Nishio อยู่ในรายการแนะนำอย่างแน่นอน"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "2 วัน",
+                            "3 วัน"
+                        ],
+                        "site": "http://unaginokanemitsu.jp/gaiyou.html",
+                        "img": "../../common/img/area01/gurume_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_02.png",
+                        "text01": "nicoe",
+                        "text02": "ธีมพาร์คของหวานที่บริษัท Shunkado ผู้ผลิต Unagi Pie อันโด่งดังดูแลเอง",
+                        "id": "gurume02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Hamamatsu, Shizuoka</span>nicoe",
+                            "add": "6-7-11 Somejidai Hamakita-ku, Hamamatsu, Shizuoka 434-0046",
+                            "tel": "",
+                            "content": "ธีมพาร์คของหวานที่บริษัท Shunkado ผู้ผลิต Unagi Pie อันโด่งดังดูแลเอง"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "https://www.nicoe.jp/",
+                        "img": "../../common/img/area01/gurume_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_03.png",
+                        "text01": "เมนูมิโสะของ Okazaki",
+                        "text02": "อิ่มอร่อยกับเมนูเลื่องชื่อ ทั้งอุด้งตุ๋นมิโสะ และอื่นๆอีกมากมาย",
+                        "id": "gurume03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>เมนูมิโสะของ Okazaki",
+                            "add": "",
+                            "tel": "",
+                            "content": "อิ่มอร่อยกับเมนูเลื่องชื่อ ทั้งอุด้งตุ๋นมิโสะ และอื่นๆอีกมากมาย"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "2 วัน",
+                            "3 วัน",
+                            "4 วัน"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/gurume_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_04.png",
+                        "text01": "Gamagori Udon",
+                        "text02": "ชิมอุด้งท้องถิ่นที่เข้มข้นด้วยซอสหอยอาซาริ และกลมกล่อมด้วยกลิ่นหอมของสาหร่ายวากาเมะ",
+                        "id": "gurume04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>Gamagori Udon",
+                            "add": "",
+                            "tel": "",
+                            "content": "ชิมอุด้งท้องถิ่นที่เข้มข้นด้วยซอสหอยอาซาริ และกลมกล่อมด้วยกลิ่นหอมของสาหร่ายวากาเมะ"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "2 วัน",
+                            "3 วัน"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/gurume_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_05.png",
+                        "text01": "เกี๊ยวซ่า Hamamatsu",
+                        "text02": "อร่อยกับเกี๊ยวซ่า Hamamatsu ย่างเรียงกันบนกะทะร้อน กับท็อปปิ้งถั่วงอกที่เป็นเอกลักษณ์",
+                        "id": "gurume05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Hamamatsu, Shizuoka</span>เกี๊ยวซ่า Hamamatsu",
+                            "add": "",
+                            "tel": "",
+                            "content": "อร่อยกับเกี๊ยวซ่า Hamamatsu ย่างเรียงกันบนกะทะร้อน กับท็อปปิ้งถั่วงอกที่เป็นเอกลักษณ์"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "3 วัน"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/gurume_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_06.png",
+                        "text01": "Matcha Sundae (ขนมหวานมัทฉะ)",
+                        "text02": "Nishio เป็นผู้ผลิตมัทฉะชั้นนำที่มีชื่อเสียงในญี่ปุ่นโดยเฉพาะขนมหวานซันเดที่ใช้ \"Nishio Matcha\"เป็นสิ่งที่คุณต้องลิ้มลองให้ได้",
+                        "id": "gurume06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>Matcha Sundae (ขนมหวานมัทฉะ)",
+                            "add": "",
+                            "tel": "",
+                            "content": "Nishio เป็นผู้ผลิตมัทฉะชั้นนำที่มีชื่อเสียงในญี่ปุ่นโดยเฉพาะขนมหวานซันเดที่ใช้ \"Nishio Matcha\"เป็นสิ่งที่คุณต้องลิ้มลองให้ได้"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "2 วัน",
+                            "4 วัน"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/gurume_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/food-07.png",
+                        "text01": "ปลาไหลทะเลสาบ Hamana",
+                        "text02": "เมื่อพูดถึงปลาไหลคุณต้องนึกถึง Hamamatsu อาจกล่าวได้ว่า Hamamatsu เป็นสถานที่ศักดิ์สิทธิ์ของปลาไหล ไม่เพียงแต่มีร้านอาหารที่มีชื่อเสียงมากมาย แต่ยังมีนักท่องเที่ยวทั้งในและต่างประเทศจำนวนมากมาที่นี่เพื่อลิ้มรสปลาไหลที่แสนอร่อย",
+                        "id": "gurume07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>ปลาไหลทะเลสาบ Hamana",
+                            "add": "",
+                            "tel": "",
+                            "content": "เมื่อพูดถึงปลาไหลคุณต้องนึกถึง Hamamatsu อาจกล่าวได้ว่า Hamamatsu เป็นสถานที่ศักดิ์สิทธิ์ของปลาไหล ไม่เพียงแต่มีร้านอาหารที่มีชื่อเสียงมากมาย แต่ยังมีนักท่องเที่ยวทั้งในและต่างประเทศจำนวนมากมาที่นี่เพื่อลิ้มรสปลาไหลที่แสนอร่อย"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "",
+                        "img": "../../common/img/area01/food-07-thumb.jpg"
+                    }
+                }
+            ]
+        },
+        "shisetsu": {
+            "section": "section-shisetsu",
+            "title": "สร้างความทรงจำดีๆ ด้วยสถานที่ท่องเที่ยวมากเสน่ห์<br>ไม่ใช่แค่ธรรมชาติเพียงอย่างเดียว",
+            "pc_img": "../../common/img/area01/shisetsu.png",
+            "sp_img": "../../common/img/area01/shisetsu_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_01.png",
+                        "text01": "สวนสาธารณะ Okazaki และปราสาท Okazaki",
+                        "text02": "สัมผัสวัฒนธรรมญี่ปุ่น ณ สวนสาธารณะซึ่งเป็น 1 ใน 100 จุดชมซากุระที่โด่งดังที่สุดของญี่ปุ่น",
+                        "id": "shisetsu01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>สวนสาธารณะ Okazaki และปราสาท Okazaki",
+                            "add": "5611 Koseicho, Okazaki, Aichi 444-0052",
+                            "tel": "",
+                            "content": "สัมผัสวัฒนธรรมญี่ปุ่น ณ สวนสาธารณะซึ่งเป็น 1 ใน 100 จุดชมซากุระที่โด่งดังที่สุดของญี่ปุ่น"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "3 วัน"
+                        ],
+                        "site": "https://okazaki-kanko.jp/th",
+                        "img": "../../common/img/area01/shisetsu_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_02.png",
+                        "text01": "พิพิธภัณฑ์แก้ว Mikawakogei Glass Museum",
+                        "text02": "กล้องคาไลโดสโคปขนาดยักษ์ \"SPHERE\" ที่ได้รับการยอมรับจาก Guinness World Records ในปี 2000 นอกจากนี้ยังมีห้องกระจกแกะสลักที่มีกระจกขนาดใหญ่เต็มไปด้วยแรงดึงผิวและสัมผัสพิพิธภัณฑ์ศิลปะ \"สี่ฤดู\" นอกเหนือจากการเยี่ยมชมสิ่งอำนวยความสะดวกในพิพิธภัณฑ์แล้วคุณยังสามารถสัมผัสกับงานฝีมือที่เกี่ยวกับแก้วได้อีกด้วย!",
+                        "id": "shisetsu02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>พิพิธภัณฑ์แก้ว Mikawakogei Glass Museum",
+                            "add": "5 Togo Tomiyamacho, Nishio, Aichi 444-0326",
+                            "tel": "",
+                            "content": "กล้องคาไลโดสโคปขนาดยักษ์ \"SPHERE\" ที่ได้รับการยอมรับจาก Guinness World Records ในปี 2000 นอกจากนี้ยังมีห้องกระจกแกะสลักที่มีกระจกขนาดใหญ่เต็มไปด้วยแรงดึงผิวและสัมผัสพิพิธภัณฑ์ศิลปะ \"สี่ฤดู\" นอกเหนือจากการเยี่ยมชมสิ่งอำนวยความสะดวกในพิพิธภัณฑ์แล้วคุณยังสามารถสัมผัสกับงานฝีมือที่เกี่ยวกับแก้วได้อีกด้วย!"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "3 วัน"
+                        ],
+                        "site": "http://mikawakougei.com/en/index.html",
+                        "img": "../../common/img/area01/shisetsu_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_03.png",
+                        "text01": "HAZUFORNIA BEACH HOUSE（จำกัดเวลา：2019.4.27-9.30）",
+                        "text02": "กระท่อมริมทะเลด้านหน้าหาด Terabe เพลิดเพลินไปกับวิวทะเลพร้อมลิ้มรสอาหารท้องถิ่นที่แสนอร่อย! คุณยังสามารถเช่าอุปกรณ์ที่เกี่ยวกับกีฬาทางน้ำได้อีกด้วย",
+                        "id": "shisetsu03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>HAZUFORNIA BEACH HOUSE（จำกัดเวลา：2019.4.27-9.30）",
+                            "add": "73-4 Shimouto Terabecho, Nishio, Aichi 444-0702",
+                            "tel": "",
+                            "content": "กระท่อมริมทะเลด้านหน้าหาด Terabe เพลิดเพลินไปกับวิวทะเลพร้อมลิ้มรสอาหารท้องถิ่นที่แสนอร่อย! คุณยังสามารถเช่าอุปกรณ์ที่เกี่ยวกับกีฬาทางน้ำได้อีกด้วย"
+                        },
+                        "season": [
+                            "ฤดูร้อน"
+                        ],
+                        "course": [],
+                        "site": "https://hazufornia-beachhouse.com/",
+                        "img": "../../common/img/area01/shisetsu_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_04.png",
+                        "text01": "คฤหาสน์เก่าตระกูล Konoe",
+                        "text02": "ที่อยู่อาศัยของบ้านสาธารณะและบ้าน Konoe ย้ายมาจาก Kyoto คุณสามารถผ่อนคลายและเพลิดเพลินกับภูมิทัศน์สวนญี่ปุ่นอีกทั้งยังมีมัทฉะคอยให้บริการด้วย",
+                        "id": "shisetsu04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>คฤหาสน์เก่าตระกูล Konoe",
+                            "add": "231-1 Kinjocho, Nishio, Aichi 445-0864",
+                            "tel": "",
+                            "content": "ที่อยู่อาศัยของบ้านสาธารณะและบ้าน Konoe ย้ายมาจาก Kyoto คุณสามารถผ่อนคลายและเพลิดเพลินกับภูมิทัศน์สวนญี่ปุ่นอีกทั้งยังมีมัทฉะคอยให้บริการด้วย"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "http://nishiokanko.com/list/shop/konoetei",
+                        "img": "../../common/img/area01/shisetsu_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_05.png",
+                        "text01": "พิพิธภัณฑ์ Nishioshi iwase bunko",
+                        "text02": "Nishioshi Iwase Bunko พิพิธภัณฑ์ที่เก็บรักษาสื่อสิ่งพิมพ์ล้ำค่าทางวัฒนธรรม หลากยุค หลากแขนง ตั้งแต่หนังสือยุคโบราณ จนถึงคู่มือยุคหลังเปิดประเทศ รวมกว่า 8 หมื่นเล่ม",
+                        "id": "shisetsu05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>พิพิธภัณฑ์ Nishioshi iwase bunko",
+                            "add": "480 Kamezawacho, Nishio, Aichi 445-0847",
+                            "tel": "",
+                            "content": "Nishioshi Iwase Bunko พิพิธภัณฑ์ที่เก็บรักษาสื่อสิ่งพิมพ์ล้ำค่าทางวัฒนธรรม หลากยุค หลากแขนง ตั้งแต่หนังสือยุคโบราณ จนถึงคู่มือยุคหลังเปิดประเทศ รวมกว่า 8 หมื่นเล่ม"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "https://iwasebunko.jp/",
+                        "img": "../../common/img/area01/shisetsu_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_06.png",
+                        "text01": "Laguna Ten Bosch",
+                        "text02": "ธีมพาร์คสุดครบครัน กับกิจกรรมมากมายตลอด 4 ฤดู ทั้งสระน้ำในหน้าร้อน อิลลูมิเนชั่นในหน้าหนาว และอื่นๆมากมาย",
+                        "id": "shisetsu06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>Laguna Ten Bosch",
+                            "add": "2-3 Kaiyocho, Gamagori, Aichi 443-0014",
+                            "tel": "",
+                            "content": "ธีมพาร์คสุดครบครัน กับกิจกรรมมากมายตลอด 4 ฤดู ทั้งสระน้ำในหน้าร้อน อิลลูมิเนชั่นในหน้าหนาว และอื่นๆมากมาย"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "https://www.lagunatenbosch.co.jp/laguna/english/index.html",
+                        "img": "../../common/img/area01/shisetsu_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_07.png",
+                        "text01": "ตลาดปลา",
+                        "text02": "พบร้านมากมายที่ทั้งถูกและอร่อย รับประทานซูชิ ข้าวหน้าซีฟู้ด และทะเลทอดในราคาย่อมเยาว์",
+                        "id": "shisetsu07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>ตลาดปลา",
+                            "add": "2-3-1 Kaiyocho, Gamagori, Aichi 443-0014",
+                            "tel": "",
+                            "content": "พบร้านมากมายที่ทั้งถูกและอร่อย รับประทานซูชิ ข้าวหน้าซีฟู้ด และทะเลทอดในราคาย่อมเยาว์"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "",
+                        "img": "../../common/img/area01/shisetsu_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_08.png",
+                        "text01": "พิพิธภัณฑ์สัตว์น้ำ Takeshima",
+                        "text02": "\"แม้ภายนอกจะดูเก่าไปหน่อย แต่ข้างในแสนแปลกตาจนใครๆก็ต้องมาที่นี่เป็นที่เดียวเท่านั้นในญี่ปุ่นที่จัดแสดงสัตว์ทะเลน้ำลึกให้ได้ชมกัน \"",
+                        "id": "shisetsu08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>พิพิธภัณฑ์สัตว์น้ำ Takeshima",
+                            "add": "1-6 Takeshimacho, Gamagori, Aichi 443-0031",
+                            "tel": "",
+                            "content": "\"แม้ภายนอกจะดูเก่าไปหน่อย แต่ข้างในแสนแปลกตาจนใครๆก็ต้องมาที่นี่เป็นที่เดียวเท่านั้นในญี่ปุ่นที่จัดแสดงสัตว์ทะเลน้ำลึกให้ได้ชมกัน \""
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "http://www.city.gamagori.lg.jp/site/takesui/",
+                        "img": "../../common/img/area01/shisetsu_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_09.png",
+                        "text01": "Seaside Literary Memorial Museum",
+                        "text02": "ชมทัศนียภาพอันงดงามของเกาะ Takeshima จากหน้าต่างห้องญี่ปุ่นแบบดั้งเดิมในบรรยากาศแสนผ่อนคลาย",
+                        "id": "shisetsu09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>Seaside Literary Memorial Museum",
+                            "add": "15-62 Takeshimacho, Gamagori, Aichi 443-0031",
+                            "tel": "",
+                            "content": "ชมทัศนียภาพอันงดงามของเกาะ Takeshima จากหน้าต่างห้องญี่ปุ่นแบบดั้งเดิมในบรรยากาศแสนผ่อนคลาย"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "2 วัน"
+                        ],
+                        "site": "http://www.gamagori.jp/look/detail_61_1_14_0_0.html",
+                        "img": "../../common/img/area01/shisetsu_pop_09.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_10.png",
+                        "text01": "ตลาดซีฟู้ด Gamagorikaisen",
+                        "text02": "เลือกซื้ออาหารทะเลสดๆจากอ่าว Mikawa รวมถึงผลิตภัณฑ์ต้นตำรับของเมือง Mikawa มากมาย",
+                        "id": "shisetsu10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>ตลาดซีฟู้ด Gamagorikaisen",
+                            "add": "47-1 Asaoka Hiroishicho, Gamagori, Aichi 443-0038",
+                            "tel": "",
+                            "content": "เลือกซื้ออาหารทะเลสดๆจากอ่าว Mikawa รวมถึงผลิตภัณฑ์ต้นตำรับของเมือง Mikawa มากมาย"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "http://www.g-kaisenichiba.com/",
+                        "img": "../../common/img/area01/shisetsu_pop_10.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_11.png",
+                        "text01": "โรงแรมแปลกประหลาด",
+                        "text02": "\"โรงแรมเอนเตอร์เทนเมนต์ที่เป็น Talk of the town อยู่ในขณะนี้ด้วยดีกรีติดกินเนสบุ๊คสาขา \"\"โรงแรมแห่งแรกในประวัติศาสตร์ที่หุ่นยนต์ดูแลลูกค้า\"\" \"",
+                        "id": "shisetsu11"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>โรงแรมแปลกประหลาด",
+                            "add": "1-4-1 Kaiyocho, Gamagori, Aichi 443-0014",
+                            "tel": "",
+                            "content": "\"โรงแรมเอนเตอร์เทนเมนต์ที่เป็น Talk of the town อยู่ในขณะนี้ด้วยดีกรีติดกินเนสบุ๊คสาขา \"\"โรงแรมแห่งแรกในประวัติศาสตร์ที่หุ่นยนต์ดูแลลูกค้า\"\" \""
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "http://www.h-n-h.jp/en/",
+                        "img": "../../common/img/area01/shisetsu_pop_11.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_12.png",
+                        "text01": "โรปเวย์ Kanzanji และจุดชมวิว",
+                        "text02": "ขึ้นโรปเวย์ข้ามทะเลสาบ มุ่งหน้าสู่ยอดเขา Okusayama แล้วดื่มด่ำกับทิวทัศน์ตระการตา 360 องศา",
+                        "id": "shisetsu12"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Hamamatsu, Shizuoka</span>โรปเวย์ Kanzanji และจุดชมวิว",
+                            "add": "1891 Kanzanjicho Nishi-ku, Hamamatsu, Shizuoka 431-1209",
+                            "tel": "",
+                            "content": "ขึ้นโรปเวย์ข้ามทะเลสาบ มุ่งหน้าสู่ยอดเขา Okusayama แล้วดื่มด่ำกับทิวทัศน์ตระการตา 360 องศา"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "3 วัน"
+                        ],
+                        "site": "https://www.kanzanji-ropeway.jp/en/",
+                        "img": "../../common/img/area01/shisetsu_pop_12.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_13.png",
+                        "text01": "Hamamatsu Fruit Park Tokinosumika",
+                        "text02": "ทดลองเก็บสตรอเบอร์รี่และผลไม้ต่างๆ และยังชมการเลี้ยงพืชทั้งพืชเขตร้อนและเขตอบอุ่นได้แบบใกล้ๆอีกด้วย",
+                        "id": "shisetsu13"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Hamamatsu, Shizuoka</span>Hamamatsu Fruit Park Tokinosumika",
+                            "add": "〒431-2102 静岡縣濱松市北區都田町４２６３",
+                            "tel": "",
+                            "content": "ทดลองเก็บสตรอเบอร์รี่และผลไม้ต่างๆ และยังชมการเลี้ยงพืชทั้งพืชเขตร้อนและเขตอบอุ่นได้แบบใกล้ๆอีกด้วย"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "https://www.inhamamatsu.com/activity/fruit-park-tokinosumika.php",
+                        "img": "../../common/img/area01/shisetsu_pop_13.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_14.png",
+                        "text01": "Nukomori no Mori",
+                        "text02": "สถานที่อันแสนสงบและมหัศจรรย์ใจราวกับอยู่ในโลกนิทาน ถ้ามาทะเลสาบ Hamanako ก็ต้องมาที่นี่ให้ได้",
+                        "id": "shisetsu14"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Hamamatsu, Shizuoka</span>Nukomori no Mori",
+                            "add": "2949 Wajicho Nishi-ku, Hamamatsu, Shizuoka 431-1115",
+                            "tel": "",
+                            "content": "สถานที่อันแสนสงบและมหัศจรรย์ใจราวกับอยู่ในโลกนิทาน ถ้ามาทะเลสาบ Hamanako ก็ต้องมาที่นี่ให้ได้"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "3 วัน"
+                        ],
+                        "site": "http://www.nukumori.jp/",
+                        "img": "../../common/img/area01/shisetsu_pop_14.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_15.png",
+                        "text01": "โรงแรมญี่ปุ่น Onsen Ryokan",
+                        "text02": "ดินแดนน้ำพุร้อนชื่อดังของจังหวัดไอจิ ที่ห่างจากสถานีนาโกย่าเพียง 1 ชั่วโมงเท่านั้น",
+                        "id": "shisetsu15"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>โรงแรมญี่ปุ่น Onsen Ryokan",
+                            "add": "",
+                            "tel": "",
+                            "content": "ดินแดนน้ำพุร้อนชื่อดังของจังหวัดไอจิ ที่ห่างจากสถานีนาโกย่าเพียง 1 ชั่วโมงเท่านั้น"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "",
+                        "img": "../../common/img/area01/shisetsu_pop_15.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_16.png",
+                        "text01": "Kanzanji Onsen",
+                        "text02": "\"Kanzanji Onsen ณ ทะเลสาบ Hamanako จังหวัด Shizuoka แห่งนี้เป็นอ็อนเซ็นที่เดินทางมาสะดวกที่สุด ห่างจากโตเกียวและโอซาก้าเพียง 1 ชั่วโมง 30 นาทีเท่านั้น\"",
+                        "id": "shisetsu16"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Hamamatsu, Shizuoka</span>Kanzanji Onsen",
+                            "add": "",
+                            "tel": "",
+                            "content": "\"Kanzanji Onsen ณ ทะเลสาบ Hamanako จังหวัด Shizuoka แห่งนี้เป็นอ็อนเซ็นที่เดินทางมาสะดวกที่สุด ห่างจากโตเกียวและโอซาก้าเพียง 1 ชั่วโมง 30 นาทีเท่านั้น\""
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "https://hamanako-kanzanji.com/",
+                        "img": "../../common/img/area01/shisetsu_pop_16.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/food-17-thumb.png",
+                        "text01": "โรงงานพายปลาไหล",
+                        "text02": "โรงงานที่ผลิต \"พายปลาไหล\" ของที่ระลึกตัวแทนของ Hamamatsu ไม่เพียงแต่คุณสามารถเยี่ยมชมภายในของโรงงานเท่านั้น แต่คุณยังสามารถเพลิดเพลินกับคาเฟ่ขนมหวานที่ทำจากพายปลาไหลด้วย",
+                        "id": "gurume08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>โรงงานพายปลาไหล",
+                            "add": "748-51 โอคุโบะโจ ฮะมะมัตสึนิชิคุ 〒432-8006　",
+                            "tel": "",
+                            "content": "โรงงานที่ผลิต \"พายปลาไหล\" ของที่ระลึกตัวแทนของ Hamamatsu ไม่เพียงแต่คุณสามารถเยี่ยมชมภายในของโรงงานเท่านั้น แต่คุณยังสามารถเพลิดเพลินกับคาเฟ่ขนมหวานที่ทำจากพายปลาไหลด้วย"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "http://www.unagipai-factory.jp/",
+                        "img": "../../common/img/area01/food-17.jpg"
+                    }
+                }
+            ]
+        },
+        "taiken": {
+            "section": "section-taiken",
+            "title": "ลองใช้ชีวิตตามวิถีคนท้องถิ่นกันเถอะ<br>ไม่ว่าจะเก็บผลไม้ตามฤดูกาล หรือทำอาหาร<br>ก็เข้าถึงเสน่ห์อันเป็นเอกลักษณ์ของ San-en ได้",
+            "pc_img": "../../common/img/area01/taiken.png",
+            "sp_img": "../../common/img/area01/taiken_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_01.png",
+                        "text01": "Blueberry Farm OKAZAKI",
+                        "text02": "ดื่มด่ำกับธรรมชาติอันงดงาม และบลูเบอร์รี่สุกฉ่ำกว่า 40 สายพันธุ์ รวม1300 ต้นที่ปลูกท่ามกลางธรรมชาติ",
+                        "id": "taiken01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>Blueberry Farm OKAZAKI",
+                            "add": "98 Saruguchi Kuwagaicho, Okazaki, Aichi 444-3515",
+                            "tel": "",
+                            "content": "ดื่มด่ำกับธรรมชาติอันงดงาม และบลูเบอร์รี่สุกฉ่ำกว่า 40 สายพันธุ์ รวม1300 ต้นที่ปลูกท่ามกลางธรรมชาติ"
+                        },
+                        "season": [
+                            "ฤดูร้อน"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "https://blueberryokazaki.com/",
+                        "img": "../../common/img/area01/taiken_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_02.png",
+                        "text01": "Otogawayana",
+                        "text02": "\"ฤดูใบไม้ผลิถึงฤดูร้อน ลองจับปลาด้วย \"\"ยานะ\"\" ตามภูมิปัญญาญีปุ่น และปิ้งบาร์บีคิวฤดูใบไม้ร่วงถึงฤดูหนาว ลองทำเส้นโซบะจากแป้งโซบะพื้นบ้านเขตNukata \"",
+                        "id": "taiken02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>Otogawayana",
+                            "add": "23 Himukai Awabuchicho, Okazaki, Aichi 444-3617",
+                            "tel": "",
+                            "content": "\"ฤดูใบไม้ผลิถึงฤดูร้อน ลองจับปลาด้วย \"\"ยานะ\"\" ตามภูมิปัญญาญีปุ่น และปิ้งบาร์บีคิวฤดูใบไม้ร่วงถึงฤดูหนาว ลองทำเส้นโซบะจากแป้งโซบะพื้นบ้านเขตNukata \""
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "https://www.aichi-now.jp/spots/detail/1246/",
+                        "img": "../../common/img/area01/taiken_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_03.png",
+                        "text01": "เยี่ยมชมโรงงานทำมิโสะ",
+                        "text02": "เข้าชมโรงงานชื่อดังได้โดยไม่ต้องจองล่วงหน้า และหลังชมยังได้ชิมซุปมิโสะ กับคอนยัคคุเสียบไม้ที่ปรุงด้วยมิโสะชื่อดังของ Okazaki อย่าง \"Hatcho-Miso\" อีกด้วย",
+                        "id": "taiken03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>เยี่ยมชมโรงงานทำมิโสะ",
+                            "add": "",
+                            "tel": "",
+                            "content": "เข้าชมโรงงานชื่อดังได้โดยไม่ต้องจองล่วงหน้า และหลังชมยังได้ชิมซุปมิโสะ กับคอนยัคคุเสียบไม้ที่ปรุงด้วยมิโสะชื่อดังของ Okazaki อย่าง \"Hatcho-Miso\" อีกด้วย"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "2 วัน",
+                            "3 วัน"
+                        ],
+                        "site": "http://www.kakukyu.jp/",
+                        "img": "../../common/img/area01/taiken_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_04.png",
+                        "text01": "ไร่ชา Inariyama",
+                        "text02": "สวนสาธารณะบนเนินเขาใกล้แม่น้ำ Yazaku ทางตะวันตกของเมือง Nishio หากยืนอยู่บนระเบียงสูงในสวนสาธารณะคุณสามารถมองเห็นไร่ชาเขียวทอดยาวตระการตา",
+                        "id": "taiken04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>ไร่ชา Inariyama",
+                            "add": "5 Inariyama Kamimachi, Nishio, Aichi 445-0894",
+                            "tel": "",
+                            "content": "สวนสาธารณะบนเนินเขาใกล้แม่น้ำ Yazaku ทางตะวันตกของเมือง Nishio หากยืนอยู่บนระเบียงสูงในสวนสาธารณะคุณสามารถมองเห็นไร่ชาเขียวทอดยาวตระการตา"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ"
+                        ],
+                        "course": [],
+                        "site": "http://nishiokanko.com/list/shop/inariyama",
+                        "img": "../../common/img/area01/taiken_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_05.png",
+                        "text01": "Takeshima Craft Center",
+                        "text02": "นอกจากจะได้ลองทอผ้าญี่ปุ่น \"Mikawa Momen\" แล้ว ยังมีของแฮนด์เมดมากมายให้เลือกซื้อด้วย",
+                        "id": "taiken05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>Takeshima Craft Center",
+                            "add": "2 Takeshimacho, Gamagori, Aichi 443-0031",
+                            "tel": "",
+                            "content": "นอกจากจะได้ลองทอผ้าญี่ปุ่น \"Mikawa Momen\" แล้ว ยังมีของแฮนด์เมดมากมายให้เลือกซื้อด้วย"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "http://www.gamagori.jp/play/detail_87_0_8_0_0.html",
+                        "img": "../../common/img/area01/taiken_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_06.png",
+                        "text01": "สวนส้ม Gamagori",
+                        "text02": "สนุกสนานไปกับการเก็บผลไม้ชนิดต่างๆ ตามฤดูกาลตลอดปี",
+                        "id": "taiken06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>สวนส้ม Gamagori",
+                            "add": "1-93 Ogurimi Seidacho, Gamagori, Aichi 443-0002",
+                            "tel": "",
+                            "content": "สนุกสนานไปกับการเก็บผลไม้ชนิดต่างๆ ตามฤดูกาลตลอดปี"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "http://www.orepa.jp/",
+                        "img": "../../common/img/area01/taiken_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_07.png",
+                        "text01": "Hamanako Cruise",
+                        "text02": "ล่องเรือใหญ่ชมทะเลสาบ ดื่มด่ำกับทิวทัศน์งดงามอันเป็นเอกลักษณ์ของแต่ละฤดู",
+                        "id": "taiken07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Hamamatsu, Shizuoka</span>Hamanako Cruise",
+                            "add": "2226-1 Kanzanjicho Nishi-ku, Hamamatsu, Shizuoka 431-1209",
+                            "tel": "",
+                            "content": "ล่องเรือใหญ่ชมทะเลสาบ ดื่มด่ำกับทิวทัศน์งดงามอันเป็นเอกลักษณ์ของแต่ละฤดู"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [],
+                        "site": "https://www.hamanako-yuransen.com/",
+                        "img": "../../common/img/area01/taiken_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_08.png",
+                        "text01": "มัทฉะ (เยี่ยมชมโรงงาน สัมผัสกับครกหิน)",
+                        "text02": "คุณสามารถเยี่ยมชมกระบวนการผลิตมัทฉะผ่านการเรียนรู้เชิงปฏิบัติการของโรงงาน คุณยังสามารถสัมผัสประสบการณ์การบดมัทฉะในครกหินและทำมัทฉะที่เป็นเอกลักษณ์ของคุณเองได้!",
+                        "id": "taiken08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>มัทฉะ (เยี่ยมชมโรงงาน สัมผัสกับครกหิน) ",
+                            "add": "",
+                            "tel": "",
+                            "content": "คุณสามารถเยี่ยมชมกระบวนการผลิตมัทฉะผ่านการเรียนรู้เชิงปฏิบัติการของโรงงาน คุณยังสามารถสัมผัสประสบการณ์การบดมัทฉะในครกหินและทำมัทฉะที่เป็นเอกลักษณ์ของคุณเองได้!"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "2 วัน"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/taiken_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_09.png",
+                        "text01": "บาร์บีคิวริมทะเล",
+                        "text02": "ผ่อนคลายเต็มที่เหมือนอยู่รีสอร์ทกับลมเย็นๆริมทะเล ภายใต้เต็นท์กลางแจ้งบรรยากาศดี",
+                        "id": "taiken09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Mikawa, Aichi</span>บาร์บีคิวริมทะเล",
+                            "add": "2-39 Kaiyocho, Gamagori, Aichi 443-0014",
+                            "tel": "",
+                            "content": "ผ่อนคลายเต็มที่เหมือนอยู่รีสอร์ทกับลมเย็นๆริมทะเล ภายใต้เต็นท์กลางแจ้งบรรยากาศดี"
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "2 วัน"
+                        ],
+                        "site": "https://seaside-magic.com/",
+                        "img": "../../common/img/area01/taiken_pop_09.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_10.png",
+                        "text01": "Hamanako Marine Activity",
+                        "text02": "\"สนุกไปกับเมือง Hamamatsu จ. Shizuoka ที่ได้ฉายาว่า \"\"ดินแดนแห่งกีฬาทางน้ำ\"\"มีทั้งทะเล ทะเลสาบ และแม่น้ำมารวมกันในที่เดียว จะมีสักกี่ที่ในญี่ปุ่นที่ได้แบบนี้ \"",
+                        "id": "taiken10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>Hamamatsu, Shizuoka</span>Hamanako Marine Activity",
+                            "add": "",
+                            "tel": "",
+                            "content": "\"สนุกไปกับเมือง Hamamatsu จ. Shizuoka ที่ได้ฉายาว่า \"\"ดินแดนแห่งกีฬาทางน้ำ\"\"มีทั้งทะเล ทะเลสาบ และแม่น้ำมารวมกันในที่เดียว จะมีสักกี่ที่ในญี่ปุ่นที่ได้แบบนี้ \""
+                        },
+                        "season": [
+                            "ฤดูใบไม้ผลิ",
+                            "ฤดูร้อน",
+                            "ฤดูใบไม้ร่วง",
+                            "ฤดูหนาว"
+                        ],
+                        "course": [
+                            "4 วัน"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/taiken_pop_10.png"
+                    }
+                }
+            ]
+        }
+    },
+    "head": {
+        "title": "เช่ารถเที่ยว | อิ่มอร่อยกับอาหารรสเลิศพร้อมทั้งสัมผัสวัฒนธรรมของแคว้น Mikawa, Aichi/Hamamatsu, Shizuoka",
+        "description": "การเช่ารถท่องเที่ยวในประเทศญี่ปุ่นนั้นทำได้สะดวกและง่ายดายมาก เริ่มออกเดินทางจากใจกลางประเทศญี่ปุ่น แล้วมุ่งหน้าไปยังเทือกเขาแอลป์ ไปชิมอาหารรสเลิศจากแต่ละท้องถิ่น และเพลิดเพลินกับเสน่ห์ของภาคกลางของญี่ปุ่นอย่างเต็มที่กันเถอะ"
+    },
+    "area01_01": {
+        "title": "ดื่มด่ำกับวัฒนธรรมและอาหารท้องถิ่นเลิศรส",
+        "area": "Mikawa, Aichi / <span class=\"wbr\">Hamamatsu, Shizuoka</span>",
+        "content": "ออกเดินทางจากท่าอากาศยานนานาชาติชูบุเซ็นแทรร์<br>ไปค้นหาต้นกำเนิดความอร่อยที่บ้านเกิดมิโสะกันเถอะ<br>จิบชามัทฉะหอมละมุน ในร้านน้ำชาบรรยากาศเก่าๆ<br>ชมศาลเจ้าที่อยู่ในป่าลึก หรือจะเป็นเกาะศิลปะกลางทะเลสีฟ้าใส<br>ทุกหนทุกแห่งที่คุณไป จะกลายเป็นประสบการณ์ที่ลืมไม่ลง<br><br>เตรียมกระเป๋าและใบขับขี่ให้พร้อม แล้วมุ่งหน้าสู่ดินแดนแห่งมนต์เสน่ห์กันเลย!"
+    },
+    "area01_03": {
+        "title": "คอร์สสำหรับขับรถเที่ยว",
+        "tab_btn": {
+            "tab_1": "<span>2 วัน 1 คืน<br>（เส้นทางท่องเที่ยวร้านอาหารยอดนิยม）</span>",
+            "tab_2": "<span>2 วัน 1 คืน<br>（เส้นทางท่องเที่ยวริมทะเล）</span>",
+            "tab_3": "3 วัน 2 คืน",
+            "tab_4": "4 วัน 3 คืน"
+        },
+        "note": "นี่คือโมเดล ท่องเที่ยววิถีดังนั้น เวลาออกเดินทางและการมาถึงจากสนามบินนานาชาติชูบุโปรดปรับเปลี่ยนตามสายการบินที่ใช้กระบวนการเดินทาง",
+        "drive": [
+            {
+                "map_image": "../../common/img/area01/2days_food.png",
+                "course": {
+                    "title": "2 วัน 1 คืน<span>（เส้นทางท่องเที่ยวร้านอาหารยอดนิยม）</span>",
+                    "description": "ทริปตะลอนกินอาหารอร่อยบริเวณ Mikawa และ Hamamatsu<br>เต็มอิ่มไปกับขนมหวานสไตล์ญี่ปุ่นแท้ๆไปจนถึงอาหารทะเลสดใหม่&nbsp;ซึ่งได้คัดสรรเอาวัตถุดิบท้องถิ่นสดใหม่และปรุงอาหารอย่างพิถีพิถัน โดยคนในพื้นที่ทำให้ได้อาหารรสชาติเลิศ เมื่อทานเข้าไปแล้วจะสัมผัสได้ถึงรสชาติที่เป็นเอกลักษณ์เฉพาะท้องถิ่นที่สืบทอดกันมารุ่นสู่รุ่น",
+                    "schudle": [
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "60 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am800.png",
+                                            "alt": "8:00AM"
+                                        },
+                                        "title": "ท่าอากาศยานนานาชาติชูบุ",
+                                        "text": "เช่ารถที่สนามบินแล้วออกเดินทาง",
+                                        "pc_image": "../../common/img/area01/img_dep.png",
+                                        "sp_image": "../../common/img/area01/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><span>Okazaki</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "10 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am900.png",
+                                            "alt": ""
+                                        },
+                                        "title": "เยี่ยมชมโรงงานทำมิโสะ",
+                                        "text": "เข้าชมโรงงานชื่อดังได้โดยไม่ต้องจองล่วงหน้า และหลังชมยังได้ชิมซุปมิโสะ กับคอนยัคคุเสียบไม้ที่ปรุงด้วยมิโสะชื่อดังของ Okazaki อย่าง \"Hatcho-Miso\" อีกด้วย",
+                                        "pc_image": "../../common/img/area01/2-1f_01.png",
+                                        "sp_image": "../../common/img/area01/2-1f_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "30 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "เมนูมิโสะของ Okazaki",
+                                        "text": "อิ่มอร่อยกับเมนูเลื่องชื่อ ทั้งอุด้งตุ๋นมิโสะ และอื่นๆอีกมากมาย",
+                                        "pc_image": "../../common/img/area01/2-1f_02.png",
+                                        "sp_image": "../../common/img/area01/2-1f_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s02\"><span>Nishio</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "50 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "มัทฉะพาร์เฟต์",
+                                        "text": "เมือง Nishio โด่งดังในฐานะผู้ผลิตชาเขียวมัทฉะระดับท็อปคลาสของญี่ปุ่น ",
+                                        "pc_image": "../../common/img/area01/2-1f_03.png",
+                                        "sp_image": "../../common/img/area01/2-1f_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "50 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1100.png",
+                                            "alt": ""
+                                        },
+                                        "title": "ทดลองโม่ผงมัทฉะด้วยตัวเอง",
+                                        "text": "สัมผัสมนต์เสน่ห์ของชาเขียวมัทฉะแท้ๆ ผ่านการเที่ยวชมโรงงาน และทดลองโม่ผงชาด้วยตนเอง",
+                                        "pc_image": "../../common/img/area01/2-1f_04.png",
+                                        "sp_image": "../../common/img/area01/2-1f_04.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s_last2\"><span>Gamagori</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "10 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "ปลาไหลอุนากิของเมือง Isshiki",
+                                        "text": "หากพูดถึงปลาไหลจาก Isshiki ก็ต้องมากินที่เมืองต้นตำรับอย่าง Nishio",
+                                        "pc_image": "../../common/img/area01/2-1f_05.png",
+                                        "sp_image": "../../common/img/area01/2-1f_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "60 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1700.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Gamagori Udon",
+                                        "text": "ชิมอุด้งท้องถิ่นที่เข้มข้นด้วยซอสหอยอาซาริ และกลมกล่อมด้วยกลิ่นหอมของสาหร่ายวากาเมะ",
+                                        "pc_image": "../../common/img/area01/2-1f_06.png",
+                                        "sp_image": "../../common/img/area01/2-1f_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "ท่าอากาศยานนานาชาติชูบุ",
+                                        "text": "มาถึงสนามบินแล้วคืนรถ",
+                                        "pc_image": "../../common/img/area01/img_arr.png",
+                                        "sp_image": "../../common/img/area01/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area01/2days_sea.png",
+                "course": {
+                    "title": "2 วัน 1 คืน<span>（เส้นทางท่องเที่ยวริมทะเล）</span>",
+                    "description": "ทริปท่องเที่ยวริมชายทะเลแถบ Mikawa และ Hamamatsu<br>บริเวณ Mikawa, Aichi/Hamamatsu, Shizuoka มีวิวทะเลที่มีเสน่ห์ต่างจากทะเลที่อื่น ท่านสามารถเดินเล่นรับลมทะเลเย็นๆบริเวณอ่าวMikawa พร้อมเพลิดเพลินไปกับทิวทัศน์อันสวยงามของศาลเจ้าที่ตั้งอยู่ริมทะเล รวมถึงเดินเล่นชิวๆชมงานศิลปะที่เกาะศิลปะได้อีกด้วย ไม่ว่าจะมองไปทางไหนก็มีแต่วิวทิวทัศน์ที่สวยงามจนไม่อาจมองข้ามไปได้",
+                    "schudle": [
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "90 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am830.png",
+                                            "alt": "8:30AM"
+                                        },
+                                        "title": "ท่าอากาศยานนานาชาติชูบุ",
+                                        "text": "เช่ารถที่สนามบินแล้วออกเดินทาง",
+                                        "pc_image": "../../common/img/area01/img_dep.png",
+                                        "sp_image": "../../common/img/area01/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><span>Nishio</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "20 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Sakushima",
+                                        "text": "เสน่ห์ของที่แห่งนี้ไม่ได้มีแค่งานศิลปะ แต่ยังมีทัศนียภาพที่หลอมรวมธรรมชาติและประวัติศาสตร์เข้าด้วยกันอย่างงดงามน่าผ่อนคลายอีกด้วย",
+                                        "pc_image": "../../common/img/area01/2-1s_01.png",
+                                        "sp_image": "../../common/img/area01/2-1s_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "40 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "หาด Miyazaki",
+                                        "text": "ผ่อนคลายบนหาดสวยราวกับอยู่ในรีสอร์ตของประเทศทางใต้ กับต้นปาล์มลู่ลม",
+                                        "pc_image": "../../common/img/area01/2-1s_02.png",
+                                        "sp_image": "../../common/img/area01/2-1s_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s_last4\"><span>Gamagori</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "15 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "บาร์บีคิวริมทะเล",
+                                        "text": "ผ่อนคลายเต็มที่เหมือนอยู่รีสอร์ทกับลมเย็นๆริมทะเล ภายใต้เต็นท์กลางแจ้งบรรยากาศดี",
+                                        "pc_image": "../../common/img/area01/2-1s_03.png",
+                                        "sp_image": "../../common/img/area01/2-1s_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "5 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1100.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Takeshima (ศาลเจ้า Yaotomi)",
+                                        "text": "มาขอพรบนเกาะ Takeshima ถือเป็น 1 ในศาลเจ้า ที่โด่งดังเรื่องความรักด้วยนะ",
+                                        "pc_image": "../../common/img/area01/2-1s_04.png",
+                                        "sp_image": "../../common/img/area01/2-1s_04.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "15 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Seaside Literary Memorial Museum",
+                                        "text": "ชมทัศนียภาพอันงดงามของเกาะ Takeshima จากหน้าต่างห้องญี่ปุ่นแบบดั้งเดิมในบรรยากาศแสนผ่อนคลาย",
+                                        "pc_image": "../../common/img/area01/2-1s_05.png",
+                                        "sp_image": "../../common/img/area01/2-1s_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "6 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Laguna Ten Bosch",
+                                        "text": "ธีมปาร์คสุดครบครัน กับกิจกรรมมากมายตลอด 4 ฤดู ทั้งสระน้ำในหน้าร้อน อิลลูมิเนชั่นในหน้าหนาว และอื่นๆมากมาย",
+                                        "pc_image": "../../common/img/area01/2-1s_06.png",
+                                        "sp_image": "../../common/img/area01/2-1s_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1700.png",
+                                            "alt": "17:00PM"
+                                        },
+                                        "title": "ท่าอากาศยานนานาชาติชูบุ",
+                                        "text": "มาถึงสนามบินแล้วคืนรถ",
+                                        "pc_image": "../../common/img/area01/img_arr.png",
+                                        "sp_image": "../../common/img/area01/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area01/3days.png",
+                "course": {
+                    "title": "3 วัน 2 คืน",
+                    "description": "ปราสาทโบราณ ศาลเจ้าบนเกาะ และหอศิลป์ตระการตา ออกไปตระเวนชิมเมนูรสเด็ดของ Mikawa และ Hamamatsu แล้วค้นหาเสน่ห์มากมายของญี่ปุ่นกันเถอะ",
+                    "schudle": [
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "100 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am800.png",
+                                            "alt": "8:00AM"
+                                        },
+                                        "title": "ท่าอากาศยานนานาชาติชูบุ",
+                                        "text": "เช่ารถที่สนามบินแล้วออกเดินทาง",
+                                        "pc_image": "../../common/img/area01/img_dep.png",
+                                        "sp_image": "../../common/img/area01/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><span>Hamamatsu</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "11 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "โรปเวย์ Kanzanji และจุดชมวิว",
+                                        "text": "ขึ้นโรปเวย์ข้ามทะเลสาบ มุ่งหน้าสู่ยอดเขา Okusayama แล้วดื่มด่ำกับทิวทัศน์ตระการตา 360 องศา",
+                                        "pc_image": "../../common/img/area01/3-2_01.png",
+                                        "sp_image": "../../common/img/area01/3-2_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "25 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Nukomori no Mori",
+                                        "text": "สถานที่อันแสนสงบและมหัศจรรย์ใจราวกับอยู่ในโลกนิทาน ถ้ามาทะเลสาบ Hamanako ก็ต้องมาที่นี่ให้ได้",
+                                        "pc_image": "../../common/img/area01/3-2_02.png",
+                                        "sp_image": "../../common/img/area01/3-2_02.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "70 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1700.png",
+                                            "alt": ""
+                                        },
+                                        "title": "เกี๊ยวซ่า Hamamatsu",
+                                        "text": "อร่อยกับเกี๊ยวซ่า Hamamatsu ย่างเรียงกันบนกะทะร้อน กับท็อปปิ้งถั่วงอกที่เป็นเอกลักษณ์",
+                                        "pc_image": "../../common/img/area01/3-2_03.png",
+                                        "sp_image": "../../common/img/area01/3-2_03.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s02\"><span>Gamagori</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "10 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Takeshima (ศาลเจ้า Yaotomi)",
+                                        "text": "มาขอพรบนเกาะ Takeshima ถือเป็น 1 ในศาลเจ้า ที่โด่งดังเรื่องความรักด้วยนะ",
+                                        "pc_image": "../../common/img/area01/3-2_04.png",
+                                        "sp_image": "../../common/img/area01/3-2_04.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "35 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Gamagori Udon",
+                                        "text": "ชิมอุด้งท้องถิ่นที่เข้มข้นด้วยซอสหอยอาซาริ และกลมกล่อมด้วยกลิ่นหอมของสาหร่ายวากาเมะ",
+                                        "pc_image": "../../common/img/area01/3-2_05.png",
+                                        "sp_image": "../../common/img/area01/3-2_05.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s02\"><span>Nishio</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "15 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "พิพิธภัณฑ์แก้ว Mikawakogei Glass Museum",
+                                        "text": "พบกับ \"Sphere\" หรือกล้องสลับลายขนาดมหึมาติดอันดับกินเนสบุ๊คปี 2000 และ \"Shiki\" ห้องประติมากรรมกระจกรอบทิศที่สวยงามได้ภายในพิพิธภัณฑ์ ",
+                                        "pc_image": "../../common/img/area01/3-2_06.png",
+                                        "sp_image": "../../common/img/area01/3-2_06.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_07.png",
+                                            "alt": "07",
+                                            "ride": "45 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "ปลาไหลอุนากิของเมือง Isshiki",
+                                        "text": "หากพูดถึงปลาไหลจาก Isshiki ก็ต้องมากินที่เมืองต้นตำรับอย่าง Nishio",
+                                        "pc_image": "../../common/img/area01/3-2_07.png",
+                                        "sp_image": "../../common/img/area01/3-2_07.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s_last3\"><span>Okazaki</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_08.png",
+                                            "alt": "08",
+                                            "ride": "1 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1100.png",
+                                            "alt": ""
+                                        },
+                                        "title": "สวนสาธารณะ Okazaki และปราสาท Okazaki",
+                                        "text": "สัมผัสวัฒนธรรมญี่ปุ่น ณ สวนสาธารณะซึ่งเป็น 1 ใน 100 จุด ชมซากุระที่โด่งดังที่สุดของญี่ปุ่น",
+                                        "pc_image": "../../common/img/area01/3-2_08.png",
+                                        "sp_image": "../../common/img/area01/3-2_08.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_09.png",
+                                            "alt": "09",
+                                            "ride": "10 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "เยี่ยมชมโรงงานทำมิโสะ",
+                                        "text": "เข้าชมโรงงานชื่อดังได้โดยไม่ต้องจองล่วงหน้า และหลังชมยังได้ชิมซุปมิโสะ กับคอนยัคคุเสียบไม้ที่ปรุงด้วยมิโสะชื่อดังของ Okazaki อย่าง \"Hatcho-Miso\" อีกด้วย",
+                                        "pc_image": "../../common/img/area01/3-2_09.png",
+                                        "sp_image": "../../common/img/area01/3-2_09.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_10.png",
+                                            "alt": "10",
+                                            "ride": "60 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "เมนูมิโสะของ Okazaki",
+                                        "text": "อิ่มอร่อยกับเมนูเลื่องชื่อ ทั้งอุด้งตุ๋นมิโสะ และอื่นๆอีกมากมาย",
+                                        "pc_image": "../../common/img/area01/3-2_10.png",
+                                        "sp_image": "../../common/img/area01/3-2_10.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "ท่าอากาศยานนานาชาติชูบุ",
+                                        "text": "มาถึงสนามบินแล้วคืนรถ",
+                                        "pc_image": "../../common/img/area01/img_arr.png",
+                                        "sp_image": "../../common/img/area01/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area01/4days.png",
+                "course": {
+                    "title": "4 วัน 3 คืน",
+                    "description": "เช่ารถออกค้นหาทิวทัศน์ล้ำค่าที่หาที่ไหนไม่ได้ กับอาหารรสเลิศใน Mikawa และ Hamamatsu กันเถอะ ชมเสาโทริอิกลางทะเล ทะเลสาบ Hamanako<br>อันกว้างใหญ่ และอ็อนเซ็นแสนสบาย เที่ยวครบเมื่อไหร่ คุณคือกูรูทริปชูบุ Rental Car!",
+                    "schudle": [
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "60 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am900.png",
+                                            "alt": "9:00AM"
+                                        },
+                                        "title": "ท่าอากาศยานนานาชาติชูบุ",
+                                        "text": "เช่ารถที่สนามบินแล้วออกเดินทาง",
+                                        "pc_image": "../../common/img/area01/img_dep.png",
+                                        "sp_image": "../../common/img/area01/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><span>Okazaki</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "25 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Blueberry Farm OKAZAKI",
+                                        "text": "ดื่มด่ำกับธรรมชาติอันงดงาม และบลูเบอร์รี่สุกฉ่ำกว่า 40 สายพันธุ์ รวม1300 ต้นที่ปลูกท่ามกลางธรรมชาติ",
+                                        "pc_image": "../../common/img/area01/4-3_01.png",
+                                        "sp_image": "../../common/img/area01/4-3_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "30 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "เมนูมิโสะของ Okazaki",
+                                        "text": "อิ่มอร่อยกับเมนูเลื่องชื่อ ทั้งอุด้งตุ๋นมิโสะ และอื่นๆอีกมากมาย",
+                                        "pc_image": "../../common/img/area01/4-3_02.png",
+                                        "sp_image": "../../common/img/area01/4-3_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s02\"><span>Nishio</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "50 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Otogawayana",
+                                        "text": "ฤดูใบไม้ผลิถึงฤดูร้อน ลองจับปลาด้วยยานะ ตามภูมิปัญญาญี่ปุ่น และปิ้งบาร์บีคิว ฤดูใบไม้ร่วงถึงฤดูหนาว ลองทำเส้นโซบะจากแป้งโซบะพื้นบ้านเขตNukata",
+                                        "pc_image": "../../common/img/area01/4-3_03.png",
+                                        "sp_image": "../../common/img/area01/4-3_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "35 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1100.png",
+                                            "alt": ""
+                                        },
+                                        "title": "ภูเขา Sangane",
+                                        "text": "ชมดอกอะจิไซ หรือไฮเดรนเยียกว่า 7 หมื่นต้นที่จะเบ่งบานตั้งแต่เดือนมิถุนายนถึงต้นกรกฎาคม จนได้ฉายาว่า \"Ajisai Line\"",
+                                        "pc_image": "../../common/img/area01/4-3_04.png",
+                                        "sp_image": "../../common/img/area01/4-3_04.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "30 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "พิพิธภัณฑ์ Nishioshi iwase bunko",
+                                        "text": "Nishioshi Iwase Bunko พิพิธภัณฑ์ที่เก็บรักษาสื่อสิ่งพิมพ์ล้ำค่าทางวัฒนธรรม หลากยุค หลากแขนง ตั้งแต่หนังสือยุคโบราณ จนถึงคู่มือยุคหลังเปิดประเทศ รวมกว่า 8 หมื่นเล่ม",
+                                        "pc_image": "../../common/img/area01/4-3_05.png",
+                                        "sp_image": "../../common/img/area01/4-3_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "30 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "ทะเลแหวก Tombolo Higata",
+                                        "text": "ชมปรากฏการณ์ธรรมชาติอันน่าพิศวง เวลาน้ำลงสามารถเดินข้ามไปถึงเกาะได้",
+                                        "pc_image": "../../common/img/area01/4-3_06.png",
+                                        "sp_image": "../../common/img/area01/4-3_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s07\"><span>Gamagori</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_07.png",
+                                            "alt": "07",
+                                            "ride": "35 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1700.png",
+                                            "alt": ""
+                                        },
+                                        "title": "มัทฉะพาร์เฟต์",
+                                        "text": "เมือง Nishio โด่งดังในฐานะผู้ผลิตชาเขียวมัทฉะระดับท็อปคลาสของญี่ปุ่น ",
+                                        "pc_image": "../../common/img/area01/4-3_07.png",
+                                        "sp_image": "../../common/img/area01/4-3_07.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_08.png",
+                                            "alt": "08",
+                                            "ride": "15 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "สวนส้ม Gamagori",
+                                        "text": "สนุกสนานไปกับการเก็บผลไม้ชนิดต่างๆ ตามฤดูกาลตลอดปี",
+                                        "pc_image": "../../common/img/area01/4-3_08.png",
+                                        "sp_image": "../../common/img/area01/4-3_08.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_09.png",
+                                            "alt": "09",
+                                            "ride": "15 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Takeshima Craft Center",
+                                        "text": "นอกจากจะได้ลองทอผ้าญี่ปุ่น \"Mikawa Momen\" แล้ว ยังมีของแฮนด์เมดมากมายให้เลือกซื้อด้วย",
+                                        "pc_image": "../../common/img/area01/4-3_09.png",
+                                        "sp_image": "../../common/img/area01/4-3_09.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_10.png",
+                                            "alt": "10",
+                                            "ride": "20 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "ตลาดซีฟู้ด Gamagorikaisen",
+                                        "text": "เลือกซื้ออาหารทะเลสดๆจากอ่าว Mikawa รวมถึงผลิตภัณฑ์ต้นตำรับของเมือง Mikawa มากมาย",
+                                        "pc_image": "../../common/img/area01/4-3_10.png",
+                                        "sp_image": "../../common/img/area01/4-3_10.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s_last4\"><span>Hamamatsu</span></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_11.png",
+                                            "alt": "11",
+                                            "ride": "60 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "โรงแรมแปลกประหลาด",
+                                        "text": "โรงแรมเอนเตอร์เทนเมนต์ที่เป็น Talk of the town อยู่ในขณะนี้ ด้วยดีกรีติดกินเนสบุ๊คสาขา โรงแรมแห่งแรกในประวัติศาสตร์ที่หุ่นยนต์ดูแลลูกค้า",
+                                        "pc_image": "../../common/img/area01/4-3_11.png",
+                                        "sp_image": "../../common/img/area01/4-3_11.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_12.png",
+                                            "alt": "12",
+                                            "ride": "15 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Hamanako Marine Activity",
+                                        "text": "สนุกไปกับเมือง Hamamatsu จ. Shizuoka ที่ได้ฉายาว่า ดินแดนแห่งกีฬาทางน้ำ มีทั้งทะเล ทะเลสาบ และแม่น้ำมารวมกันในที่เดียว จะมีสักกี่ที่ในญี่ปุ่นที่ได้แบบนี้",
+                                        "pc_image": "../../common/img/area01/4-3_12.png",
+                                        "sp_image": "../../common/img/area01/4-3_12.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_13.png",
+                                            "alt": "13",
+                                            "ride": "10 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "Hamamatsu Flower Park",
+                                        "text": "ธีมปาร์คของดอกไม้นานาพรรณจากทั่วโลก กว่า 3,000 สายพันธุ์ รวม 1 แสนต้น",
+                                        "pc_image": "../../common/img/area01/4-3_13.png",
+                                        "sp_image": "../../common/img/area01/4-3_13.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_14.png",
+                                            "alt": "14",
+                                            "ride": "90 นาท"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "โรงแรมญี่ปุ่น Onsen Ryokan",
+                                        "text": "ดินแดนน้ำพุร้อนชื่อดังของจังหวัดไอจิ ที่ห่างจากสถานีนาโกย่าเพียง 1 ชั่วโมงเท่านั้น",
+                                        "pc_image": "../../common/img/area01/4-3_14.png",
+                                        "sp_image": "../../common/img/area01/4-3_14.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": " <div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div> ",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "ท่าอากาศยานนานาชาติชูบุ",
+                                        "text": "มาถึงสนามบินแล้วคืนรถ",
+                                        "pc_image": "../../common/img/area01/img_arr.png",
+                                        "sp_image": "../../common/img/area01/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

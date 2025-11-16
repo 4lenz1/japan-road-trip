@@ -1,0 +1,84 @@
+{
+    "head": {
+        "title": "recommend you!Higashimino(Tajimi,Ena,Nakatsugawa)",
+        "description": "Share your post and click ''Public'' as your audience selection on Facebook, you may win  Mino ceramic experience coupon as a prize of the lucky draw."
+    },
+    "box": {
+        "recommand": "recommend you!Higashimino(Tajimi,Ena,Nakatsugawa)",
+        "content": "Share your post and click ''Public'' as your audience selection on Facebook, you may win  Mino ceramic experience coupon as a prize of the lucky draw.",
+        "share": "share"
+    },
+    "slogan": {
+        "h2": "your special schedule",
+        "h3": "Feel the unique charm of central Japan"
+    },
+    "silder": {
+        "btn": "Check the attractions",
+        "list": [
+            {
+                "tag": "Secnic Landscape",
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)",
+                "content": "Walk into precious countryside in Japan and experience seasonal shifts in colors as seasons change. \nRent a car and go on a road trip is the only way to flexibly enjoy the wonderlands hidden between mountains and river.",
+                "link": "../chuodo/index.html",
+                "img": "img/img7q.jpg"
+            },
+            {
+                "tag": "Various Facilities",
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)",
+                "content": "Besides landscapes and cuisine, you can say that encountering warm hospitality during every visit does make people realize how treasurable the journey is.",
+                "link": "../chuodo/index.html",
+                "img": "img/img5q.jpg"
+            },
+            {
+                "tag": "Various Facilities",
+                "title": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero",
+                "content": "Visit a variety of historical buildings from old towns to traditional houses and savor every moment the time has left behind.",
+                "link": "../toukai/index.html",
+                "img": "img/img2q.jpg"
+            },
+            {
+                "tag": "Local Cuisine",
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)/Inuyama・Aichi/Gifu・Seki・Gujo・Gero",
+                "content": "Whether it’s innovative refreshments or traditional cuisine, if you want a deeper understanding of local culture, you can’t miss the local food feast.",
+                "link": "../chuodo/index.html",
+                "img": "img/img2q.jpg"
+            },
+            {
+                "tag": "[Local Cuisine]",
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)/Inuyama・Aichi/Gifu・Seki・Gujo・Gero",
+                "content": "Whether it’s innovative refreshments or traditional cuisine, if you want a deeper understanding of local culture, you can’t miss the local food feast.",
+                "link": "../chuodo/index.html",
+                "img": "img/img2.jpg"
+            }
+        ]
+    },
+    "tab": {
+        "btn": "Check the attractions",
+        "list": [
+            {
+                "title": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero 趣味體驗",
+                "content": "Besides simply admiring the history and nature time brought for us, you can also experience them from a close distance. From hot spring with high-quality in Japan to traditional customs, come experience all these spectacles!",
+                "link": "",
+                "img": "img/list3.jpg"
+            },
+            {
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa) Various Facilities",
+                "content": "Besides landscapes and cuisine, you can say that encountering warm hospitality during every visit does make people realize how treasurable the journey is.",
+                "link": "",
+                "img": "img/list4.jpg"
+            },
+            {
+                "title": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero Fun Experience",
+                "content": "Visit a variety of historical buildings from old towns to traditional houses and savor every moment the time has left behind.",
+                "link": "",
+                "img": "img/list1.jpg"
+            },
+            {
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)Cuisine/Inuyama・Aichi/Gifu・Seki・Gujo・GeroCuisine",
+                "content": "Whether it’s innovative refreshments or traditional cuisine, if you want a deeper understanding of local culture, you can’t miss the local food feast.",
+                "link": "",
+                "img": "img/list5.jpg"
+            }
+        ]
+    }
+}

@@ -1,0 +1,91 @@
+{
+    "head": {
+        "description": "在日本租車自駕方便快速，讓你輕鬆安排日本中部的深度之旅。從日本阿爾卑斯山脈到各式在地傳統美食，感受中部地區的無限魅力，今天就開始準備出發!",
+        "title": "租車自駕 | 享受三遠美食與文化之美"
+    },
+    "lentalcars_01": {
+        "title": "抵達中部國際機場<br>即能輕鬆租車自駕",
+        "text": "中部國際機場的租車公司位置相當方便，抵達機場後就可直接取車，<br>立即開啟屬於您的中部自駕之旅！"
+    },
+    "lentalcars_02": {
+        "area": "租車三步驟",
+        "howto": "租車方法",
+        "toknow": "在日本開車時需注意的事項",
+        "cep": "使用優惠CEP帶您自駕暢遊",
+        "prepare": "決定好要自駕旅行了，<br>請準備以下所需文件！",
+        "passport": "護照",
+        "liscence": "國際駕照(日内瓦公约締約國所發行的國際駕照※)日本駕照或國際駕照（台灣人可持台灣駕照和日文翻譯版本）",
+        "credit": "信用卡",
+        "note": "※國際駕照為日内瓦公约(1949)締約國等(日本以外，香港、韓國、泰國等)發行的國際駕照。國際駕照的有效期限是發行開始的一年(發行年月日請務必確認)，在日本開車的有效期限是，從來日本的那天開始計算起至一年(從護照上的來日印章日期做確認)",
+        "c_list": "日内瓦公约的締約國一覽"
+    },
+    "lentalcars_03": {
+        "option": "在中部國際機場共有五家租車公司供您選擇<br>(建議在一週前完成預約)"
+    },
+    "lentalcars_04": {
+        "title": "預約請由這裡前往",
+        "list": [
+            {
+                "img": "../../common/img/lentalcars/bnr_toyota.png",
+                "name": "TOYOTA租車",
+                "link": "https://rent.toyota.co.jp/zh-tw/"
+            },
+            {
+                "img": "../../common/img/lentalcars/bnr_nippon.png",
+                "name": "NIPPON租車",
+                "link": "https://www.nrgroup-global.com/tw/"
+            },
+            {
+                "img": "../../common/img/lentalcars/bnr_times.png",
+                "name": "Timescar租車",
+                "link": "https://www.timescar-rental.com/zh_tw/"
+            },
+            {
+                "img": "../../common/img/lentalcars/bnr_orix.png",
+                "name": "ORIX租車",
+                "link": "https://car.orix.co.jp/tw/"
+            },
+            {
+                "img": "../../common/img/lentalcars/bnr_nissan.png",
+                "name": "日産租車",
+                "link": "https://nissan-rentacar.com/tc/"
+            }
+        ]
+    },
+    "lentalcars_05": {
+        "take": "直接在當地取車！",
+        "take_long": "當天抵達中部國際機場後<br>可直接前往預約好的租車公司<br>就能直接在當地取車！"
+    },
+    "lentalcars_06": {
+        "title": "在日本開車時主要注意事項",
+        "note": "無論是行進中或是停車時，<br class=\"sp\">都請一定要遵守日本在地的交通與駕駛規則，<br>才能享受一趟完美的自駕之旅！",
+        "note_list": [
+            {
+                "img": "../../common/img/lentalcars/img_icon01.png",
+                "content": "<span>行走車道</span>由於日本的道路是左邊車道的關係，請注意勿開向逆向車道（右邊）。"
+            },
+            {
+                "img": "../../common/img/lentalcars/img_icon02.png",
+                "content": "<span>速度限制</span>請遵守各個道路所標示的行車速限。還有通過ETC車道時，車速請降至20km以下。"
+            },
+            {
+                "img": "../../common/img/lentalcars/img_icon03.png",
+                "content": "<span>安全帶</span>日本規定，包含後座的全車乘客都必須系上安全帶。"
+            },
+            {
+                "img": "../../common/img/lentalcars/img_icon04.png",
+                "content": "<span>停車場的使用方式</span>在觀光景點請勿將車子停在路邊，必須前往附近停車場停車。"
+            },
+            {
+                "img": "../../common/img/lentalcars/img_icon05.png",
+                "content": "<span>租車歸還</span>請先將汽油加滿再歸還。(可能有部分租車公司會指定在特定的加油站加油。)"
+            }
+        ]
+    },
+    "section05": {
+        "link": "https://hayatabi.c-nexco.co.jp/cep/tw/",
+        "title": "Central Nippon Expressway Pass用<br>優惠的方式巡禮中部地區吧！",
+       "content": "最划算的自助旅行!只要一定金額，<br>指定區域內中部地區高速公路任你開!",
+        "btn": ""
+    }
+}

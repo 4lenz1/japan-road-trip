@@ -1,0 +1,125 @@
+{
+    "head": {
+        "title": "Answer",
+        "content": "Answer"
+    },
+    "question_list": [
+        {
+            "Title": "Have you ever been to Chubu Area in Japan?",
+            "Answer": [
+                {
+                    "O": "A",
+                    "Text": "No, never have I been there ever in my lifetime."
+                },
+                {
+                    "O": "B",
+                    "Text": "Yes, I have been there for about one or two times."
+                },
+                {
+                    "O": "C",
+                    "Text": "Needless to say! I have already been there for at least five times."
+                },
+                {
+                    "O": "D",
+                    "Text": "The Chubu region is just like your own garden! It is more than 10 times!"
+                }
+            ]
+        },
+        {
+            "Title": "When it comes to Japan Travel, how do you view yourself?",
+            "Answer": [
+                {
+                    "O": "A",
+                    "Text": "Retro streets and historical castles are their favorite（especially pretty girls wearing on wahuku）〜The travelers who love historical cultures and traveling traditionally."
+                },
+                {
+                    "O": "B",
+                    "Text": "View cherry blossoms every single year〜The travelers who love natural landscapes."
+                },
+                {
+                    "O": "C",
+                    "Text": "Unwilling to get out of the hot spring until fingers get wrinkles〜The travelers who love going on a journey at a slow pace."
+                },
+                {
+                    "O": "D",
+                    "Text": "Fond of cultural industries and tableware〜The hipsters who love being immersed in his own world."
+                },
+                {
+                    "O": "E",
+                    "Text": "Cuisine is the most essential part of their journey〜The lonely gourmets who love tasting food around the world."
+                }
+            ]
+        },
+        {
+            "Title": "Assume that you finally make up your mind to go on a trip to Japan! How long will you be able to take days-off?",
+            "Answer": [
+                {
+                    "O": "A",
+                    "Text": "Ignore the annoying works and go on a trip for 10 days."
+                },
+                {
+                    "O": "B",
+                    "Text": "Speaking of traveling abroad, 7 days would be appropriate!"
+                },
+                {
+                    "O": "C",
+                    "Text": "May probably get homesick if go on a long journey, 5 days are quite enough for me. "
+                },
+                {
+                    "O": "D",
+                    "Text": "Would be qppreciate to go on a 3-day trip if my boss agrees with that."
+                }
+            ]
+        },
+        {
+            "Title": "How do you view renting a car going on a road trip in Japan?",
+            "Answer": [
+                {
+                    "O": "A",
+                    "Text": "Once you start, you can't stop！A Japan Trip without renting cars might be awkward〜Renting cars is the best and the only choice! "
+                },
+                {
+                    "O": "B",
+                    "Text": "Have rent cars in Japan before〜Would like to try to drive to a new area next time!"
+                },
+                {
+                    "O": "C",
+                    "Text": "Have considered it before but don't have a driving license. Honestly speaking, I have always desired to rent a car traveling around Japan（Is there anyone who wanna give me a lift?）"
+                },
+                {
+                    "O": "D",
+                    "Text": "Have never imagined driving cars in Japan though, it seems to be much safer if do so once COVID-19 comes to an end. "
+                },
+                {
+                    "O": "E",
+                    "Text": "Driving is way too dangerous >< It would be better to take the MRT or trains instead."
+                }
+            ]
+        },
+        {
+            "Title": "Rental cars are all set! Who would you prefer to travel with?",
+            "Answer": [
+                {
+                    "O": "A",
+                    "Text": "None!Even if you travel alone, you can fully experience throughout Japan."
+                },
+                {
+                    "O": "B",
+                    "Text": "A perfect journey would never be completed without going with my boyfriend/girlfriend."
+                },
+                {
+                    "O": "C",
+                    "Text": "Tote bag with baby pram…I have no choice but to travel with my child."
+                },
+                {
+                    "O": "D",
+                    "Text": "I'm a good child who always takes grandparents on trips!"
+                },
+                {
+                    "O": "E",
+                    "Text": "Traveling with friends is a only way to fully enjoy your journey!"
+                }
+            ]
+        }
+    ]
+}

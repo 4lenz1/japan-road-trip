@@ -1,0 +1,49 @@
+{
+    "preview": {
+        "front_img": "../../common/img/area02/n_shisetsu_02.png",
+        "text01": "茅草屋之館",
+        "text02": "茅草屋之館坐落於在群山擁抱的大自然中，以高13公尺寬43公尺為日本第一的茅草房屋。除了提供住宿的服務外，還可以品嘗使用香菇、野菜等在地食材的宴席料理(需預約)，也別錯過當地職人的手打蕎麥麵!",
+        "id": "shisetsu02"
+    },
+    "pop_up": {
+        "info": {
+            "name": "茅草屋之館",
+            "add": "上伊那郡辰野町大字横川2766",
+            "tel": "",
+            "content": "茅草屋之館坐落於在群山擁抱的大自然中，以高13公尺寬43公尺為日本第一的茅草房屋。除了提供住宿的服務外，還可以品嘗使用香菇、野菜等在地食材的宴席料理(需預約)，也別錯過當地職人的手打蕎麥麵!"        },
+        "season": [
+            "春",
+            "夏",
+            "秋",
+            "冬"
+        ],
+        "course": [],
+        "site": "https://kayabukinoyakata.jp/",
+        "img": "../../common/img/area02/shisetsu_pop_02.jpg"
+    }
+},
+{
+    "preview": {
+        "front_img": "../../common/img/area02/n_shisetsu_14.png",
+        "text01": "信州大芝高原",
+        "text02": "蕎麥花通常是白色，但在這裡卻可以欣賞到粉色的蕎麥花。每年到了秋季，面積4.2公頃的廣闊花田就會被染上絕美粉色!",
+        "id": "shisetsu14"
+    },
+    "pop_up": {
+        "info": {
+            "name": "信州大芝高原",
+            "add": "上伊那郡南箕輪村2358-5",
+            "tel": "",
+            "content": "蕎麥花通常是白色，但在這裡卻可以欣賞到粉色的蕎麥花。每年到了秋季，面積4.2公頃的廣闊花田就會被染上絕美粉色!"
+        },
+        "season": [
+            "春",
+            "夏",
+            "秋",
+            "冬"
+        ],
+        "course": [],
+        "site": "https://oshiba-michinoeki.net/",
+        "img": "../../common/img/area02/shisetsu_pop_14.jpg"
+    }
+}

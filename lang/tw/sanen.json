@@ -1,0 +1,2056 @@
+{
+    "head": {
+        "title": "租車自駕 | 感受三河濱松的美食與文化",
+        "description": "在日本租車自駕方便快速，讓你輕鬆安排日本中部的深度之旅。從日本阿爾卑斯山脈到各式在地傳統美食，感受中部地區的無限魅力，今天就開始準備出發!"
+    },
+    "area01_01": {
+        "title": "享受在地美食與文化底蘊",
+        "area": "愛知・三河 / <span class=\"wbr\">静岡・浜松</span>",
+        "content": "從中部國際機場出發，走訪味噌的故鄉，尋找美食的起源。<br>在復古的茶屋內，一品抹茶的清香。<br>隱藏在蓊鬱中的神社，蔚藍海洋上的藝術之島，每一個角落都值得您細細品味。<br><br>準備好行囊與駕照，踏上這充滿魅力的土地吧!"
+    },
+    "area01_02": {
+        "area": "<span>選擇體驗活動</span><img src=\"../../common/img/area01/area01_title02.png\" width=\"\" height=\"\" alt=\"\" class=\"\">",
+        "tab": {
+            "tab_fukei": "絕美風景",
+            "tab_gurume": "在地美食",
+            "tab_shisetsu": "各式設施",
+            "tab_taiken": "趣味體驗"
+        },
+        "general": {
+            "recommand": "推薦前往季節",
+            "course": "建議行程天數",
+            "detail": "詳情請點閱這裡",
+            "btn_pop": "../../common/img/area01/btn_more.png"
+        },
+        "fukei": {
+            "section": "section-fukei",
+            "title": "三遠地區豐富的自然資源，壯闊的海景，<br>您千萬不能錯過! ",
+            "pc_img": "../../common/img/area01/hukei.png",
+            "sp_img": "../../common/img/area01/hukei_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_01.png",
+                        "text01": "三根山",
+                        "text02": "六月開始到七月上旬，約有7萬朵的繡球花盛開，又被稱之為「繡球花沿線」，繡球花的季節以外，因為較高的地理位置也可以到這裡享受眺望三河灣的自駕旅程。",
+                        "id": "hukei01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>三根山",
+                            "add": "西尾市東幡豆字入會山1-236",
+                            "tel": "",
+                            "content": "六月開始到七月上旬，約有7萬朵的繡球花盛開，又被稱之為「繡球花沿線」，繡球花的季節以外，因為較高的地理位置也可以到這裡享受眺望三河灣的自駕旅程。"
+                        },
+                        "season": [
+                            "夏"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "https://www.aichi-now.jp/tw/spots/detail/123/",
+                        "img": "../../common/img/area01/hukei_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_02.png",
+                        "text01": "連島沙洲之退潮露出的海灘",
+                        "text02": "退潮的時候可以步行到島上。能親身體驗到這種神祕的自然現象。",
+                        "id": "hukei02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>連島沙洲之退潮露出的海灘",
+                            "add": "〒444-0701 愛知縣西尾市東幡豆町小見行田20-3",
+                            "tel": "",
+                            "content": "退潮的時候可以步行到島上。能親身體驗到這種神祕的自然現象。"
+                        },
+                        "season": [
+                            "夏",
+                            "秋"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "http://nishiokanko.com/list/special/tonboro",
+                        "img": "../../common/img/area01/hukei_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_03.png",
+                        "text01": "佐久島",
+                        "text02": "作為一個充滿自然小島的同時也有許多裝置藝術散佈在島上，到這裡享受藝術巡禮，拍照打卡的悠閒時光吧!",
+                        "id": "hukei03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>佐久島",
+                            "add": "〒444-0416 愛知縣西尾市佐久島",
+                            "tel": "",
+                            "content": "作為一個充滿自然小島的同時也有許多裝置藝術散佈在島上，到這裡享受藝術巡禮，拍照打卡的悠閒時光吧!"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜"
+                        ],
+                        "site": "https://sakushima.com/",
+                        "img": "../../common/img/area01/hukei_pop_03.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_04.png",
+                        "text01": "宮崎海水浴場",
+                        "text02": "椰子樹隨風飄逸，充滿著南國度假氛圍的海邊。",
+                        "id": "hukei04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>宮崎海水浴場",
+                            "add": "〒444-0513 愛知縣西尾市吉良町宮崎",
+                            "tel": "",
+                            "content": "椰子樹隨風飄逸，充滿著南國度假氛圍的海邊。"
+                        },
+                        "season": [
+                            "夏"
+                        ],
+                        "course": [
+                            "2天1夜"
+                        ],
+                        "site": "http://nishiokanko.com/list/shop/miyazakikaisuiyokujyou",
+                        "img": "../../common/img/area01/hukei_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/sense-10-thumb.png",
+                        "text01": "弁天島海濱公園",
+                        "text02": "可以看見佇立於濱名湖上的紅色鳥居。夕陽更是夢幻般的場景。",
+                        "id": "hukei10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>静岡・浜松</span>弁天島海濱公園",
+                            "add": "〒431-0214　濱松市西區舞阪町弁天島3775-2",
+                            "tel": "",
+                            "content": "可以看見佇立於濱名湖上的紅色鳥居。夕陽更是夢幻般的場景。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "http://www.bentenjima.jp/",
+                        "img": "../../common/img/area01/sense-10.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_06.png",
+                        "text01": "LAGUNA MARINA（搭乘遊艇）",
+                        "text02": "附有能夠眺望MARINA的用餐休息大廳、個人烤肉庭園等精彩豐富區域。",
+                        "id": "hukei06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>LAGUNA MARINA（搭乘遊艇）",
+                            "add": "〒443-0014 愛知縣蒲郡市海陽町２-1",
+                            "tel": "",
+                            "content": "附有能夠眺望MARINA的用餐休息大廳、個人烤肉庭園等精彩豐富區域。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜"
+                        ],
+                        "site": "http://www.lagunamarina.co.jp/",
+                        "img": "../../common/img/area01/hukei_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_07.png",
+                        "text01": "竹島(八百富神社)",
+                        "text02": "竹島的整個島嶼就是神社內的區域。求姻緣也是相當有名的。",
+                        "id": "hukei07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>竹島(八百富神社)",
+                            "add": "〒443-0031　愛知縣蒲郡市竹島町3-15",
+                            "tel": "",
+                            "content": "竹島的整個島嶼就是神社內的區域。求姻緣也是相當有名的。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "3天2夜"
+                        ],
+                        "site": "http://www.gamagori.jp/look/detail_4_0_1_0_0.html",
+                        "img": "../../common/img/area01/hukei_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_08.png",
+                        "text01": "金剛寺 高野山真言宗弘法山",
+                        "text02": "位於標高100m左右，略微隆起的弘法山頂上，聳立著東洋第一大的安大師像。",
+                        "id": "hukei08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>金剛寺 高野山真言宗弘法山",
+                            "add": "〒443-0021 愛知縣蒲郡市三谷町南山１-9",
+                            "tel": "",
+                            "content": "位於標高100m左右，略微隆起的弘法山頂上，聳立著東洋第一大的安大師像。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "http://www.kongoji.com/",
+                        "img": "../../common/img/area01/hukei_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_09.png",
+                        "text01": "濱松花卉公園",
+                        "text02": "種植有10萬株的植物且高達3000多種類的世界之花的主題樂園。",
+                        "id": "hukei09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>静岡・浜松</span>濱松花卉公園",
+                            "add": "〒431-1209 静岡縣濱松市西區舘山寺町195番地",
+                            "tel": "",
+                            "content": "種植有10萬株的植物且高達3000多種類的世界之花的主題樂園。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "http://www.e-flowerpark.com/",
+                        "img": "../../common/img/area01/hukei_pop_09.jpg"
+                    }
+                }
+            ]
+        },
+        "gurume": {
+            "section": "section-gurume",
+            "title": "三遠地區得天獨厚的地形成就了這裡的各式在地美食。",
+            "pc_img": "../../common/img/area01/gurume.png",
+            "sp_img": "../../common/img/area01/gurume_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_01.png",
+                        "text01": "一色產鰻魚",
+                        "text02": "西尾市的「一色產鰻魚」生產量在日本國內數一數二，想品嘗鰻魚美味的話，西尾絕對是推薦名單之一。",
+                        "id": "gurume01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>一色產鰻魚",
+                            "add": "〒444-0414 愛知縣西尾市一色町藤江蛇池３０−３（兼光）",
+                            "tel": "",
+                            "content": "西尾市的「一色產鰻魚」生產量在日本國內數一數二，想品嘗鰻魚美味的話，西尾絕對是推薦名單之一。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "3天2夜"
+                        ],
+                        "site": "http://unaginokanemitsu.jp/gaiyou.html",
+                        "img": "../../common/img/area01/gurume_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_02.png",
+                        "text01": "nicoe",
+                        "text02": "由鰻魚派的老店春華堂所設立的甜點樂園。",
+                        "id": "gurume02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>静岡・浜松</span>nicoe",
+                            "add": "〒434-0046 静岡縣濱松市浜北區染地台６丁目７−11",
+                            "tel": "",
+                            "content": "由鰻魚派的老店春華堂所設立的甜點樂園。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://www.nicoe.jp/",
+                        "img": "../../common/img/area01/gurume_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_03.png",
+                        "text01": "岡崎味噌料理",
+                        "text02": "味增燉煮烏龍麵等，都是很令人期待的知名美食。",
+                        "id": "gurume03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>岡崎味噌料理",
+                            "add": "",
+                            "tel": "",
+                            "content": "味增燉煮烏龍麵等，都是很令人期待的知名美食。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "3天2夜",
+                            "4天3夜"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/gurume_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_04.png",
+                        "text01": "蒲郡烏龍麵",
+                        "text02": "濃厚蛤蜊高湯與海帶的香氣，美味鮮甜的當地特色烏龍麵。",
+                        "id": "gurume04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>蒲郡烏龍麵",
+                            "add": "",
+                            "tel": "",
+                            "content": "濃厚蛤蜊高湯與海帶的香氣，美味鮮甜的當地特色烏龍麵。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "3天2夜"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/gurume_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_05.png",
+                        "text01": "濱松餃子",
+                        "text02": "用平底鍋排列出圓形後再煎熟，再擺上豆芽菜作為點綴，這就是濱松餃子的特色。",
+                        "id": "gurume05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>静岡・浜松</span>濱松餃子",
+                            "add": "",
+                            "tel": "",
+                            "content": "用平底鍋排列出圓形後再煎熟，再擺上豆芽菜作為點綴，這就是濱松餃子的特色。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "3天2夜"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/gurume_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/gurume_06.png",
+                        "text01": "抹茶聖代(抹茶甜點)",
+                        "text02": "西尾在日本是有名的頂級抹茶產地。尤其是使用了「西尾抹茶」的聖代甜點更是必嘗美食。",
+                        "id": "gurume06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>抹茶聖代(抹茶甜點)",
+                            "add": "",
+                            "tel": "",
+                            "content": "西尾在日本是有名的頂級抹茶產地。尤其是使用了「西尾抹茶」的聖代甜點更是必嘗美食。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "4天3夜"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/gurume_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/food-07.png",
+                        "text01": "濱名湖鰻魚",
+                        "text02": "說到鰻魚就一定會想到濱松，濱松可以說是鰻魚的聖地。不只有相當多的名店，更吸引許多國內外的旅客到此品嘗鰻魚的美味。",
+                        "id": "gurume07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>濱名湖鰻魚",
+                            "add": "",
+                            "tel": "",
+                            "content": "說到鰻魚就一定會想到濱松，濱松可以說是鰻魚的聖地。不只有相當多的名店，更吸引許多國內外的旅客到此品嘗鰻魚的美味。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "",
+                        "img": "../../common/img/area01/food-07-thumb.jpg"
+                    }
+                }
+            ]
+        },
+        "shisetsu": {
+            "section": "section-shisetsu",
+            "title": "這裡不只有迷人的大自然，<br>各式有趣的設施也都會成為您難忘旅程的一部份!",
+            "pc_img": "../../common/img/area01/shisetsu.png",
+            "sp_img": "../../common/img/area01/shisetsu_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_01.png",
+                        "text01": "岡崎公園岡崎城",
+                        "text02": "被列為「日本櫻花知名景點100選」，並且能感受到濃厚日本文化。",
+                        "id": "shisetsu01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>岡崎公園岡崎城",
+                            "add": "〒444-0052 愛知縣岡崎市康生町 ５６１ １",
+                            "tel": "",
+                            "content": "被列為「日本櫻花知名景點100選」，並且能感受到濃厚日本文化。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "3天2夜"
+                        ],
+                        "site": "https://okazaki-kanko.jp/zh_TW",
+                        "img": "../../common/img/area01/shisetsu_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_02.png",
+                        "text01": "三河工藝玻璃美術館",
+                        "text02": "2000年被金氏世界紀錄認定的巨型萬花筒「SPHERE」、還有充滿張力的大面積鏡子的雕刻鏡房間,能體驗到「四季」的美術館。除了參觀館內設施外，也可以體驗製作玻璃相關工藝品!",
+                        "id": "shisetsu02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>三河工藝玻璃美術館",
+                            "add": "〒444-0326 愛知縣西尾市富山町東鄉５",
+                            "tel": "",
+                            "content": "2000年被金氏世界紀錄認定的巨型萬花筒「SPHERE」、還有充滿張力的大面積鏡子的雕刻鏡房間,能體驗到「四季」的美術館。除了參觀館內設施外，也可以體驗製作玻璃相關工藝品!"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "3天2夜"
+                        ],
+                        "site": "http://mikawakougei.com/en/index.html",
+                        "img": "../../common/img/area01/shisetsu_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_03.png",
+                        "text01": "HAZUFORNIA BEACH HOUSE",
+                        "text02": "寺部海水浴場前的海邊小屋。在享受海景的同時品嘗在地美味料理吧!也可以租用水上運動的相關用品。",
+                        "id": "shisetsu03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>HAZUFORNIA BEACHHOUSE",
+                            "add": "〒444-0703 愛知縣西尾市寺部町下宇頭73-4",
+                            "tel": "",
+                            "content": "寺部海水浴場前的海邊小屋。在享受海景的同時品嘗在地美味料理吧!也可以租用水上運動的相關用品。"
+                        },
+                        "season": [
+                            "夏"
+                        ],
+                        "course": [],
+                        "site": "https://hazufornia-beachhouse.com/",
+                        "img": "../../common/img/area01/shisetsu_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_04.png",
+                        "text01": "舊近衛邸",
+                        "text02": "從京都移建的公家・近衛家的住宅。可以放鬆的欣賞日式庭園景觀，也有提供抹茶的服務。",
+                        "id": "shisetsu04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>舊近衛邸",
+                            "add": "〒445-0864 愛知縣西尾市錦城町２３１-1",
+                            "tel": "",
+                            "content": "從京都移建的公家・近衛家的住宅。可以放鬆的欣賞日式庭園景觀，也有提供抹茶的服務。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "http://nishiokanko.com/list/shop/konoetei",
+                        "img": "../../common/img/area01/shisetsu_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_05.png",
+                        "text01": "岩瀬文庫",
+                        "text02": "西尾市岩瀨文庫收藏有包含重要文化財產的各式古典書籍、近代實用書等，各種類型以及各個時代的藏書保存有約8萬餘本‧是日本第一件公開的古書博物館。",
+                        "id": "shisetsu05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>岩瀬文庫",
+                            "add": "〒445-0847 愛知縣西尾市龜澤町４８０",
+                            "tel": "",
+                            "content": "西尾市岩瀨文庫收藏有包含重要文化財產的各式古典書籍、近代實用書等，各種類型以及各個時代的藏書保存有約8萬餘本‧是日本第一件公開的古書博物館。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "https://iwasebunko.jp/",
+                        "img": "../../common/img/area01/shisetsu_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_06.png",
+                        "text01": "拉格娜登堡",
+                        "text02": "夏季是水上樂園，冬季也會舉辦燈光裝置藝術。一年四季都會舉辦各式精采活動。",
+                        "id": "shisetsu06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>拉格娜登堡",
+                            "add": "〒443-0014 愛知縣蒲郡市海陽町２丁目３-1",
+                            "tel": "",
+                            "content": "夏季是水上樂園，冬季也會舉辦燈光裝置藝術。一年四季都會舉辦各式精采活動。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://www.lagunatenbosch.co.jp/laguna/china/index.html",
+                        "img": "../../common/img/area01/shisetsu_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_07.png",
+                        "text01": "魚市場",
+                        "text02": "很多美味且經濟實惠的店。壽司、海鮮丼、炸海鮮天婦羅等，都能用便宜的價格品嚐到。",
+                        "id": "shisetsu07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>魚市場",
+                            "add": "〒443-0014 愛知縣蒲郡市海陽町２丁目３-1",
+                            "tel": "",
+                            "content": "很多美味且經濟實惠的店。壽司、海鮮丼、炸海鮮天婦羅等，都能用便宜的價格品嚐到。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "",
+                        "img": "../../common/img/area01/shisetsu_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_08.png",
+                        "text01": "竹島水族館",
+                        "text02": "雖然外觀看起來不太出色，但內容其實相當獨特，所以擁有著超高人氣度。深海生物的展示數量則是日本第一！",
+                        "id": "shisetsu08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>竹島水族館",
+                            "add": "〒443-0031 愛知縣蒲郡市竹島町１-6",
+                            "tel": "",
+                            "content": "雖然外觀看起來不太出色，但內容其實相當獨特，所以擁有著超高人氣度。深海生物的展示數量則是日本第一！"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "http://www.city.gamagori.lg.jp/site/takesui/",
+                        "img": "../../common/img/area01/shisetsu_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_09.png",
+                        "text01": "海邊的文學紀念館",
+                        "text02": "緩慢沉穩的的氛圍，從和室就能欣賞到竹島的美麗風景。",
+                        "id": "shisetsu09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>海邊的文學紀念館",
+                            "add": "〒443-0031 愛知縣蒲郡市竹島町１５−６２",
+                            "tel": "",
+                            "content": "緩慢沉穩的的氛圍，從和室就能欣賞到竹島的美麗風景。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜"
+                        ],
+                        "site": "http://www.gamagori.jp/look/detail_61_1_14_0_0.html",
+                        "img": "../../common/img/area01/shisetsu_pop_09.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_10.png",
+                        "text01": "蒲郡海鮮市場",
+                        "text02": "販售在當地的三河灣所捕獲的新鮮海產。除了海鮮之外也備齊了其他豐富的三河特產物。",
+                        "id": "shisetsu10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>蒲郡海鮮市場",
+                            "add": "〒443-0038 愛知縣蒲郡市拾石町淺岡４７−１",
+                            "tel": "",
+                            "content": "販售在當地的三河灣所捕獲的新鮮海產。除了海鮮之外也備齊了其他豐富的三河特產物。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "http://www.g-kaisenichiba.com/",
+                        "img": "../../common/img/area01/shisetsu_pop_10.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_11.png",
+                        "text01": "奇怪旅館",
+                        "text02": "「史上第一個由機器人來接待客人的飯店」，被金氏世界紀錄所認可之時下的人氣話題飯店。",
+                        "id": "shisetsu11"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>奇怪旅館",
+                            "add": "〒443-0014 愛知縣蒲郡市海陽町１丁目4番1号",
+                            "tel": "",
+                            "content": "「史上第一個由機器人來接待客人的飯店」，被金氏世界紀錄所認可之時下的人氣話題飯店。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "http://www.h-n-h.jp/tw/",
+                        "img": "../../common/img/area01/shisetsu_pop_11.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_12.png",
+                        "text01": "館山寺纜車+展望台",
+                        "text02": "搭乘纜車渡過湖水，前往大草山的山頂途中，就能欣賞到眼前的360度寬闊壯觀的美麗全景。",
+                        "id": "shisetsu12"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>静岡・浜松</span>館山寺纜車+展望台",
+                            "add": "〒431-1209 静岡縣濱松市西區舘山寺町1891",
+                            "tel": "",
+                            "content": "搭乘纜車渡過湖水，前往大草山的山頂途中，就能欣賞到眼前的360度寬闊壯觀的美麗全景。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "3天2夜"
+                        ],
+                        "site": "https://www.kanzanji-ropeway.jp/tw/",
+                        "img": "../../common/img/area01/shisetsu_pop_12.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_13.png",
+                        "text01": "濱松水果公園時之栖",
+                        "text02": "可以體驗採收新鮮水果的農園，盡情享受田園景觀",
+                        "id": "shisetsu13"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>静岡・浜松</span>濱松水果公園時之栖",
+                            "add": "〒431-2102 静岡縣濱松市北區都田町４２６３",
+                            "tel": "",
+                            "content": "可以體驗採收新鮮水果的農園，盡情享受田園景觀"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://www.inhamamatsu.com/activity/fruit-park-tokinosumika.php",
+                        "img": "../../common/img/area01/shisetsu_pop_13.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_14.png",
+                        "text01": "溫暖之森",
+                        "text02": "仿佛就像置身在童話故事裡，沉穩且不可思議的空間。是濱名湖的人氣的觀光景點。",
+                        "id": "shisetsu14"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>静岡・浜松</span>溫暖之森",
+                            "add": "〒431-1115　静岡縣濱松市西區和地町2949",
+                            "tel": "",
+                            "content": "仿佛就像置身在童話故事裡，沉穩且不可思議的空間。是濱名湖的人氣的觀光景點。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "3天2夜"
+                        ],
+                        "site": "http://www.nukumori.jp/",
+                        "img": "../../common/img/area01/shisetsu_pop_14.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_15.png",
+                        "text01": "溫泉旅館",
+                        "text02": "從名古屋出發一小時內，就能抵達愛知的人氣溫泉聖地。",
+                        "id": "shisetsu15"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>溫泉旅館",
+                            "add": "",
+                            "tel": "",
+                            "content": "從名古屋出發一小時內，就能抵達愛知的人氣溫泉聖地。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "",
+                        "img": "../../common/img/area01/shisetsu_pop_15.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/shisetsu_16.png",
+                        "text01": "館山寺溫泉",
+                        "text02": "位於靜岡縣濱名湖的館山寺溫泉。從東京‧大阪搭乘新幹線前往大約只要一個半小時就能抵達。是眾所皆知交通很方便的溫泉地點。",
+                        "id": "shisetsu16"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>静岡・浜松</span>館山寺溫泉",
+                            "add": "",
+                            "tel": "",
+                            "content": "位於靜岡縣濱名湖的館山寺溫泉。從東京‧大阪搭乘新幹線前往大約只要一個半小時就能抵達。是眾所皆知交通很方便的溫泉地點。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "https://hamanako-kanzanji.com/tw/",
+                        "img": "../../common/img/area01/shisetsu_pop_16.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/food-17-thumb.png",
+                        "text01": "鰻魚派工廠",
+                        "text02": "製作濱松代表性伴手禮「鰻魚派」的工廠。在這裡不僅可以參觀工廠內部，還有咖啡廳以及鰻魚派所製成的甜點可以享用。",
+                        "id": "gurume08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>鰻魚派工廠 ",
+                            "add": "〒432-8006　濱松市西區大久保町748-51",
+                            "tel": "",
+                            "content": "製作濱松代表性伴手禮「鰻魚派」的工廠。在這裡不僅可以參觀工廠內部，還有咖啡廳以及鰻魚派所製成的甜點可以享用。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "http://www.unagipai-factory.jp/",
+                        "img": "../../common/img/area01/food-17.jpg"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_04.png",
+                        "text01": "稻荷山茶園公園&茶園",
+                        "text02": "在西尾市西部的矢作川附近稍高的丘陵地公園，站在高台的公園就能俯瞰美麗綠意延伸的茶田。",
+                        "id": "taiken04"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>稻荷山茶園公園&amp;茶園",
+                            "add": "〒445-0894 愛知縣西尾市上町稻荷山５",
+                            "tel": "",
+                            "content": "在西尾市西部的矢作川附近稍高的丘陵地公園，站在高台的公園就能俯瞰美麗綠意延伸的茶田。"
+                        },
+                        "season": [
+                            "春"
+                        ],
+                        "course": [],
+                        "site": "http://nishiokanko.com/list/shop/inariyama",
+                        "img": "../../common/img/area01/taiken_pop_04.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/hukei_05.png",
+                        "text01": "JA西三河 西尾市休憩農園‧玫瑰園",
+                        "text02": "這裡的玫瑰園內植有約200種，3500株以上的玫瑰。這裡還有各式店家，從園藝材料、新鮮農作物、當地的特產品等各式商品也都相當齊全。",
+                        "id": "hukei05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>JA西三河 西尾市休憩農園‧玫瑰園",
+                            "add": "〒445-0056 愛知縣西尾市齊藤町大割２８",
+                            "tel": "",
+                            "content": "這裡的玫瑰園內植有約200種，3500株以上的玫瑰。這裡還有各式店家，從園藝材料、新鮮農作物、當地的特產品等各式商品也都相當齊全。"
+                        },
+                        "season": [
+                            "春"
+                        ],
+                        "course": [],
+                        "site": "http://www.ja-ikoi.com/",
+                        "img": "../../common/img/area01/hukei_pop_05.png"
+                    }
+                }
+            ]
+        },
+        "taiken": {
+            "section": "section-taiken",
+            "title": "走進當地人的生活,無論是當季水果採收，<br>或是美食製作，都能感受到三遠地區的獨特魅力。",
+            "pc_img": "../../common/img/area01/taiken.png",
+            "sp_img": "../../common/img/area01/taiken_sp.png",
+            "content": [
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_01.png",
+                        "text01": "藍莓農園岡崎",
+                        "text02": "美麗的自然風景。自然培育的40個種類，1300株的成熟藍莓最為推薦。",
+                        "id": "taiken01"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>藍莓農園岡崎",
+                            "add": "〒444-3515 愛知縣岡崎市桑谷町猿口９８",
+                            "tel": "",
+                            "content": "美麗的自然風景。自然培育的40個種類，1300株的成熟藍莓最為推薦。"
+                        },
+                        "season": [
+                            "夏"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "https://blueberryokazaki.com/",
+                        "img": "../../common/img/area01/taiken_pop_01.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_02.png",
+                        "text01": "男川捕魚",
+                        "text02": "春天到夏天時期，可以捕魚與烤肉。秋天到冬天時期，可以用當地額田產蕎麥麵粉來體驗做手打蕎麥麵。",
+                        "id": "taiken02"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>男川捕魚",
+                            "add": "〒444-3617 愛知縣岡崎市淡渕町日向23",
+                            "tel": "",
+                            "content": "春天到夏天時期，可以捕魚與烤肉。秋天到冬天時期，可以用當地額田產蕎麥麵粉來體驗做手打蕎麥麵。"
+                        },
+                        "season": [
+                            "春",
+                            "夏"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "https://www.aichi-now.jp/tw/spots/detail/1246/",
+                        "img": "../../common/img/area01/taiken_pop_02.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_03.png",
+                        "text01": "味噌工廠",
+                        "text02": "人氣的工廠見學，不需要事先預約就能參加，對觀光客來說也是很方便的一點。工廠見學完後，還可以試吃八丁味增的味增湯、味增蒟蒻串等。",
+                        "id": "taiken03"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>味噌工廠",
+                            "add": "",
+                            "tel": "",
+                            "content": "人氣的工廠見學，不需要事先預約就能參加，對觀光客來說也是很方便的一點。工廠見學完後，還可以試吃八丁味增的味增湯、味增蒟蒻串等。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜",
+                            "3天2夜"
+                        ],
+                        "site": "http://www.kakukyu.jp/global/english.asp",
+                        "img": "../../common/img/area01/taiken_pop_03.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_10.png",
+                        "text01": "濱名湖水上活動",
+                        "text02": "靜岡的濱松市，有「海上運動聖地」的稱號。海、湖水、河川由這三點所聚集成的一個小鎮，在日本是屈指可數的得天獨厚聖地。",
+                        "id": "taiken10"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>静岡・浜松</span>濱名湖水上活動",
+                            "add": "",
+                            "tel": "",
+                            "content": "靜岡的濱松市，有「海上運動聖地」的稱號。海、湖水、河川由這三點所聚集成的一個小鎮，在日本是屈指可數的得天獨厚聖地。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/taiken_pop_10.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_05.png",
+                        "text01": "竹島手藝中心",
+                        "text02": "三河木棉的手工紡織體驗。另外也有販售手工作品。",
+                        "id": "taiken05"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>竹島手藝中心",
+                            "add": "〒443-0031 愛知縣蒲郡市竹島町２",
+                            "tel": "",
+                            "content": "三河木棉的手工紡織體驗。另外也有販售手工作品。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "http://www.gamagori.jp/play/detail_87_0_8_0_0.html",
+                        "img": "../../common/img/area01/taiken_pop_05.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_06.png",
+                        "text01": "蒲郡橘子公園",
+                        "text02": "一年的季節當中，都能享受到採各式各樣的水果之樂趣。",
+                        "id": "taiken06"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>蒲郡橘子公園",
+                            "add": "〒443-0002 愛知縣蒲郡市 蒲郡市清田町小栗見１−９３",
+                            "tel": "",
+                            "content": "一年的季節當中，都能享受到採各式各樣的水果之樂趣。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "4天3夜"
+                        ],
+                        "site": "http://www.orepa.jp/",
+                        "img": "../../common/img/area01/taiken_pop_06.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_07.png",
+                        "text01": "濱名湖遊覽船",
+                        "text02": "乗坐在安穩的船上，享受湖上遊覽的樂趣，並且能眺望四季的美麗景觀。",
+                        "id": "taiken07"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>静岡・浜松</span>濱名湖遊覽船",
+                            "add": "〒431-1209 濱松市西區舘山寺町2226-1",
+                            "tel": "",
+                            "content": "乗坐在安穩的船上，享受湖上遊覽的樂趣，並且能眺望四季的美麗景觀。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [],
+                        "site": "https://www.hamanako-yuransen.com/",
+                        "img": "../../common/img/area01/taiken_pop_07.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_08.png",
+                        "text01": "抹茶(工廠參觀、石臼研磨體驗)",
+                        "text02": "可以透過工廠見學參觀抹茶的製作過程。也可以實際體驗抹茶的石臼研磨，製作屬於自己地一無二的抹茶吧!",
+                        "id": "taiken08"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>抹茶‧石臼研磨體驗",
+                            "add": "",
+                            "tel": "",
+                            "content": "可以透過工廠見學參觀抹茶的製作過程。也可以實際體驗抹茶的石臼研磨，製作屬於自己地一無二的抹茶吧!"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜"
+                        ],
+                        "site": "",
+                        "img": "../../common/img/area01/taiken_pop_08.png"
+                    }
+                },
+                {
+                    "preview": {
+                        "front_img": "../../common/img/area01/taiken_09.png",
+                        "text01": "海邊BBQ",
+                        "text02": "在開放感十足的帳篷下吹著舒服的海風，能充分享受度假的氛圍。",
+                        "id": "taiken09"
+                    },
+                    "pop_up": {
+                        "info": {
+                            "name": "<span>愛知・三河</span>海邊BBQ",
+                            "add": "〒443-0014 愛知縣蒲郡市海陽町2-39",
+                            "tel": "",
+                            "content": "在開放感十足的帳篷下吹著舒服的海風，能充分享受度假的氛圍。"
+                        },
+                        "season": [
+                            "春",
+                            "夏",
+                            "秋",
+                            "冬"
+                        ],
+                        "course": [
+                            "2天1夜"
+                        ],
+                        "site": "https://seaside-magic.com/",
+                        "img": "../../common/img/area01/taiken_pop_09.png"
+                    }
+                }
+            ]
+        }
+    },
+    "area01_03": {
+        "title": "自駕行程推薦",
+        "tab_btn": {
+            "tab_1": "<span>2天1夜（必吃美食・在地享受）</span><span class=\"sp\">2天1夜<br>（美食篇）",
+            "tab_2": "<span>2天1夜（迷人海景・愜意風光）</span><span class=\"sp\">2天1夜<br>（海辺篇）",
+            "tab_3": "3天2夜",
+            "tab_4": "4天3夜"
+        },
+        "note": "※由於是範例行程，出發與抵達中部國際機場的時間， 請依照搭乘的航空公司、旅遊情況等進行調整。",
+        "drive": [
+            {
+                "map_image": "../../common/img/area01/2days_food.png",
+                "course": {
+                    "title": "2天1夜<span>（必吃美食・在地享受）</span>",
+                    "description": "從傳統點心到來自大海的美味，每一樣味蕾上的享受都是來自在地食材的新鮮，<br>在地人對手藝的堅持。從食物看見三河與濱松的文化傳承。",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "約60分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am800.png",
+                                            "alt": "8:00AM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "在機場租車後即可出發。",
+                                        "pc_image": "../../common/img/area01/img_dep.png",
+                                        "sp_image": "../../common/img/area01/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>岡<br>崎</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "約10分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am900.png",
+                                            "alt": ""
+                                        },
+                                        "title": "味噌工廠",
+                                        "text": "人氣的工廠見學，不需要事先預約就能參加，對觀光客來說也是很方便的一點。工廠見學完後，還可以試吃八丁味增的味增湯、味增蒟蒻串等。",
+                                        "pc_image": "../../common/img/area01/2-1f_01.png",
+                                        "sp_image": "../../common/img/area01/2-1f_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "約30分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "岡崎味噌料理",
+                                        "text": "味增燉煮烏龍麵等，都是很令人期待的知名美食。",
+                                        "pc_image": "../../common/img/area01/2-1f_02.png",
+                                        "sp_image": "../../common/img/area01/2-1f_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>西<br>尾</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "約50分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "抹茶聖代",
+                                        "text": "西尾在日本是有名的頂級抹茶產地。",
+                                        "pc_image": "../../common/img/area01/2-1f_03.png",
+                                        "sp_image": "../../common/img/area01/2-1f_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "約50分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1100.png",
+                                            "alt": ""
+                                        },
+                                        "title": "抹茶(工廠參觀、石臼研磨體驗)",
+                                        "text": "可以透過工廠見學參觀抹茶的製作過程。也可以實際體驗抹茶的石臼研磨，製作屬於自己地一無二的抹茶吧!",
+                                        "pc_image": "../../common/img/area01/2-1f_04.png",
+                                        "sp_image": "../../common/img/area01/2-1f_04.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last2\"><span>蒲<br>郡</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "約10分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "一色產鰻魚",
+                                        "text": "在西尾市西部的矢作川附近，位於矢作川左岸的稍微高的丘陵地，站在高台的公園就能俯瞰美麗綠意延伸的茶田。",
+                                        "pc_image": "../../common/img/area01/2-1f_05.png",
+                                        "sp_image": "../../common/img/area01/2-1f_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "約60分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1700.png",
+                                            "alt": ""
+                                        },
+                                        "title": "蒲郡烏龍麵",
+                                        "text": "濃厚蛤蜊高湯與海帶的香氣，美味鮮甜的當地特色烏龍麵。",
+                                        "pc_image": "../../common/img/area01/2-1f_06.png",
+                                        "sp_image": "../../common/img/area01/2-1f_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "抵達後請在機場還車。",
+                                        "pc_image": "../../common/img/area01/img_arr.png",
+                                        "sp_image": "../../common/img/area01/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area01/2days_sea.png",
+                "course": {
+                    "title": "2天1夜<span>（迷人海景・愜意風光）</span>",
+                    "description": "三河與濱松地區有著得天獨厚的海景魅力，沿著三河灣感受海風吹拂，<br>享受藝術之島的閒適，海邊神社的絕美風光。每一處都有著不能錯過的景緻。",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "約90分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am830.png",
+                                            "alt": "8:30AM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "在機場租車後即可出發。",
+                                        "pc_image": "../../common/img/area01/img_dep.png",
+                                        "sp_image": "../../common/img/area01/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>西<br>尾</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "約20分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "佐久島",
+                                        "text": "作為一個充滿自然小島的同時也有許多裝置藝術散佈在島上，到這裡享受藝術巡禮，拍照打卡的悠閒時光吧!",
+                                        "pc_image": "../../common/img/area01/2-1s_01.png",
+                                        "sp_image": "../../common/img/area01/2-1s_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "約40分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "宮崎海水浴場",
+                                        "text": "椰子樹隨風飄逸，充滿著南國度假氛圍的海邊。",
+                                        "pc_image": "../../common/img/area01/2-1s_02.png",
+                                        "sp_image": "../../common/img/area01/2-1s_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last4\"><span>蒲<br>郡</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "約15分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "海邊BBQ",
+                                        "text": "在開放感十足的帳篷下吹著舒服的海風，能充分享受度假的氛圍。",
+                                        "pc_image": "../../common/img/area01/2-1s_03.png",
+                                        "sp_image": "../../common/img/area01/2-1s_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "約5分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1100.png",
+                                            "alt": ""
+                                        },
+                                        "title": "竹島(八百富神社)",
+                                        "text": "竹島的整個島嶼就是神社內的區域。求姻緣也是相當有名的。",
+                                        "pc_image": "../../common/img/area01/2-1s_04.png",
+                                        "sp_image": "../../common/img/area01/2-1s_04.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "約15分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "海邊的文學紀念館",
+                                        "text": "緩慢沉穩的的氛圍，從和室就能欣賞到竹島的美麗風景。",
+                                        "pc_image": "../../common/img/area01/2-1s_05.png",
+                                        "sp_image": "../../common/img/area01/2-1s_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "約6分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "拉格娜登堡",
+                                        "text": "夏季是水上樂園，冬季也會舉辦燈光裝置藝術。一年四季都會舉辦各式精采活動。",
+                                        "pc_image": "../../common/img/area01/2-1s_06.png",
+                                        "sp_image": "../../common/img/area01/2-1s_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1700.png",
+                                            "alt": "17:00PM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "抵達後請在機場還車。",
+                                        "pc_image": "../../common/img/area01/img_arr.png",
+                                        "sp_image": "../../common/img/area01/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area01/3days.png",
+                "course": {
+                    "title": "3天2夜",
+                    "description": "走進古老的城蹟，島上的神社，繽紛的美術館，感受日本文化的魅力，<br>三河與濱松地區的私房美食也幫您一次收集!",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "約100分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am800.png",
+                                            "alt": "8:00AM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "在機場租車後即可出發。",
+                                        "pc_image": "../../common/img/area01/img_dep.png",
+                                        "sp_image": "../../common/img/area01/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>浜<br>松</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "約11分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "館山寺纜車+展望台",
+                                        "text": "搭乘纜車渡過湖水，前往大草山的山頂途中，就能欣賞到眼前的360度寬闊壯觀的美麗全景。",
+                                        "pc_image": "../../common/img/area01/3-2_01.png",
+                                        "sp_image": "../../common/img/area01/3-2_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "約25分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "溫暖之森",
+                                        "text": "仿佛就像置身在童話故事裡，沉穩且不可思議的空間。是濱名湖的人氣的觀光景點。",
+                                        "pc_image": "../../common/img/area01/3-2_02.png",
+                                        "sp_image": "../../common/img/area01/3-2_02.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "約70分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1700.png",
+                                            "alt": ""
+                                        },
+                                        "title": "濱松餃子",
+                                        "text": "用平底鍋排列出圓形後再煎熟，再擺上豆芽菜作為點綴，這就是濱松餃子的特色。",
+                                        "pc_image": "../../common/img/area01/3-2_03.png",
+                                        "sp_image": "../../common/img/area01/3-2_03.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>蒲<br>郡</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "10分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "竹島(八百富神社)",
+                                        "text": "竹島的整個島嶼就是神社內的區域。求姻緣也是相當有名的。",
+                                        "pc_image": "../../common/img/area01/3-2_04.png",
+                                        "sp_image": "../../common/img/area01/3-2_04.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "約35分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "蒲郡烏龍麵",
+                                        "text": "濃厚蛤蜊高湯與海帶的香氣，美味鮮甜的當地特色烏龍麵。",
+                                        "pc_image": "../../common/img/area01/3-2_05.png",
+                                        "sp_image": "../../common/img/area01/3-2_05.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>西<br>尾</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "約15分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1500.png",
+                                            "alt": ""
+                                        },
+                                        "title": "三河工藝玻璃美術館",
+                                        "text": "2000年被金氏世界紀錄認定的巨型萬花筒「SPHERE」、還有充滿張力的大面積鏡子的雕刻鏡房間,能體驗到「四季」的美術館。除了參觀館內設施外，也可以體驗製作玻璃相關工藝品!",
+                                        "pc_image": "../../common/img/area01/3-2_06.png",
+                                        "sp_image": "../../common/img/area01/3-2_06.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_07.png",
+                                            "alt": "07",
+                                            "ride": "約45分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "一色產鰻魚",
+                                        "text": "在西尾市西部的矢作川附近，位於矢作川左岸的稍微高的丘陵地，站在高台的公園就能俯瞰美麗綠意延伸的茶田。",
+                                        "pc_image": "../../common/img/area01/3-2_07.png",
+                                        "sp_image": "../../common/img/area01/3-2_07.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last3\"><span>岡<br>崎</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_08.png",
+                                            "alt": "08",
+                                            "ride": "約1分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1100.png",
+                                            "alt": ""
+                                        },
+                                        "title": "岡崎公園岡崎城",
+                                        "text": "被列為「日本櫻花知名景點100選」，並且能感受到濃厚日本文化。",
+                                        "pc_image": "../../common/img/area01/3-2_08.png",
+                                        "sp_image": "../../common/img/area01/3-2_08.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_09.png",
+                                            "alt": "09",
+                                            "ride": "約10分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "味噌工廠",
+                                        "text": "人氣的工廠見學，不需要事先預約就能參加，對觀光客來說也是很方便的一點。工廠見學完後，還可以試吃八丁味增的味增湯、味增蒟蒻串等。",
+                                        "pc_image": "../../common/img/area01/3-2_09.png",
+                                        "sp_image": "../../common/img/area01/3-2_09.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_10.png",
+                                            "alt": "10",
+                                            "ride": "約60分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "岡崎味噌料理",
+                                        "text": "味增燉煮烏龍麵等，都是很令人期待的知名美食。",
+                                        "pc_image": "../../common/img/area01/3-2_10.png",
+                                        "sp_image": "../../common/img/area01/3-2_10.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "抵達後請在機場還車。",
+                                        "pc_image": "../../common/img/area01/img_arr.png",
+                                        "sp_image": "../../common/img/area01/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            {
+                "map_image": "../../common/img/area01/4days.png",
+                "course": {
+                    "title": "4天3夜",
+                    "description": "租車走訪三河與濱松地區只有在地人知道的景點與美食。佇立海上的鳥居，<br>壯闊的濱名湖，療癒的溫泉，自駕暢遊日本中部達人就是你!",
+                    "schudle": [
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": "約60分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am900.png",
+                                            "alt": "9:00AM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "在機場租車後即可出發。",
+                                        "pc_image": "../../common/img/area01/img_dep.png",
+                                        "sp_image": "../../common/img/area01/img_dep.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><span>岡<br>崎</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_01.png",
+                                            "alt": "01",
+                                            "ride": "約25分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "藍莓農園岡崎",
+                                        "text": "美麗的自然風景。自然培育的40個種類，1300株的成熟藍莓最為推薦。",
+                                        "pc_image": "../../common/img/area01/4-3_01.png",
+                                        "sp_image": "../../common/img/area01/4-3_01.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_02.png",
+                                            "alt": "02",
+                                            "ride": "約30分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "岡崎味噌料理",
+                                        "text": "味增燉煮烏龍麵等，都是很令人期待的知名美食。",
+                                        "pc_image": "../../common/img/area01/4-3_02.png",
+                                        "sp_image": "../../common/img/area01/4-3_02.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s02\"><span>西<br>尾</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_03.png",
+                                            "alt": "03",
+                                            "ride": "約50分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "男川捕魚",
+                                        "text": "春天到夏天時期，可以捕魚與烤肉。秋天到冬天時期，可以用當地額田產蕎麥麵粉來體驗做手打蕎麥麵。",
+                                        "pc_image": "../../common/img/area01/4-3_03.png",
+                                        "sp_image": "../../common/img/area01/4-3_03.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_04.png",
+                                            "alt": "04",
+                                            "ride": "約35分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1100.png",
+                                            "alt": ""
+                                        },
+                                        "title": "三根山",
+                                        "text": "六月開始到七月上旬，約有7萬朵的繡球花盛開，又被稱之為「繡球花沿線」",
+                                        "pc_image": "../../common/img/area01/4-3_04.png",
+                                        "sp_image": "../../common/img/area01/4-3_04.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_05.png",
+                                            "alt": "05",
+                                            "ride": "約30分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "岩瀬文庫",
+                                        "text": "西尾市岩瀨文庫是重要的文化財產，包含從古典書籍到近代實用書等，範圍很大的分類與時代的藏書，約有8萬餘本保存･公開的書籍之博物館。",
+                                        "pc_image": "../../common/img/area01/4-3_05.png",
+                                        "sp_image": "../../common/img/area01/4-3_05.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_06.png",
+                                            "alt": "06",
+                                            "ride": "約30分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1400.png",
+                                            "alt": ""
+                                        },
+                                        "title": "連島沙洲之退潮露出的海滩",
+                                        "text": "退潮的時候可以步行到島上。能親身體驗到這種神祕的自然現象。",
+                                        "pc_image": "../../common/img/area01/4-3_06.png",
+                                        "sp_image": "../../common/img/area01/4-3_06.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s07\"><span>蒲<br>郡</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_07.png",
+                                            "alt": "07",
+                                            "ride": "約35分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1700.png",
+                                            "alt": ""
+                                        },
+                                        "title": "抹茶聖代",
+                                        "text": "西尾在日本是有名的頂級抹茶產地。",
+                                        "pc_image": "../../common/img/area01/4-3_07.png",
+                                        "sp_image": "../../common/img/area01/4-3_07.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_08.png",
+                                            "alt": "08",
+                                            "ride": "約15分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "蒲郡橘子公園",
+                                        "text": "一年的季節當中，都能享受到採各式各樣的水果之樂趣。",
+                                        "pc_image": "../../common/img/area01/4-3_08.png",
+                                        "sp_image": "../../common/img/area01/4-3_08.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_09.png",
+                                            "alt": "09",
+                                            "ride": "約15分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1200.png",
+                                            "alt": ""
+                                        },
+                                        "title": "竹島手藝中心",
+                                        "text": "三河木棉的手工紡織體驗。另外也有販售手工作品。",
+                                        "pc_image": "../../common/img/area01/4-3_09.png",
+                                        "sp_image": "../../common/img/area01/4-3_09.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_10.png",
+                                            "alt": "10",
+                                            "ride": "約20分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "蒲郡海鮮市場",
+                                        "text": "販售在當地的三河灣所捕獲的新鮮海產。除了海鮮之外也備齊了其他豐富的三河特產物。",
+                                        "pc_image": "../../common/img/area01/4-3_10.png",
+                                        "sp_image": "../../common/img/area01/4-3_10.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s_last4\"><span>浜<br>松</span></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_11.png",
+                                            "alt": "11",
+                                            "ride": "約60分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1800.png",
+                                            "alt": ""
+                                        },
+                                        "title": "奇怪旅館",
+                                        "text": "「史上第一個由機器人來接待客人的飯店」，被金氏世界紀錄所認可之時下的人氣話題飯店。",
+                                        "pc_image": "../../common/img/area01/4-3_11.png",
+                                        "sp_image": "../../common/img/area01/4-3_11.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_12.png",
+                                            "alt": "12",
+                                            "ride": "約15分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/am1000.png",
+                                            "alt": ""
+                                        },
+                                        "title": "濱名湖水上活動",
+                                        "text": "靜岡的濱松市，有「海上運動聖地」的稱號。海、湖水、河川由這三點所聚集成的一個小鎮，在日本是屈指可數的得天獨厚聖地。",
+                                        "pc_image": "../../common/img/area01/4-3_12.png",
+                                        "sp_image": "../../common/img/area01/4-3_12.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_13.png",
+                                            "alt": "13",
+                                            "ride": "約10分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1300.png",
+                                            "alt": ""
+                                        },
+                                        "title": "濱松花卉公園",
+                                        "text": "種植有10萬株的植物且高達3000多種類的世界之花的主題樂園。",
+                                        "pc_image": "../../common/img/area01/4-3_13.png",
+                                        "sp_image": "../../common/img/area01/4-3_13.png"
+                                    },
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_14.png",
+                                            "alt": "14",
+                                            "ride": "約90分鐘"
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm1600.png",
+                                            "alt": ""
+                                        },
+                                        "title": "館山寺溫泉",
+                                        "text": "位於靜岡縣濱名湖的館山寺溫泉。從東京‧大阪搭乘新幹線前往大約只要一個半小時就能抵達。是眾所皆知交通很方便的溫泉地點。",
+                                        "pc_image": "../../common/img/area01/4-3_14.png",
+                                        "sp_image": "../../common/img/area01/4-3_14.png"
+                                    }
+                                ]
+                            }
+                        },
+                        {
+                            "left": "<div class=\"s01\"><img src=\"../../common/img/area01/ico_centrair.png\" alt=\"\" class=\"\"></div>",
+                            "right": {
+                                "boxList": [
+                                    {
+                                        "num": {
+                                            "src": "../../common/img/area01/ico_spacer.png",
+                                            "alt": "centrair",
+                                            "ride": ""
+                                        },
+                                        "time": {
+                                            "src": "../../common/img/area01/pm2000.png",
+                                            "alt": "20:00PM"
+                                        },
+                                        "title": "中部國際機場",
+                                        "text": "抵達後請在機場還車。",
+                                        "pc_image": "../../common/img/area01/img_arr.png",
+                                        "sp_image": "../../common/img/area01/img_arr.png"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    }
+}

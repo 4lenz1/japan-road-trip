@@ -1,0 +1,91 @@
+{
+    "head": {
+        "description": "Renting a car in Japan is hassle-free, making a road trip in the depths of Central Japan highly accessible. From the Japanese Alps to the wide array of local delicacies, experience the charisma of the Chūbu region and hit the road today!",
+        "title": "Road trip by car rental | Prepare for your self-guided tour with ease"
+    },
+    "lentalcars_01": {
+        "title": "Begin your self-driving tour easily<br>once you arrive at the Chubu Centrair International Airport",
+        "text": "Since the car rental shops at the Chubu Centrair International Airport are at convenient locations, you can pick up your reserved car directly after landing and start your self-driving tour right away!"
+    },
+    "lentalcars_02": {
+        "area": "3 steps to rent a car",
+        "howto": "How to rent a car",
+        "toknow": "Things to note when driving in Japan",
+        "cep": "Budget self-driving tour with the CEP",
+        "prepare": "After you have decided on a self-driving tour,<br>please prepare the following documents:",
+        "passport": "Passport",
+        "liscence": "International Driving Permit (issued by a contracting state of the Convention at Geneva 1949※)<br>Driver's license in Japan or International Driving Permit",
+        "credit": "Credit card",
+        "note": "※International Driving Permit issued by a contracting state (such as Hong Kong, Korea, Thailand, etc. apart from Japan) of the Convention at Geneva 1949.<br> An International Driving Permit is valid for 1 year from the day it was issued (please confirm the issuance date). You can only use an International Driving Permit in Japan for one year from the initial date of entry (according to the date on the entry stamp in your passport).",
+        "c_list": "List of contracting states of the Convention at Geneva 1949 (Japanese only)"
+    },
+    "lentalcars_03": {
+        "option": "There are 5 car rental shops at the airport.<br>(It is recommended to make a reservation 1 week in advance)"
+    },
+    "lentalcars_04": {
+        "title": "Register Here",
+        "list": [
+            {
+                "img": "../../common/img/lentalcars/bnr_toyota.png",
+                "name": "TOYOTA Rent a Car",
+                "link": "https://rent.toyota.co.jp/eng/"
+            },
+            {
+                "img": "../../common/img/lentalcars/bnr_nippon.png",
+                "name": "NIPPON Rent-A-Car",
+                "link": "https://www.nrgroup-global.com/en/"
+            },
+            {
+                "img": "../../common/img/lentalcars/bnr_times.png",
+                "name": "Times CAR RENTAL",
+                "link": "https://www.timescar-rental.com/en/"
+            },
+            {
+                "img": "../../common/img/lentalcars/bnr_orix.png",
+                "name": "ORIX Rent-A-Car",
+                "link": "https://car.orix.co.jp/eng/"
+            },
+            {
+                "img": "../../common/img/lentalcars/bnr_nissan.png",
+                "name": "NISSAN Rent a Car",
+                "link": "https://nissan-rentacar.com/english/"
+            }
+        ]
+    },
+    "lentalcars_05": {
+        "take": "Pick up your reserved car at the car rental shop.",
+        "take_long": "Once you arrive at the Chubu Centrair International Airport,<br> you can go to the car rental shop directly to pick up your reserved car!"
+    },
+    "lentalcars_06": {
+        "title": "Things to note when driving in Japan",
+        "note": "Whether driving or parking, please observe the traffic and driving rules in Japan, in order to enjoy a perfect self-driving tour.",
+        "note_list": [
+            {
+                "img": "../../common/img/lentalcars/img_icon01.png",
+                "content": "<span>Rule of the road</span>Roads in Japan use a left-hand traffic system. Please pay attention not to drive on the wrong side (right side) of the road."
+            },
+            {
+                "img": "../../common/img/lentalcars/img_icon02.png",
+                "content": "<span>Speed limit</span>Please follow the speed limit signs. Please reduce your driving speed to 20km/h or less when passing through the ETC lane."
+            },
+            {
+                "img": "../../common/img/lentalcars/img_icon03.png",
+                "content": "<span>Seat belt</span>It is mandatory for passengers in both front and rear seats to fasten seat belts in Japan."
+            },
+            {
+                "img": "../../common/img/lentalcars/img_icon04.png",
+                "content": "<span>Use of parking lot</span>Do not park on the roadside at sightseeing spots. Please park at a nearby parking lot."
+            },
+            {
+                "img": "../../common/img/lentalcars/img_icon05.png",
+                "content": "<span>Return of rental car</span>Please refuel before returning the car. (You may be requested by the rental car shop to refuel at designated gas stations)"
+            }
+        ]
+    },
+    "section05": {
+        "link": "https://hayatabi.c-nexco.co.jp/cep/en/",
+        "title": "Central Nippon Expressway Pass<br> Tour the Chubu region in a money-saving way!",
+        "content": "Here comes the most budget solution for independent travel! Visitors can now use the expressways in the designated area in Central Japan at an inexpensive flat rate!",
+        "btn": ""
+    }
+}

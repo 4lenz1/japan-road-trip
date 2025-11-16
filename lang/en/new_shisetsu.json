@@ -1,0 +1,50 @@
+{
+    "preview": {
+        "front_img": "../../common/img/area02/n_shisetsu_02.png",
+        "text01": "Hall of Thatched Cottages",
+        "text02": "Surrounded by mountains, the Hall of Thatched Cottages which is 13 meters tall and  43 meters wide, is known as the biggest in Japan. In addition to accommodation services, banquet cuisines made of local produce such as mushrooms and vegetables are served here (reservation is required) and guests shall not miss the hand-made buckwheat noodle prepared by local masters.",
+        "id": "shisetsu02"
+    },
+    "pop_up": {
+        "info": {
+            "name": "Hall of Thatched Cottages",
+            "add": "2766 YokokawaTatsuno, Kamiina District, Nagano, Japan",
+            "tel": "",
+            "content": "Surrounded by mountains, the Hall of Thatched Cottages which is 13 meters tall and  43 meters wide, is known as the biggest in Japan. In addition to accommodation services, banquet cuisines made of local produce such as mushrooms and vegetables are served here (reservation is required) and guests shall not miss the hand-made buckwheat noodle prepared by local masters."
+        },
+        "season": [
+            "Spring",
+            "Summer",
+            "Autumn",
+            "Winter"
+        ],
+        "course": [],
+        "site": "https://kayabukinoyakata.jp/",
+        "img": "../../common/img/area02/shisetsu_pop_02.jpg"
+    }
+},
+{
+    "preview": {
+        "front_img": "../../common/img/area02/n_shisetsu_14.png",
+        "text01": "Shinshu Oshiba Kogen",
+        "text02": "On this 100-hectare spacious Kogen, visitors can enjoy all recreational facilities such as the hot spring, café, farmer’s market, various kinds of exercise facilities, forest hiking trails, and camping sites. Here visitors can spend the whole day immersed in nature. ",
+        "id": "shisetsu14"
+    },
+    "pop_up": {
+        "info": {
+            "name": "Shinshu Oshiba Kogen",
+            "add": "2358-5, Minamiminowa ura, Kamiina Gun",
+            "tel": "",
+            "content": "On this 100-hectare spacious Kogen, visitors can enjoy all recreational facilities such as the hot spring, café, farmer’s market, various kinds of exercise facilities, forest hiking trails, and camping sites. Here visitors can spend the whole day immersed in nature. "
+        },
+        "season": [
+            "Spring",
+            "Summer",
+            "Autumn",
+            "Winter"
+        ],
+        "course": [],
+        "site": "https://oshiba-michinoeki.net/",
+        "img": "../../common/img/area02/shisetsu_pop_14.jpg"
+    }
+}

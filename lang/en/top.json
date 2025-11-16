@@ -1,0 +1,62 @@
+{
+    "head": {
+       "title": "Road trip by car rental | In-depth\ntour in Central Japan",
+       "description": "Set off on your very own road trip!Pick up the most suitable car and start your Chubu journey galloping around the spectacular landscape in Japan!"
+    },
+    "silder": {
+       "content": "Start out from the Chubu Centrair International Airport.<br>Enjoy a self-driving tour of the Chubu region of Japan<br>and make lovely encounters."
+    },
+    "section01": {
+       "title": "Visit the Chubu region of Japan, be immersed in the enchanting natural scenery, <br>and make heart-touching encounters",
+       "content": "Japan, an island country where 8 million deities inhabit.<br>Drive along the highway then you can easily get to Higashimino(Tajimi,Ena,Nakatsugawa) and Inuyama,Aichi/Gifu,Seki,Gujo,Gero.<br class=\"pc\">From stunning scenery hidden between mountains and natural landscapes changing through four seasons, <br class=\"pc\">to local cuisine and shops with warm hospitality, you can say that Chubu area is surely filled with splendours !<br><br>Experience the long-lasting traditional culture, feel the scenic landscapes sit between mountains<br class=\"pc\">and enjoy the local speciality, lots of fun experiences are waiting for you!<br><br>To go through all these wonderful experiences, let's set off on a delightful journey from the core of Japan<br>— Chubu  Centrair  International  Airport."
+    },
+    "section8": {
+       "item_title": "Step into the space-time with a mix of history and nature. ",
+       "item_tag": "<span>Inuyama,Aichi/<br class=\"sp\">Gifu,Seki,Gujo,Gero</span>",
+       "item_p": "Feel the bounty of nature by scooping up hot spring water with hands.<br /> Experience the flow of times inside every single streets. <br />Start to explore your distinct Chubu road trip in-depth.<br/>",
+       "item_btn": "Please click here for details"
+    },
+    "section7": {
+       "item_title": "Feel the peculiar charm of Nature and Art.",
+       "item_tag": "<span>Higashimino<br class=\"sp\"> (Tajimi,Ena,Nakatsugawa)</span>",
+       "item_p": "Experience Mino ceramic with over 1000 thousand years of history,<br />Ramble in the old town and the prosperous castle town,<br />Enjoy your Chubu road trip in a brand new way.",
+       "item_btn": "Please click here for details"
+    },
+    "section9": {
+       "silde1": {
+          "former_title": "Nagano/ <br class=\"pc\">Ina Valley",
+          "item_title": "Walk into the rustic peace between mountains",
+          "item_p": "The majesty of the Japanese Alps <br>and the simplicity of the country houses<br>combine to create the unique natural scenery of Japan",
+          "item_btn": "Please click here for details"
+       },
+       "silde2": {
+          "former_title": "Aichi・Mikawa /<br class=\"pc\">Shizuoka・Hamamatsu",
+          "item_title": "Enjoy local cuisine and deep-rooted culture.",
+          "item_p": "Want to enjoy local delicacies along with comfortable sea breeze?<br>Set out for a local tour that integrates food and culture!",
+          "item_btn": "Please click here for details"
+       }
+    },
+    "section06": {
+       "h3": "<img src=\"../common/img/icon-f.png\" alt=\"Virtual Tour of Chubu Area in Japan\"> Virtual Tour of Chubu Area in Japan",
+       "lead": "<span class=\"_s\">Do you want to know what kinds of Chubu road trip schedule fit you best? </span><br /><span class=\"_d\">Share your results with your friends and prepare for your next journey after COVID-19 comes to an end><</span></p> <div class=\"_deadline d-flex\"> 2021.02.28<span>deadline</span>",
+       "txt01": "Answer 5 simple questions to get your special Attractions package!<br class=\"pc\">Share your post and click ''Public'' as your audience selection on Facebook<br class=\"pc\">you may win Chubu's local goods as a prize of the lucky draw.",
+       "note": "（Winners are subject to the list of winners announced on the event website. Only citizens of Taiwan, South Korea, Hong Kong, and Thailand are allowed to participate in the event. ）",
+       "block01": {
+          "txt02": "Take this opportunity to try out the charm of Mino Yaki ware!<span class=\"super\"></span>",
+          "note02": "&nbsp;<br>※(Photos are for reference only. Products are shipped at random. Winners cannot choose.)",
+          "stepin": "Sign up now"
+       },
+       "block02": {
+          "h4": "<span>To participate in the lucky draw</span>",
+          "answer_question": " Answer the questions",
+          "share": " Share the results（Facebook）",
+          "condition": "Participation Requirements",
+          "condition_content": "<li>Finish all the steps above no later than 2021.02.28</li><li>Participators should be able to collect prizes in ''Taiwan'', ''Hongkong'', ''Korea'', ''Thailand'' in March 2021.</li>",
+          "rule": "Participate specification",
+          "rule_content": "<li>Please check the event page for complete</li>"
+       }
+    },
+    "footer": {
+       "related_site": "Related websites"
+    }
+ }

@@ -1,0 +1,80 @@
+{
+    "head": {
+        "title": "แนะนำคุณ!Higashimino(Tajimi・Ena・Nakatsugawa)(สิ่งอำนวยความสะดวกต่างๆ)",
+        "description": "เพียงแชร์ผลลัพธ์ก็ช่วยให้คุณมีโอกาสในการไปเที่ยวชมญี่ปุ่นตอนกลางได้มากขึ้น"
+    },
+    "box": {
+        "recommand": "แนะนำคุณ!Higashimino(Tajimi・Ena・Nakatsugawa)(สิ่งอำนวยความสะดวกต่างๆ)",
+        "content": "เพียงแชร์ผลลัพธ์ก็ช่วยให้คุณมีโอกาสในการไปเที่ยวชมญี่ปุ่นตอนกลางได้มากขึ้น",
+        "share": "แบ่งปัน"
+    },
+    "slogan": {
+        "h2": "คำแนะนำสถานที่ท่องเที่ยวพิเศษ",
+        "h3": "สัมผัสเสน่ห์อันเป็นเอกลักษณ์ของญี่ปุ่นตอนกลาง"
+    },
+    "silder": {
+        "btn": "ดูสถานที่ท่องเที่ยว",
+        "list": [
+            {
+                "tag": "[สิ่งอำนวยความสะดวกต่างๆ]",
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)",
+                "link": "../chuodu/index.html",
+                "img": "img/img5q.jpg",
+                "content":""
+            },
+            {
+                "tag": "[สิ่งอำนวยความสะดวกต่างๆ]",
+                "title": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero",
+                "link": "../toukai/index.html",
+                "img": "img/img2q.jpg",
+                "content":""
+            },
+            {
+                "tag": "[อาหารท้องถิ่น]",
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)/Inuyama・Aichi/Gifu・Seki・Gujo・Gero",
+                "link": "../toukai/index.html",
+                "img": "img/img2.jpg",
+                "content":""
+            },
+            {
+                "tag": "[ทิวทัศน์ที่สวยงาม]",
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)",
+                "link": "../chuodu/index.html",
+                "img": "img/img7q.jpg",
+                "content":""
+            },
+            {
+                "tag": "[ประสบการณ์ที่สนุกสนาน]",
+                "title": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero",
+                "link": "../toukai/index.html",
+                "img": "img/img6q.jpg",
+                "content":""
+            }
+        ]
+    },
+    "tab": {
+        "btn": "ดูสถานที่ท่องเที่ยว",
+        "list": [
+            {
+                "title": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero ประสบการณ์ที่สนุกสนาน",
+                "content": "นอกเหนือจากการชื่นชมประวัติศาสตร์และธรรมชาติแล้วคุณยังสามารถสัมผัสทุกอย่างได้อย่างใกล้ชิด ไม่ว่าจะเป็นซุปญี่ปุ่นที่มีชื่อเสียงหรือประเพณีอันเก่าแก่สัมผัสเสน่ห์ของที่นี่ด้วยตัวคุณเอง",
+                "img": "img/list3.jpg"
+            },
+            {
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa) ทิวทัศน์ที่สวยงาม",
+                "content": "เดินทางเข้าไปสัมผัสกับชีวิตในชนบทของญี่ปุ่นที่หายากและสีสันอันหลากหลายที่เปลี่ยนแปลงไปตามฤดูกาลภูมิทัศน์ที่แสนโรแมนติก ซึ่งมีเพียงการเช่ารถเที่ยวเท่านั้นที่สามารถสัมผัสได้",
+                "img": "img/list2.jpg"
+            },
+            {
+                "title": "Inuyama・Aichi/Gifu・Seki・Gujo・Gero สิ่งอำนวยความสะดวกต่างๆ",
+                "content": "เยี่ยมชมอาคารประวัติศาสตร์ทุกประเภทตั้งแต่เมืองโบราณไปจนถึงบ้านเก่าแก่แบบดั้งเดิมทุกประเภทและสำรวจทุกเหตุการณ์ที่เกิดขึ้นที่นี่",
+                "img": "img/list1.jpg"
+            },
+            {
+                "title": "Higashimino(Tajimi・Ena・Nakatsugawa)อาหารท้องถิ่น/Inuyama・Aichi/Gifu・Seki・Gujo・Geroอาหารท้องถิ่น",
+                "content": "ไม่ว่าจะเป็นเอาหารว่างรูปแบบใหม่ๆ หรืออาหารโบราณ หากคุณต้องการเข้าใจวัฒนธรรมท้องถิ่นอย่างลึกซึ้งยิ่งขึ้น คุณไม่ควรพลาดงานเลี้ยงฉลองอาหารท้องถิ่น",
+                "img": "img/list5.jpg"
+            }
+        ]
+    }
+}

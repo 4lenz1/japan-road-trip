@@ -1,0 +1,22 @@
+{
+    "head": {
+        "title": "Fill in the message",
+        "description": "Fill in the message"
+    },
+    "box": {
+        "bh1": "Virtual Tour<span>of Chubu Area</span> in Japan<br /><span>Find out</span> the Chubu road trip schedule fit you best!",
+        "text": "Answer questions below to get your special schedule package<br />Share your post and click ''Public'' as your audience selection on Facebook, you may win  Mino ceramic experience coupon as a prize of the lucky draw."
+    },
+    "content": {
+        "h1": "Fill in the information",
+        "name": "Name",
+        "gender": {
+            "text": "Gender",
+            "option": "Please choose your gender",
+            "male": "male",
+            "female": "Female"
+        },
+        "email": "mail",
+        "finish": "Complete"
+    }
+}
